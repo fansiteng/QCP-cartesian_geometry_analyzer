@@ -1,0 +1,5 @@
+DIGEST 1ecd1017b81eb408bbdb286181e6f9d4
+FSimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib
+R58:72 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> <> lib
+R133:148 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> <> lib
+R209:227 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> <> lib

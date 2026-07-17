@@ -1,0 +1,8 @@
+DIGEST c40d67364dca3725c3b8307e81d3a16c
+FSimpleC.EE.QCP_demos_LLM.dll_shape_strategy_goal_check
+R45:67 SimpleC.EE.QCP_demos_LLM.dll_shape_strategy_goal <> <> lib
+R69:92 SimpleC.EE.QCP_demos_LLM.dll_shape_strategy_proof <> <> lib
+R136:161 SimpleC.EE.QCP_demos_LLM.dll_shape_strategy_goal dll_shape_Strategy_Correct <> mod
+mod 103:132 <> dll_shape_Strategy_Correctness
+R174:197 SimpleC.EE.QCP_demos_LLM.dll_shape_strategy_proof <> <> modtype
+R204:233 SimpleC.EE.QCP_demos_LLM.dll_shape_strategy_goal_check dll_shape_Strategy_Correctness <> mod

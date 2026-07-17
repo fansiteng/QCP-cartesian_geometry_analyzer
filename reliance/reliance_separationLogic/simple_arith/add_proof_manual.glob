@@ -1,0 +1,23 @@
+DIGEST 35100b9879625b889fa468f05a0beb68
+FSimpleC.EE.QCP_demos_LLM.simple_arith.add_proof_manual
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:96 Coq.Strings.String <> <> lib
+R114:127 Coq.Lists.List <> <> lib
+R145:171 Coq.Classes.RelationClasses <> <> lib
+R189:209 Coq.Classes.Morphisms <> <> lib
+R227:245 Coq.micromega.Psatz <> <> lib
+R263:285 Coq.Sorting.Permutation <> <> lib
+R315:322 AUXLib.int_auto <> <> lib
+R324:329 AUXLib.Axioms <> <> lib
+R331:333 AUXLib.Feq <> <> lib
+R335:340 AUXLib.Idents <> <> lib
+R342:348 AUXLib.ListLib <> <> lib
+R350:353 AUXLib.VMap <> <> lib
+R371:389 SetsClass.SetsClass <> <> lib
+R399:410 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R444:446 SimpleC.SL.Mem <> <> lib
+R448:462 SimpleC.SL.SeparationLogic <> <> lib
+R523:530 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> <> lib
+R548:585 Logic.LogicGenerator.demo932.Interface <> <> lib
+R692:704 SimpleC.SL.SeparationLogic naive_C_Rules <> mod

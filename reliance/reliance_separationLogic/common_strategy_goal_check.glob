@@ -1,0 +1,8 @@
+DIGEST ff2e395bebd2b0ce2005b37913773107
+FSimpleC.EE.QCP_demos_LLM.common_strategy_goal_check
+R45:64 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> <> lib
+R66:86 SimpleC.EE.QCP_demos_LLM.common_strategy_proof <> <> lib
+R127:149 SimpleC.EE.QCP_demos_LLM.common_strategy_goal common_Strategy_Correct <> mod
+mod 97:123 <> common_Strategy_Correctness
+R162:182 SimpleC.EE.QCP_demos_LLM.common_strategy_proof <> <> modtype
+R189:215 SimpleC.EE.QCP_demos_LLM.common_strategy_goal_check common_Strategy_Correctness <> mod

@@ -1,0 +1,11 @@
+DIGEST aba9c23646136968be262e435dfda23f
+FSimpleC.EE.QCP_demos_LLM.bst_insert_goal_check
+R45:59 SimpleC.EE.QCP_demos_LLM.bst_insert_goal <> <> lib
+R61:81 SimpleC.EE.QCP_demos_LLM.bst_insert_proof_auto <> <> lib
+R83:105 SimpleC.EE.QCP_demos_LLM.bst_insert_proof_manual <> <> lib
+R133:142 SimpleC.EE.QCP_demos_LLM.bst_insert_goal VC_Correct <> mod
+mod 116:129 <> VC_Correctness
+R155:172 SimpleC.EE.QCP_demos_LLM.bst_strategy_proof <> <> modtype
+R185:205 SimpleC.EE.QCP_demos_LLM.bst_insert_proof_auto <> <> modtype
+R218:240 SimpleC.EE.QCP_demos_LLM.bst_insert_proof_manual <> <> modtype
+R247:260 SimpleC.EE.QCP_demos_LLM.bst_insert_goal_check VC_Correctness <> mod

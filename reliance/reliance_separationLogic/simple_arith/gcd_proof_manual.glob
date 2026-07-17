@@ -1,0 +1,58 @@
+DIGEST 2130ee0e74645447929baa08f7528635
+FSimpleC.EE.QCP_demos_LLM.simple_arith.gcd_proof_manual
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:96 Coq.Strings.String <> <> lib
+R114:127 Coq.Lists.List <> <> lib
+R145:171 Coq.Classes.RelationClasses <> <> lib
+R189:209 Coq.Classes.Morphisms <> <> lib
+R227:245 Coq.micromega.Psatz <> <> lib
+R263:285 Coq.Sorting.Permutation <> <> lib
+R315:322 AUXLib.int_auto <> <> lib
+R324:329 AUXLib.Axioms <> <> lib
+R331:333 AUXLib.Feq <> <> lib
+R335:340 AUXLib.Idents <> <> lib
+R342:348 AUXLib.ListLib <> <> lib
+R350:353 AUXLib.VMap <> <> lib
+R371:389 SetsClass.SetsClass <> <> lib
+R399:410 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R444:446 SimpleC.SL.Mem <> <> lib
+R448:462 SimpleC.SL.SeparationLogic <> <> lib
+R523:530 SimpleC.EE.QCP_demos_LLM.simple_arith.gcd_goal <> <> lib
+R548:585 Logic.LogicGenerator.demo932.Interface <> <> lib
+R692:704 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+prf 736:760 <> proof_of_gcd_return_wit_1
+R764:779 SimpleC.EE.QCP_demos_LLM.simple_arith.gcd_goal <> gcd_return_wit_1 def
+R839:847 Coq.ZArith.BinInt Z gcd_rem thm
+R839:847 Coq.ZArith.BinInt Z gcd_rem thm
+R883:892 Coq.ZArith.BinInt Z gcd_comm thm
+R898:907 Coq.ZArith.BinInt Z gcd_comm thm
+R883:892 Coq.ZArith.BinInt Z gcd_comm thm
+R883:892 Coq.ZArith.BinInt Z gcd_comm thm
+R898:907 Coq.ZArith.BinInt Z gcd_comm thm
+R898:907 Coq.ZArith.BinInt Z gcd_comm thm
+prf 937:961 <> proof_of_gcd_return_wit_2
+R965:980 SimpleC.EE.QCP_demos_LLM.simple_arith.gcd_goal <> gcd_return_wit_2 def
+R1037:1045 Coq.ZArith.BinInt Z gcd_0_r thm
+R1037:1045 Coq.ZArith.BinInt Z gcd_0_r thm
+R1037:1045 Coq.ZArith.BinInt Z gcd_0_r thm
+prf 1075:1111 <> proof_of_gcd_partial_solve_wit_2_pure
+R1115:1142 SimpleC.EE.QCP_demos_LLM.simple_arith.gcd_goal <> gcd_partial_solve_wit_2_pure def
+R1181:1195 SimpleC.SL.SeparationLogic naive_C_Rules store_int_range thm
+R1199:1200 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1204:1204 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1181:1195 SimpleC.SL.SeparationLogic naive_C_Rules store_int_range thm
+R1199:1200 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1204:1204 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1235:1248 compcert.lib.Integers Int min_signed def
+R1235:1248 compcert.lib.Integers Int min_signed def
+R1286:1299 compcert.lib.Integers Int max_signed def
+R1286:1299 compcert.lib.Integers Int max_signed def
+R1339:1357 Coq.omega.PreOmega Z rem_bound_pos_pos thm
+R1339:1357 Coq.omega.PreOmega Z rem_bound_pos_pos thm
+R1385:1403 Coq.omega.PreOmega Z rem_bound_neg_pos thm
+R1385:1403 Coq.omega.PreOmega Z rem_bound_neg_pos thm
+R1431:1449 Coq.omega.PreOmega Z rem_bound_pos_neg thm
+R1431:1449 Coq.omega.PreOmega Z rem_bound_pos_neg thm
+R1477:1495 Coq.omega.PreOmega Z rem_bound_neg_neg thm
+R1477:1495 Coq.omega.PreOmega Z rem_bound_neg_neg thm

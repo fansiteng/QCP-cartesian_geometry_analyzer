@@ -1,0 +1,32 @@
+DIGEST b153190119e1b2cd23039d4648748184
+FSimpleC.EE.QCP_demos_LLM.simple_arith.max3_proof_auto
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:96 Coq.Strings.String <> <> lib
+R114:130 Coq.Strings.Ascii <> <> lib
+R148:161 Coq.Lists.List <> <> lib
+R179:205 Coq.Classes.RelationClasses <> <> lib
+R223:243 Coq.Classes.Morphisms <> <> lib
+R261:279 Coq.micromega.Psatz <> <> lib
+R297:319 Coq.Sorting.Permutation <> <> lib
+R349:356 AUXLib.int_auto <> <> lib
+R358:363 AUXLib.Axioms <> <> lib
+R365:367 AUXLib.Feq <> <> lib
+R369:374 AUXLib.Idents <> <> lib
+R376:382 AUXLib.ListLib <> <> lib
+R384:387 AUXLib.VMap <> <> lib
+R405:423 SetsClass.SetsClass <> <> lib
+R433:444 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R478:480 SimpleC.SL.Mem <> <> lib
+R482:496 SimpleC.SL.SeparationLogic <> <> lib
+R557:565 SimpleC.EE.QCP_demos_LLM.simple_arith.max3_goal <> <> lib
+R583:620 Logic.LogicGenerator.demo932.Interface <> <> lib
+R733:745 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+prf 777:802 <> proof_of_max3_return_wit_1
+R806:822 SimpleC.EE.QCP_demos_LLM.simple_arith.max3_goal <> max3_return_wit_1 def
+prf 850:875 <> proof_of_max3_return_wit_2
+R879:895 SimpleC.EE.QCP_demos_LLM.simple_arith.max3_goal <> max3_return_wit_2 def
+prf 923:948 <> proof_of_max3_return_wit_3
+R952:968 SimpleC.EE.QCP_demos_LLM.simple_arith.max3_goal <> max3_return_wit_3 def
+prf 996:1021 <> proof_of_max3_return_wit_4
+R1025:1041 SimpleC.EE.QCP_demos_LLM.simple_arith.max3_goal <> max3_return_wit_4 def

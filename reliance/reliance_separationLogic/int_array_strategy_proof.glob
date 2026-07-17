@@ -1,0 +1,118 @@
+DIGEST 8f4acc43502374fe385f0b277f93ff24
+FSimpleC.EE.QCP_demos_LLM.int_array_strategy_proof
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:92 Coq.Lists.List <> <> lib
+R110:127 Coq.Strings.String <> <> lib
+R161:175 SimpleC.SL.SeparationLogic <> <> lib
+R223:245 SimpleC.EE.QCP_demos_LLM.int_array_strategy_goal <> <> lib
+R256:268 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+R360:376 Coq.micromega.Lia <> <> lib
+prf 386:416 <> int_array_strategy1_correctness
+R420:438 SimpleC.EE.QCP_demos_LLM.int_array_strategy_goal <> int_array_strategy1 def
+R493:524 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full_split_to_missing_i thm
+R493:524 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full_split_to_missing_i thm
+R581:598 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i def
+R581:598 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i def
+prf 708:738 <> int_array_strategy4_correctness
+R742:760 SimpleC.EE.QCP_demos_LLM.int_array_strategy_goal <> int_array_strategy4 def
+prf 841:871 <> int_array_strategy5_correctness
+R875:893 SimpleC.EE.QCP_demos_LLM.int_array_strategy_goal <> int_array_strategy5 def
+prf 940:970 <> int_array_strategy6_correctness
+R974:992 SimpleC.EE.QCP_demos_LLM.int_array_strategy_goal <> int_array_strategy6 def
+prf 1073:1103 <> int_array_strategy7_correctness
+R1107:1125 SimpleC.EE.QCP_demos_LLM.int_array_strategy_goal <> int_array_strategy7 def
+R1180:1210 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_split_to_missing_i thm
+R1180:1210 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_split_to_missing_i thm
+R1269:1286 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i def
+R1269:1286 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i def
+prf 1396:1426 <> int_array_strategy8_correctness
+R1430:1448 SimpleC.EE.QCP_demos_LLM.int_array_strategy_goal <> int_array_strategy8 def
+R1530:1554 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_merge_to_seg thm
+R1530:1554 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_merge_to_seg thm
+prf 1627:1657 <> int_array_strategy9_correctness
+R1661:1679 SimpleC.EE.QCP_demos_LLM.int_array_strategy_goal <> int_array_strategy9 def
+R1771:1790 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_Zlength thm
+R1801:1804 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R1771:1790 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_Zlength thm
+R1801:1804 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R1847:1849 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1837:1843 Coq.ZArith.Zcomplements <> Zlength def
+R1851:1853 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1869:1879 ListLib.General.Length <> Zlength_app thm
+R1847:1849 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1837:1843 Coq.ZArith.Zcomplements <> Zlength def
+R1851:1853 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1869:1879 ListLib.General.Length <> Zlength_app thm
+R1869:1879 ListLib.General.Length <> Zlength_app thm
+R1916:1940 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_split_to_seg thm
+R1953:1956 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R1916:1940 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_split_to_seg thm
+R1953:1956 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R2027:2044 ListLib.General.Length <> sublist_app_exact1 thm
+R2027:2044 ListLib.General.Length <> sublist_app_exact1 thm
+R2027:2044 ListLib.General.Length <> sublist_app_exact1 thm
+R2060:2078 ListLib.General.Length <> sublist_split_app_r thm
+R2081:2087 Coq.ZArith.Zcomplements <> Zlength def
+R2095:2097 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2102:2108 Coq.ZArith.Zcomplements <> Zlength def
+R2060:2078 ListLib.General.Length <> sublist_split_app_r thm
+R2081:2087 Coq.ZArith.Zcomplements <> Zlength def
+R2095:2097 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2102:2108 Coq.ZArith.Zcomplements <> Zlength def
+R2060:2078 ListLib.General.Length <> sublist_split_app_r thm
+R2081:2087 Coq.ZArith.Zcomplements <> Zlength def
+R2095:2097 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2102:2108 Coq.ZArith.Zcomplements <> Zlength def
+R2152:2154 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2142:2148 Coq.ZArith.Zcomplements <> Zlength def
+R2155:2161 Coq.ZArith.Zcomplements <> Zlength def
+R2152:2154 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2142:2148 Coq.ZArith.Zcomplements <> Zlength def
+R2155:2161 Coq.ZArith.Zcomplements <> Zlength def
+R2200:2202 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2196:2198 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2203:2209 Coq.ZArith.Zcomplements <> Zlength def
+R2222:2224 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2200:2202 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2196:2198 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2203:2209 Coq.ZArith.Zcomplements <> Zlength def
+R2222:2224 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2271:2276 Coq.Init.Logic <> eq_sym thm
+R2248:2259 ListLib.General.Length <> sublist_self thm
+R2248:2259 ListLib.General.Length <> sublist_self thm
+R2271:2276 Coq.Init.Logic <> eq_sym thm
+R2248:2259 ListLib.General.Length <> sublist_self thm
+prf 2308:2339 <> int_array_strategy10_correctness
+R2343:2362 SimpleC.EE.QCP_demos_LLM.int_array_strategy_goal <> int_array_strategy10 def
+R2430:2447 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_empty thm
+R2430:2447 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_empty thm
+R2430:2447 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_empty thm
+prf 2535:2565 <> int_array_strategy2_correctness
+R2569:2587 SimpleC.EE.QCP_demos_LLM.int_array_strategy_goal <> int_array_strategy2 def
+R2642:2673 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i_merge_to_full thm
+R2682:2685 ListLib.Base.Positional <> Znth def
+R2642:2673 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i_merge_to_full thm
+R2682:2685 ListLib.Base.Positional <> Znth def
+R2741:2757 ListLib.Base.Positional <> replace_Znth_Znth thm
+R2741:2757 ListLib.Base.Positional <> replace_Znth_Znth thm
+R2741:2757 ListLib.Base.Positional <> replace_Znth_Znth thm
+prf 2791:2822 <> int_array_strategy11_correctness
+R2826:2845 SimpleC.EE.QCP_demos_LLM.int_array_strategy_goal <> int_array_strategy11 def
+R2900:2930 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i_merge_to_seg thm
+R2941:2944 ListLib.Base.Positional <> Znth def
+R2948:2950 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2900:2930 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i_merge_to_seg thm
+R2941:2944 ListLib.Base.Positional <> Znth def
+R2948:2950 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3006:3022 ListLib.Base.Positional <> replace_Znth_Znth thm
+R3006:3022 ListLib.Base.Positional <> replace_Znth_Znth thm
+R3006:3022 ListLib.Base.Positional <> replace_Znth_Znth thm
+prf 3056:3086 <> int_array_strategy3_correctness
+R3090:3108 SimpleC.EE.QCP_demos_LLM.int_array_strategy_goal <> int_array_strategy3 def
+R3163:3194 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i_merge_to_full thm
+R3163:3194 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i_merge_to_full thm
+prf 3263:3294 <> int_array_strategy12_correctness
+R3298:3317 SimpleC.EE.QCP_demos_LLM.int_array_strategy_goal <> int_array_strategy12 def
+R3372:3402 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i_merge_to_seg thm
+R3372:3402 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i_merge_to_seg thm

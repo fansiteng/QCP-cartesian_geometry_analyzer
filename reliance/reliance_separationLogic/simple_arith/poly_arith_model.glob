@@ -1,0 +1,566 @@
+DIGEST 6c2d89fee8fe164b14adeba3a1d513e5
+FSimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:67 Coq.micromega.Psatz <> <> lib
+R85:101 Coq.micromega.Lra <> <> lib
+R119:132 Coq.Lists.List <> <> lib
+R150:164 Coq.Reals.Reals <> <> lib
+R182:187 Coq.Strings.String <> <> lib
+R217:224 AUXLib.int_auto <> <> lib
+R226:231 AUXLib.Axioms <> <> lib
+R233:235 AUXLib.Feq <> <> lib
+R237:242 AUXLib.Idents <> <> lib
+R244:247 AUXLib.VMap <> <> lib
+R265:283 SetsClass.SetsClass <> <> lib
+R293:304 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R338:352 SimpleC.SL.CommonAssertion <> <> lib
+R354:356 SimpleC.SL.Mem <> <> lib
+R358:372 SimpleC.SL.SeparationLogic <> <> lib
+R374:379 SimpleC.SL.IntLib <> <> lib
+R397:434 Logic.LogicGenerator.demo932.Interface <> <> lib
+R464:470 AUXLib.ListLib <> <> lib
+R531:545 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> <> lib
+R555:567 Coq.Lists.List ListNotations <> mod
+abbrev 585:590 <> length
+R595:605 Coq.Lists.List <> length abbrev
+R689:701 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+def 738:753 <> rat_poly_store_Z
+R778:781 SimpleC.SL.CNotation <> addr def
+binder 758:758 <> p:1
+binder 760:766 <> num_ptr:2
+binder 768:774 <> den_ptr:3
+R805:805 Coq.Numbers.BinNums <> Z ind
+binder 787:793 <> num_deg:4
+binder 795:801 <> den_deg:5
+R821:824 Coq.Init.Datatypes <> list ind
+R826:826 Coq.Numbers.BinNums <> Z ind
+binder 811:813 <> num:6
+binder 815:817 <> den:7
+R831:839 SimpleC.SL.CommonAssertion DerivedPredSig :::'Assertion' not
+R1099:1104 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R1060:1065 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R1003:1008 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R950:955 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R893:898 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R875:885 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Ptr'_'|->'_x not
+R846:847 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R874:874 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R862:868 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R849:851 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R848:848 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:1 var
+R886:892 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> num_ptr:2 var
+R932:942 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Int'_'|->'_x not
+R899:900 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R931:931 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R915:921 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R902:904 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R901:901 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:1 var
+R943:949 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> num_deg:4 var
+R985:995 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Ptr'_'|->'_x not
+R956:957 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R984:984 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R972:978 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R959:961 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R958:958 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:1 var
+R996:1002 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> den_ptr:3 var
+R1042:1052 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Int'_'|->'_x not
+R1009:1010 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1041:1041 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1025:1031 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R1012:1014 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R1011:1011 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:1 var
+R1053:1059 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> den_deg:5 var
+R1066:1078 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full def
+R1080:1086 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> num_ptr:2 var
+R1088:1094 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> num_deg:4 var
+R1096:1098 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> num:6 var
+R1105:1117 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full def
+R1119:1125 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> den_ptr:3 var
+R1127:1133 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> den_deg:5 var
+R1135:1137 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> den:7 var
+def 1152:1173 <> rat_poly_store_undef_Z
+R1198:1201 SimpleC.SL.CNotation <> addr def
+binder 1178:1178 <> p:8
+binder 1180:1186 <> num_ptr:9
+binder 1188:1194 <> den_ptr:10
+R1249:1249 Coq.Numbers.BinNums <> Z ind
+binder 1207:1217 <> old_num_deg:11
+binder 1219:1229 <> old_den_deg:12
+binder 1231:1237 <> num_cap:13
+binder 1239:1245 <> den_cap:14
+R1254:1262 SimpleC.SL.CommonAssertion DerivedPredSig :::'Assertion' not
+R1532:1537 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R1491:1496 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R1430:1435 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R1377:1382 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R1316:1321 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R1298:1308 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Ptr'_'|->'_x not
+R1269:1270 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1297:1297 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1285:1291 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R1272:1274 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R1271:1271 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:8 var
+R1309:1315 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> num_ptr:9 var
+R1355:1365 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Int'_'|->'_x not
+R1322:1323 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1354:1354 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1338:1344 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R1325:1327 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R1324:1324 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:8 var
+R1366:1376 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> old_num_deg:11 var
+R1412:1422 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Ptr'_'|->'_x not
+R1383:1384 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1411:1411 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1399:1405 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R1386:1388 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R1385:1385 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:8 var
+R1423:1429 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> den_ptr:10 var
+R1469:1479 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Int'_'|->'_x not
+R1436:1437 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1468:1468 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1452:1458 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R1439:1441 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R1438:1438 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:8 var
+R1480:1490 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> old_den_deg:12 var
+R1497:1515 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray undef_full def
+R1517:1523 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> num_ptr:9 var
+R1525:1531 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> num_cap:13 var
+R1538:1556 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray undef_full def
+R1558:1564 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> den_ptr:10 var
+R1566:1572 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> den_cap:14 var
+def 1587:1603 <> rat_point_store_Z
+R1652:1655 SimpleC.SL.CNotation <> addr def
+binder 1608:1608 <> p:15
+binder 1610:1618 <> x_num_ptr:16
+binder 1620:1628 <> x_den_ptr:17
+binder 1630:1638 <> y_num_ptr:18
+binder 1640:1648 <> y_den_ptr:19
+R1703:1703 Coq.Numbers.BinNums <> Z ind
+binder 1661:1669 <> x_num_deg:20
+binder 1671:1679 <> x_den_deg:21
+binder 1681:1689 <> y_num_deg:22
+binder 1691:1699 <> y_den_deg:23
+R1735:1738 Coq.Init.Datatypes <> list ind
+R1740:1740 Coq.Numbers.BinNums <> Z ind
+binder 1709:1713 <> x_num:24
+binder 1715:1719 <> x_den:25
+binder 1721:1725 <> y_num:26
+binder 1727:1731 <> y_den:27
+R1745:1753 SimpleC.SL.CommonAssertion DerivedPredSig :::'Assertion' not
+R1867:1872 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R1760:1775 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_store_Z def
+R1782:1783 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1809:1809 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1799:1805 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R1785:1787 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R1784:1784 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:15 var
+R1816:1824 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> x_num_ptr:16 var
+R1826:1834 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> x_den_ptr:17 var
+R1836:1844 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> x_num_deg:20 var
+R1846:1854 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> x_den_deg:21 var
+R1856:1860 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> x_num:24 var
+R1862:1866 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> x_den:25 var
+R1873:1888 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_store_Z def
+R1895:1896 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1922:1922 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R1912:1918 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R1898:1900 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R1897:1897 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:15 var
+R1929:1937 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> y_num_ptr:18 var
+R1939:1947 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> y_den_ptr:19 var
+R1949:1957 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> y_num_deg:22 var
+R1959:1967 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> y_den_deg:23 var
+R1969:1973 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> y_num:26 var
+R1975:1979 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> y_den:27 var
+def 1994:2016 <> rat_point_store_undef_Z
+R2065:2068 SimpleC.SL.CNotation <> addr def
+binder 2021:2021 <> p:28
+binder 2023:2031 <> x_num_ptr:29
+binder 2033:2041 <> x_den_ptr:30
+binder 2043:2051 <> y_num_ptr:31
+binder 2053:2061 <> y_den_ptr:32
+R2175:2175 Coq.Numbers.BinNums <> Z ind
+binder 2074:2086 <> old_x_num_deg:33
+binder 2088:2100 <> old_x_den_deg:34
+binder 2102:2114 <> old_y_num_deg:35
+binder 2116:2128 <> old_y_den_deg:36
+binder 2133:2141 <> x_num_cap:37
+binder 2143:2151 <> x_den_cap:38
+binder 2153:2161 <> y_num_cap:39
+binder 2163:2171 <> y_den_cap:40
+R2180:2188 SimpleC.SL.CommonAssertion DerivedPredSig :::'Assertion' not
+R2328:2333 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R2195:2216 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_store_undef_Z def
+R2223:2224 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R2250:2250 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R2240:2246 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R2226:2228 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R2225:2225 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:28 var
+R2257:2265 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> x_num_ptr:29 var
+R2267:2275 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> x_den_ptr:30 var
+R2281:2293 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> old_x_num_deg:33 var
+R2295:2307 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> old_x_den_deg:34 var
+R2309:2317 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> x_num_cap:37 var
+R2319:2327 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> x_den_cap:38 var
+R2334:2355 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_store_undef_Z def
+R2362:2363 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R2389:2389 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R2379:2385 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R2365:2367 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R2364:2364 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:28 var
+R2396:2404 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> y_num_ptr:31 var
+R2406:2414 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> y_den_ptr:32 var
+R2420:2432 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> old_y_num_deg:35 var
+R2434:2446 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> old_y_den_deg:36 var
+R2448:2456 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> y_num_cap:39 var
+R2458:2466 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> y_den_cap:40 var
+def 2481:2496 <> rat_line_store_Z
+R2565:2568 SimpleC.SL.CNotation <> addr def
+binder 2501:2501 <> p:41
+binder 2503:2511 <> a_num_ptr:42
+binder 2513:2521 <> a_den_ptr:43
+binder 2523:2531 <> b_num_ptr:44
+binder 2533:2541 <> b_den_ptr:45
+binder 2543:2551 <> c_num_ptr:46
+binder 2553:2561 <> c_den_ptr:47
+R2580:2580 Coq.Numbers.BinNums <> Z ind
+binder 2574:2574 <> n:48
+binder 2576:2576 <> m:49
+R2624:2627 Coq.Init.Datatypes <> list ind
+R2629:2629 Coq.Numbers.BinNums <> Z ind
+binder 2586:2590 <> a_num:50
+binder 2592:2596 <> a_den:51
+binder 2598:2602 <> b_num:52
+binder 2604:2608 <> b_den:53
+binder 2610:2614 <> c_num:54
+binder 2616:2620 <> c_den:55
+R2634:2642 SimpleC.SL.CommonAssertion DerivedPredSig :::'Assertion' not
+R2835:2840 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R2739:2744 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R2649:2664 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_store_Z def
+R2671:2672 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R2697:2697 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R2687:2693 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R2674:2676 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R2673:2673 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:41 var
+R2704:2712 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> a_num_ptr:42 var
+R2714:2722 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> a_den_ptr:43 var
+R2724:2724 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:48 var
+R2726:2726 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:49 var
+R2728:2732 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> a_num:50 var
+R2734:2738 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> a_den:51 var
+R2745:2760 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_store_Z def
+R2767:2768 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R2793:2793 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R2783:2789 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R2770:2772 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R2769:2769 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:41 var
+R2800:2808 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> b_num_ptr:44 var
+R2810:2818 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> b_den_ptr:45 var
+R2820:2820 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:48 var
+R2822:2822 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:49 var
+R2824:2828 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> b_num:52 var
+R2830:2834 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> b_den:53 var
+R2841:2856 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_store_Z def
+R2863:2864 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R2889:2889 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R2879:2885 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R2866:2868 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R2865:2865 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:41 var
+R2896:2904 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> c_num_ptr:46 var
+R2906:2914 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> c_den_ptr:47 var
+R2916:2916 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:48 var
+R2918:2918 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:49 var
+R2920:2924 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> c_num:54 var
+R2926:2930 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> c_den:55 var
+def 2945:2961 <> rat_angle_store_Z
+R3018:3021 SimpleC.SL.CNotation <> addr def
+binder 2966:2966 <> p:56
+binder 2968:2978 <> det_num_ptr:57
+binder 2980:2990 <> det_den_ptr:58
+binder 2992:3002 <> dot_num_ptr:59
+binder 3004:3014 <> dot_den_ptr:60
+R3077:3077 Coq.Numbers.BinNums <> Z ind
+binder 3027:3037 <> det_num_deg:61
+binder 3039:3049 <> det_den_deg:62
+binder 3051:3061 <> dot_num_deg:63
+binder 3063:3073 <> dot_den_deg:64
+R3117:3120 Coq.Init.Datatypes <> list ind
+R3122:3122 Coq.Numbers.BinNums <> Z ind
+binder 3083:3089 <> det_num:65
+binder 3091:3097 <> det_den:66
+binder 3099:3105 <> dot_num:67
+binder 3107:3113 <> dot_den:68
+R3127:3135 SimpleC.SL.CommonAssertion DerivedPredSig :::'Assertion' not
+R3263:3268 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R3142:3157 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_store_Z def
+R3164:3165 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R3193:3193 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R3181:3187 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R3167:3169 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R3166:3166 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:56 var
+R3200:3210 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> det_num_ptr:57 var
+R3212:3222 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> det_den_ptr:58 var
+R3224:3234 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> det_num_deg:61 var
+R3236:3246 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> det_den_deg:62 var
+R3248:3254 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> det_num:65 var
+R3256:3262 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> det_den:66 var
+R3269:3284 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_store_Z def
+R3291:3292 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R3320:3320 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R3308:3314 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R3294:3296 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R3293:3293 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:56 var
+R3327:3337 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> dot_num_ptr:59 var
+R3339:3349 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> dot_den_ptr:60 var
+R3351:3361 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> dot_num_deg:63 var
+R3363:3373 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> dot_den_deg:64 var
+R3375:3381 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> dot_num:67 var
+R3383:3389 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> dot_den:68 var
+def 3404:3426 <> rat_angle_store_undef_Z
+R3483:3486 SimpleC.SL.CNotation <> addr def
+binder 3431:3431 <> p:69
+binder 3433:3443 <> det_num_ptr:70
+binder 3445:3455 <> det_den_ptr:71
+binder 3457:3467 <> dot_num_ptr:72
+binder 3469:3479 <> dot_den_ptr:73
+R3609:3609 Coq.Numbers.BinNums <> Z ind
+binder 3492:3506 <> old_det_num_deg:74
+binder 3508:3522 <> old_det_den_deg:75
+binder 3524:3538 <> old_dot_num_deg:76
+binder 3540:3554 <> old_dot_den_deg:77
+binder 3559:3569 <> det_num_cap:78
+binder 3571:3581 <> det_den_cap:79
+binder 3583:3593 <> dot_num_cap:80
+binder 3595:3605 <> dot_den_cap:81
+R3614:3622 SimpleC.SL.CommonAssertion DerivedPredSig :::'Assertion' not
+R3776:3781 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R3629:3650 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_store_undef_Z def
+R3657:3658 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R3686:3686 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R3674:3680 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R3660:3662 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R3659:3659 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:69 var
+R3693:3703 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> det_num_ptr:70 var
+R3705:3715 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> det_den_ptr:71 var
+R3721:3735 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> old_det_num_deg:74 var
+R3737:3751 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> old_det_den_deg:75 var
+R3753:3763 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> det_num_cap:78 var
+R3765:3775 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> det_den_cap:79 var
+R3782:3803 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_store_undef_Z def
+R3810:3811 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R3839:3839 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R3827:3833 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R3813:3815 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R3812:3812 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> p:69 var
+R3846:3856 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> dot_num_ptr:72 var
+R3858:3868 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> dot_den_ptr:73 var
+R3874:3888 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> old_dot_num_deg:76 var
+R3890:3904 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> old_dot_den_deg:77 var
+R3906:3916 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> dot_num_cap:80 var
+R3918:3928 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> dot_den_cap:81 var
+def 3943:3960 <> rat_poly_pair_wf_Z
+R3991:3994 Coq.Init.Datatypes <> list ind
+R3996:3996 Coq.Numbers.BinNums <> Z ind
+binder 3965:3969 <> a_num:82
+binder 3971:3975 <> a_den:83
+binder 3977:3981 <> b_num:84
+binder 3983:3987 <> b_den:85
+R4006:4006 Coq.Numbers.BinNums <> Z ind
+binder 4000:4000 <> n:86
+binder 4002:4002 <> m:87
+R4050:4055 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4021:4033 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> rat_poly_wf_Z def
+R4035:4039 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> a_num:82 var
+R4041:4045 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> a_den:83 var
+R4047:4047 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:86 var
+R4049:4049 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:87 var
+R4056:4068 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> rat_poly_wf_Z def
+R4070:4074 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> b_num:84 var
+R4076:4080 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> b_den:85 var
+R4082:4082 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:86 var
+R4084:4084 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:87 var
+def 4099:4112 <> rat_angle_wf_Z
+R4151:4154 Coq.Init.Datatypes <> list ind
+R4156:4156 Coq.Numbers.BinNums <> Z ind
+binder 4117:4123 <> det_num:88
+binder 4125:4131 <> det_den:89
+binder 4133:4139 <> dot_num:90
+binder 4141:4147 <> dot_den:91
+R4166:4166 Coq.Numbers.BinNums <> Z ind
+binder 4160:4160 <> n:92
+binder 4162:4162 <> m:93
+R4214:4219 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4181:4193 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> rat_poly_wf_Z def
+R4195:4201 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> det_num:88 var
+R4203:4209 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> det_den:89 var
+R4211:4211 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:92 var
+R4213:4213 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:93 var
+R4220:4232 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> rat_poly_wf_Z def
+R4234:4240 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> dot_num:90 var
+R4242:4248 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> dot_den:91 var
+R4250:4250 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:92 var
+R4252:4252 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:93 var
+def 4267:4279 <> rat_line_wf_Z
+R4322:4325 Coq.Init.Datatypes <> list ind
+R4327:4327 Coq.Numbers.BinNums <> Z ind
+binder 4284:4288 <> a_num:94
+binder 4290:4294 <> a_den:95
+binder 4296:4300 <> b_num:96
+binder 4302:4306 <> b_den:97
+binder 4308:4312 <> c_num:98
+binder 4314:4318 <> c_den:99
+R4337:4337 Coq.Numbers.BinNums <> Z ind
+binder 4331:4331 <> n:100
+binder 4333:4333 <> m:101
+R4381:4386 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4352:4364 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> rat_poly_wf_Z def
+R4366:4370 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> a_num:94 var
+R4372:4376 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> a_den:95 var
+R4378:4378 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:100 var
+R4380:4380 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:101 var
+R4416:4421 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4387:4399 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> rat_poly_wf_Z def
+R4401:4405 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> b_num:96 var
+R4407:4411 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> b_den:97 var
+R4413:4413 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:100 var
+R4415:4415 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:101 var
+R4422:4434 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> rat_poly_wf_Z def
+R4436:4440 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> c_num:98 var
+R4442:4446 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> c_den:99 var
+R4448:4448 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:100 var
+R4450:4450 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:101 var
+def 4465:4491 <> line_intersection_dims_ok_Z
+R4500:4500 Coq.Numbers.BinNums <> Z ind
+binder 4494:4494 <> n:102
+binder 4496:4496 <> m:103
+R4521:4526 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4516:4519 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R4520:4520 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:102 var
+R4533:4538 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4528:4531 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R4532:4532 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:103 var
+R4558:4563 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4548:4550 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R4544:4546 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4540:4542 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4543:4543 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:102 var
+R4551:4557 SimpleC.SL.IntLib <> :::'INT_MAX' not
+R4583:4588 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4573:4575 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R4569:4571 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4565:4567 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4568:4568 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:103 var
+R4576:4582 SimpleC.SL.IntLib <> :::'INT_MAX' not
+R4616:4621 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4606:4608 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R4602:4604 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4594:4596 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4590:4592 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4593:4593 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:102 var
+R4598:4600 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4601:4601 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:103 var
+R4609:4615 SimpleC.SL.IntLib <> :::'INT_MAX' not
+R4641:4646 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4631:4633 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R4627:4629 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4623:4625 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4626:4626 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:103 var
+R4634:4640 SimpleC.SL.IntLib <> :::'INT_MAX' not
+R4664:4666 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R4660:4662 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4652:4654 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4648:4650 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4651:4651 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:102 var
+R4656:4658 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4659:4659 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:103 var
+R4667:4673 SimpleC.SL.IntLib <> :::'INT_MAX' not
+def 4688:4707 <> line_angle_dims_ok_Z
+R4716:4716 Coq.Numbers.BinNums <> Z ind
+binder 4710:4710 <> n:104
+binder 4712:4712 <> m:105
+R4737:4742 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4732:4735 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R4736:4736 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:104 var
+R4749:4754 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4744:4747 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R4748:4748 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:105 var
+R4774:4779 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4764:4766 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R4760:4762 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4756:4758 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4759:4759 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:104 var
+R4767:4773 SimpleC.SL.IntLib <> :::'INT_MAX' not
+R4799:4804 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4789:4791 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R4785:4787 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4781:4783 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4784:4784 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:105 var
+R4792:4798 SimpleC.SL.IntLib <> :::'INT_MAX' not
+R4832:4837 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4822:4824 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R4818:4820 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4810:4812 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4806:4808 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4809:4809 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> n:104 var
+R4814:4816 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4817:4817 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:105 var
+R4825:4831 SimpleC.SL.IntLib <> :::'INT_MAX' not
+R4847:4849 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R4843:4845 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4839:4841 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4842:4842 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> m:105 var
+R4850:4856 SimpleC.SL.IntLib <> :::'INT_MAX' not
+def 4871:4891 <> rat_poly_const_spec_R
+R4906:4909 Coq.Init.Datatypes <> list ind
+R4911:4911 Coq.Numbers.BinNums <> Z ind
+binder 4896:4898 <> num:106
+binder 4900:4902 <> den:107
+R4919:4919 Coq.Numbers.BinNums <> Z ind
+binder 4915:4915 <> c:108
+R4945:4945 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 4941:4941 <> x:109
+R4965:4967 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4948:4958 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_eval_R def
+R4960:4962 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> num:106 var
+R4964:4964 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> x:109 var
+R4974:4976 Coq.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R4969:4971 Coq.Reals.Rdefinitions <> IZR def
+R4973:4973 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> c:108 var
+R4977:4987 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_eval_R def
+R4989:4991 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> den:107 var
+R4993:4993 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> x:109 var
+def 5011:5036 <> rat_line_normalized_spec_R
+R5067:5070 Coq.Init.Datatypes <> list ind
+R5072:5072 Coq.Numbers.BinNums <> Z ind
+binder 5041:5045 <> a_num:110
+binder 5047:5051 <> a_den:111
+binder 5053:5057 <> b_num:112
+binder 5059:5063 <> b_den:113
+R5125:5131 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R5209:5209 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R5087:5107 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_const_spec_R def
+R5109:5113 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> b_num:112 var
+R5115:5119 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> b_den:113 var
+R5167:5173 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5132:5152 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_const_spec_R def
+R5154:5158 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> b_num:112 var
+R5160:5164 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> b_den:113 var
+R5174:5194 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_const_spec_R def
+R5196:5200 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> a_num:110 var
+R5202:5206 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> a_den:111 var
+def 5224:5239 <> rat_poly_value_R
+R5254:5257 Coq.Init.Datatypes <> list ind
+R5259:5259 Coq.Numbers.BinNums <> Z ind
+binder 5244:5246 <> num:114
+binder 5248:5250 <> den:115
+R5267:5267 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 5263:5263 <> t:116
+R5272:5272 Coq.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R5297:5299 Coq.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R5280:5290 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_eval_R def
+R5292:5294 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> num:114 var
+R5296:5296 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> t:116 var
+R5300:5310 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_eval_R def
+R5312:5314 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> den:115 var
+R5316:5316 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> t:116 var

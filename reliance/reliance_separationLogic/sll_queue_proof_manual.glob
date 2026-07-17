@@ -1,0 +1,50 @@
+DIGEST be9108e55c228e66b4c28538660ab3e6
+FSimpleC.EE.QCP_demos_LLM.sll_queue_proof_manual
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:96 Coq.Strings.String <> <> lib
+R114:127 Coq.Lists.List <> <> lib
+R145:171 Coq.Classes.RelationClasses <> <> lib
+R189:209 Coq.Classes.Morphisms <> <> lib
+R227:245 Coq.micromega.Psatz <> <> lib
+R263:285 Coq.Sorting.Permutation <> <> lib
+R315:322 AUXLib.int_auto <> <> lib
+R324:329 AUXLib.Axioms <> <> lib
+R331:333 AUXLib.Feq <> <> lib
+R335:340 AUXLib.Idents <> <> lib
+R342:348 AUXLib.ListLib <> <> lib
+R350:353 AUXLib.VMap <> <> lib
+R371:389 SetsClass.SetsClass <> <> lib
+R399:410 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R444:446 SimpleC.SL.Mem <> <> lib
+R448:462 SimpleC.SL.SeparationLogic <> <> lib
+R510:523 SimpleC.EE.QCP_demos_LLM.sll_queue_goal <> <> lib
+R541:578 Logic.LogicGenerator.demo932.Interface <> <> lib
+R685:697 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+R745:751 SimpleC.EE.QCP_demos_LLM.sll_lib <> <> lib
+R799:811 SimpleC.EE.QCP_demos_LLM.sll_queue_lib <> <> lib
+prf 843:871 <> proof_of_enqueue_entail_wit_1
+R875:894 SimpleC.EE.QCP_demos_LLM.sll_queue_goal <> enqueue_entail_wit_1 def
+R928:938 SimpleC.EE.QCP_demos_LLM.sll_queue_lib <> store_queue def
+prf 1128:1156 <> proof_of_enqueue_return_wit_1
+R1160:1179 SimpleC.EE.QCP_demos_LLM.sll_queue_goal <> enqueue_return_wit_1 def
+R1213:1223 SimpleC.EE.QCP_demos_LLM.sll_queue_lib <> store_queue def
+R1239:1249 SimpleC.EE.QCP_demos_LLM.sll_lib <> sllseg_len1 thm
+R1239:1249 SimpleC.EE.QCP_demos_LLM.sll_lib <> sllseg_len1 thm
+R1298:1310 SimpleC.EE.QCP_demos_LLM.sll_lib <> sllseg_sllseg thm
+R1339:1342 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R1343:1345 Coq.Init.Datatypes <> nil constr
+R1298:1310 SimpleC.EE.QCP_demos_LLM.sll_lib <> sllseg_sllseg thm
+R1339:1342 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R1343:1345 Coq.Init.Datatypes <> nil constr
+prf 1509:1537 <> proof_of_dequeue_entail_wit_1
+R1541:1560 SimpleC.EE.QCP_demos_LLM.sll_queue_goal <> dequeue_entail_wit_1 def
+R1594:1604 SimpleC.EE.QCP_demos_LLM.sll_queue_lib <> store_queue def
+R1641:1646 SimpleC.EE.QCP_demos_LLM.sll_lib <> sllseg def
+prf 1923:1951 <> proof_of_dequeue_return_wit_1
+R1955:1974 SimpleC.EE.QCP_demos_LLM.sll_queue_goal <> dequeue_return_wit_1 def
+R2008:2018 SimpleC.EE.QCP_demos_LLM.sll_queue_lib <> store_queue def
+prf 2224:2261 <> proof_of_init_empty_queue_return_wit_1
+R2265:2293 SimpleC.EE.QCP_demos_LLM.sll_queue_goal <> init_empty_queue_return_wit_1 def
+R2327:2337 SimpleC.EE.QCP_demos_LLM.sll_queue_lib <> store_queue def
+R2400:2405 SimpleC.EE.QCP_demos_LLM.sll_lib <> sllseg def

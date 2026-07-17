@@ -1,0 +1,2545 @@
+DIGEST ccaf3eda2dcd96693c542fabadc6eb2b
+FSimpleC.EE.QCP_demos_LLM.kmp_lib
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:92 Coq.Lists.List <> <> lib
+R110:136 Coq.Classes.RelationClasses <> <> lib
+R154:174 Coq.Classes.Morphisms <> <> lib
+R192:215 Coq.Logic.Classical_Prop <> <> lib
+R233:251 Coq.micromega.Psatz <> <> lib
+R269:279 Coq.Sorting.Permutation <> <> lib
+R297:302 Coq.Strings.String <> <> lib
+R332:339 AUXLib.int_auto <> <> lib
+R341:346 AUXLib.Axioms <> <> lib
+R348:350 AUXLib.Feq <> <> lib
+R352:357 AUXLib.Idents <> <> lib
+R359:365 AUXLib.ListLib <> <> lib
+R367:370 AUXLib.VMap <> <> lib
+R388:406 SetsClass.SetsClass <> <> lib
+R416:427 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R445:482 Logic.LogicGenerator.demo932.Interface <> <> lib
+R549:554 Coq.Strings.String <> <> lib
+R589:601 Coq.Lists.List ListNotations <> mod
+R642:655 AUXLib.ListLib <> <> lib
+sec 667:669 <> KMP
+var  682:682 KMP A
+var  692:698 KMP default
+R701:701 SimpleC.EE.QCP_demos_LLM.kmp_lib <> A:1 var
+ind 716:725 <> inner_step
+constr 798:815 <> inner_step_forward
+R745:748 Coq.Init.Datatypes <> list ind
+R750:750 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 740:742 <> str:3
+R761:764 Coq.Init.Datatypes <> list ind
+R766:766 Coq.Numbers.BinNums <> Z ind
+binder 754:758 <> vnext:4
+R774:774 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 770:771 <> ch:5
+R779:782 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R778:778 Coq.Numbers.BinNums <> Z ind
+R784:787 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R783:783 Coq.Numbers.BinNums <> Z ind
+binder 825:825 <> j:8
+R838:845 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R833:836 Coq.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R832:832 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:8 var
+R870:877 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R848:851 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R846:847 SimpleC.EE.QCP_demos_LLM.kmp_lib <> ch:5 var
+R852:855 ListLib.Base.Positional <> Znth def
+R863:869 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R859:861 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:3 var
+R857:857 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:8 var
+R878:887 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step:6 ind
+R905:908 ListLib.Base.Positional <> Znth def
+R912:916 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:4 var
+R910:910 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:8 var
+R902:902 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:8 var
+R899:900 SimpleC.EE.QCP_demos_LLM.kmp_lib <> ch:5 var
+R893:897 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:4 var
+R889:891 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:3 var
+scheme 716:725 <> inner_step_ind
+scheme 716:725 <> inner_step_sind
+def 934:944 <> inner_steps
+R965:968 Coq.Init.Datatypes <> list ind
+R970:970 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 960:962 <> str:9
+R981:984 Coq.Init.Datatypes <> list ind
+R986:986 Coq.Numbers.BinNums <> Z ind
+binder 974:978 <> vnext:10
+R994:994 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 990:991 <> ch:11
+R999:1002 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R998:998 Coq.Numbers.BinNums <> Z ind
+R1004:1007 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1003:1003 Coq.Numbers.BinNums <> Z ind
+R1018:1032 SetsClass.RelsDomain <> clos_refl_trans def
+R1035:1044 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step ind
+R1046:1048 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:9 var
+R1050:1054 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:10 var
+R1056:1057 SimpleC.EE.QCP_demos_LLM.kmp_lib <> ch:11 var
+ind 1072:1082 <> constr_step
+constr 1129:1145 <> constr_step_match
+constr 1372:1391 <> constr_step_no_match
+R1090:1093 Coq.Init.Datatypes <> list ind
+R1095:1095 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 1085:1087 <> str:12
+R1105:1108 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1099:1102 Coq.Init.Datatypes <> list ind
+R1104:1104 Coq.Numbers.BinNums <> Z ind
+R1115:1118 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1109:1112 Coq.Init.Datatypes <> list ind
+R1114:1114 Coq.Numbers.BinNums <> Z ind
+binder 1155:1159 <> vnext:15
+binder 1161:1161 <> i:16
+binder 1163:1163 <> j:17
+R1176:1183 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1171:1174 Coq.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R1170:1170 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:17 var
+R1205:1212 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1189:1191 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1185:1187 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1184:1184 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:16 var
+R1192:1198 Coq.ZArith.Zcomplements <> Zlength def
+R1200:1204 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:15 var
+R1274:1281 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1213:1223 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps def
+R1225:1227 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:12 var
+R1229:1233 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:15 var
+R1236:1239 ListLib.Base.Positional <> Znth def
+R1247:1253 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R1243:1245 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:12 var
+R1241:1241 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:16 var
+R1257:1260 ListLib.Base.Positional <> Znth def
+R1264:1268 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:15 var
+R1262:1262 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:16 var
+R1273:1273 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:17 var
+R1321:1328 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1300:1302 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1282:1285 ListLib.Base.Positional <> Znth def
+R1293:1299 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R1289:1291 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:12 var
+R1287:1287 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:16 var
+R1303:1306 ListLib.Base.Positional <> Znth def
+R1314:1320 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R1310:1312 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:12 var
+R1308:1308 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:17 var
+R1329:1339 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step:13 ind
+R1357:1360 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R1352:1356 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:15 var
+R1361:1361 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1367:1367 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1363:1365 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1362:1362 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:17 var
+R1345:1349 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:15 var
+R1341:1343 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:12 var
+binder 1401:1405 <> vnext:18
+binder 1407:1407 <> i:19
+R1435:1442 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1419:1421 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1415:1417 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1414:1414 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:19 var
+R1422:1428 Coq.ZArith.Zcomplements <> Zlength def
+R1430:1434 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:18 var
+R1507:1514 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1443:1453 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps def
+R1455:1457 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:12 var
+R1459:1463 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:18 var
+R1466:1469 ListLib.Base.Positional <> Znth def
+R1477:1483 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R1473:1475 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:12 var
+R1471:1471 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:19 var
+R1487:1490 ListLib.Base.Positional <> Znth def
+R1494:1498 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:18 var
+R1492:1492 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:19 var
+R1515:1525 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step:13 ind
+R1543:1546 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R1538:1542 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:18 var
+R1547:1547 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1549:1549 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1531:1535 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:18 var
+R1527:1529 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:12 var
+scheme 1072:1082 <> constr_step_ind
+scheme 1072:1082 <> constr_step_sind
+def 1565:1576 <> constr_steps
+R1597:1600 Coq.Init.Datatypes <> list ind
+R1602:1602 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 1592:1594 <> str:20
+R1613:1616 Coq.Init.Datatypes <> list ind
+R1618:1618 Coq.Numbers.BinNums <> Z ind
+binder 1606:1610 <> vnext:21
+R1632:1646 SetsClass.RelsDomain <> clos_refl_trans def
+R1666:1666 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1669:1669 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1671:1675 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:21 var
+R1649:1659 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step ind
+R1661:1663 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:20 var
+def 1690:1699 <> constr_rel
+R1707:1710 Coq.Init.Datatypes <> list ind
+R1712:1712 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 1702:1704 <> str:22
+R1723:1726 Coq.Init.Datatypes <> list ind
+R1728:1728 Coq.Numbers.BinNums <> Z ind
+binder 1716:1720 <> vnext:23
+R1764:1769 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R1742:1753 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_steps def
+R1755:1757 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:22 var
+R1759:1763 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:23 var
+R1783:1785 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1770:1776 Coq.ZArith.Zcomplements <> Zlength def
+R1778:1782 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:23 var
+R1797:1799 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1786:1792 Coq.ZArith.Zcomplements <> Zlength def
+R1794:1796 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:22 var
+ind 1814:1823 <> match_step
+constr 1916:1931 <> match_step_match
+constr 2162:2180 <> match_step_no_match
+R1851:1854 Coq.Init.Datatypes <> list ind
+R1856:1856 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 1838:1842 <> str_p:24
+binder 1844:1848 <> str_t:25
+R1867:1870 Coq.Init.Datatypes <> list ind
+R1872:1872 Coq.Numbers.BinNums <> Z ind
+binder 1860:1864 <> vnext:26
+R1893:1896 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1889:1891 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R1888:1888 Coq.Numbers.BinNums <> Z ind
+R1892:1892 Coq.Numbers.BinNums <> Z ind
+R1902:1905 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1898:1900 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R1897:1897 Coq.Numbers.BinNums <> Z ind
+R1901:1901 Coq.Numbers.BinNums <> Z ind
+binder 1941:1941 <> i:29
+binder 1943:1944 <> j1:30
+binder 1946:1947 <> j2:31
+R1972:1979 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1956:1958 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1954:1955 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:30 var
+R1959:1965 Coq.ZArith.Zcomplements <> Zlength def
+R1967:1971 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:24 var
+R1987:1994 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1982:1985 Coq.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R1980:1981 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:31 var
+R2047:2054 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1995:2005 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps def
+R2007:2011 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:24 var
+R2013:2017 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:26 var
+R2020:2023 ListLib.Base.Positional <> Znth def
+R2033:2039 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R2027:2031 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:25 var
+R2025:2025 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:29 var
+R2042:2043 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:30 var
+R2045:2046 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:31 var
+R2099:2106 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2075:2077 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2055:2058 ListLib.Base.Positional <> Znth def
+R2068:2074 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R2062:2066 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:25 var
+R2060:2060 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:29 var
+R2078:2081 ListLib.Base.Positional <> Znth def
+R2092:2098 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R2086:2090 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:24 var
+R2083:2084 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:31 var
+R2107:2116 SimpleC.EE.QCP_demos_LLM.kmp_lib <> match_step:27 ind
+R2144:2144 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2150:2151 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2158:2158 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2146:2148 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2145:2145 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:29 var
+R2154:2156 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2152:2153 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:31 var
+R2136:2136 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2138:2139 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2142:2142 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2137:2137 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:29 var
+R2140:2141 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:30 var
+R2130:2134 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:26 var
+R2124:2128 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:25 var
+R2118:2122 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:24 var
+binder 2190:2190 <> i:32
+binder 2192:2192 <> j:33
+R2216:2223 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2200:2202 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R2199:2199 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:33 var
+R2203:2209 Coq.ZArith.Zcomplements <> Zlength def
+R2211:2215 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:24 var
+R2277:2284 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2224:2234 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps def
+R2236:2240 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:24 var
+R2242:2246 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:26 var
+R2249:2252 ListLib.Base.Positional <> Znth def
+R2262:2268 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R2256:2260 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:25 var
+R2254:2254 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:32 var
+R2271:2271 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:33 var
+R2285:2294 SimpleC.EE.QCP_demos_LLM.kmp_lib <> match_step:27 ind
+R2321:2321 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2327:2328 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2330:2330 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2323:2325 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2322:2322 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:32 var
+R2314:2314 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2316:2317 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2319:2319 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2315:2315 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:32 var
+R2318:2318 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:33 var
+R2308:2312 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:26 var
+R2302:2306 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:25 var
+R2296:2300 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:24 var
+scheme 1814:1823 <> match_step_ind
+scheme 1814:1823 <> match_step_sind
+def 2345:2355 <> match_steps
+R2384:2387 Coq.Init.Datatypes <> list ind
+R2389:2389 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 2371:2375 <> str_p:34
+binder 2377:2381 <> str_t:35
+R2400:2403 Coq.Init.Datatypes <> list ind
+R2405:2405 Coq.Numbers.BinNums <> Z ind
+binder 2393:2397 <> vnext:36
+R2414:2414 Coq.Numbers.BinNums <> Z ind
+binder 2409:2409 <> i:37
+binder 2411:2411 <> j:38
+R2428:2442 SetsClass.RelsDomain <> clos_refl_trans def
+R2475:2475 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2477:2478 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2480:2480 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2482:2482 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2484:2485 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2487:2487 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2483:2483 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:37 var
+R2486:2486 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:38 var
+R2445:2454 SimpleC.EE.QCP_demos_LLM.kmp_lib <> match_step ind
+R2456:2460 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:34 var
+R2462:2466 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:35 var
+R2468:2472 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:36 var
+def 2502:2506 <> occur
+R2535:2538 Coq.Init.Datatypes <> list ind
+R2540:2540 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 2522:2526 <> str_p:39
+binder 2528:2532 <> str_t:40
+R2547:2547 Coq.Numbers.BinNums <> Z ind
+binder 2544:2544 <> k:41
+R2561:2567 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R2573:2578 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 2568:2569 <> s1:42
+binder 2571:2572 <> s2:43
+R2593:2600 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R2589:2591 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2579:2585 Coq.ZArith.Zcomplements <> Zlength def
+R2587:2588 SimpleC.EE.QCP_demos_LLM.kmp_lib <> s1:42 var
+R2592:2592 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:41 var
+R2606:2608 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2601:2605 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:40 var
+R2611:2614 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R2609:2610 SimpleC.EE.QCP_demos_LLM.kmp_lib <> s1:42 var
+R2620:2623 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R2615:2619 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:39 var
+R2624:2625 SimpleC.EE.QCP_demos_LLM.kmp_lib <> s2:43 var
+def 2640:2648 <> fst_occur
+R2677:2680 Coq.Init.Datatypes <> list ind
+R2682:2682 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 2664:2668 <> str_p:44
+binder 2670:2674 <> str_t:45
+R2689:2689 Coq.Numbers.BinNums <> Z ind
+binder 2686:2686 <> k:46
+R2703:2703 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R2772:2779 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R2826:2826 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R2723:2729 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R2704:2708 SimpleC.EE.QCP_demos_LLM.kmp_lib <> occur def
+R2710:2714 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:44 var
+R2716:2720 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:45 var
+R2722:2722 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:46 var
+binder 2737:2738 <> k':47
+R2761:2764 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2741:2745 SimpleC.EE.QCP_demos_LLM.kmp_lib <> occur def
+R2747:2751 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:44 var
+R2753:2757 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:45 var
+R2759:2760 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k':47 var
+R2766:2769 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2765:2765 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:46 var
+R2770:2771 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k':47 var
+R2786:2792 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R2781:2783 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2780:2780 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:46 var
+binder 2800:2801 <> k':48
+R2804:2805 Coq.Init.Logic <> ::type_scope:'~'_x not
+R2806:2810 SimpleC.EE.QCP_demos_LLM.kmp_lib <> occur def
+R2812:2816 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:44 var
+R2818:2822 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:45 var
+R2824:2825 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k':48 var
+def 2841:2848 <> all_char
+R2856:2859 Coq.Init.Datatypes <> list ind
+R2861:2861 Coq.Numbers.BinNums <> Z ind
+binder 2851:2853 <> str:49
+binder 2882:2882 <> k:50
+R2909:2916 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2890:2893 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2895:2897 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2894:2894 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:50 var
+R2894:2894 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:50 var
+R2898:2904 Coq.ZArith.Zcomplements <> Zlength def
+R2906:2908 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:49 var
+R2922:2925 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R2938:2941 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R2926:2929 ListLib.Base.Positional <> Znth def
+R2933:2935 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:49 var
+R2931:2931 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:50 var
+R2926:2929 ListLib.Base.Positional <> Znth def
+R2933:2935 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:49 var
+R2931:2931 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:50 var
+rec 2955:2962 <> in_range
+proj 2993:3002 <> len_nonneg
+proj 3030:3039 <> in_range_0
+proj 3069:3080 <> in_range_pos
+R2972:2975 Coq.Init.Datatypes <> list ind
+R2977:2977 Coq.Numbers.BinNums <> Z ind
+binder 2965:2969 <> vnext:51
+R3022:3024 Coq.ZArith.BinInt <> ::Z_scope:x_'>'_x not
+R3009:3015 Coq.ZArith.Zcomplements <> Zlength def
+R3017:3021 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:51 var
+R3060:3062 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3046:3049 ListLib.Base.Positional <> Znth def
+R3053:3057 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:51 var
+binder 3094:3094 <> k:55
+R3124:3133 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3104:3106 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R3108:3110 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R3107:3107 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:55 var
+R3107:3107 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:55 var
+R3111:3117 Coq.ZArith.Zcomplements <> Zlength def
+R3119:3123 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:51 var
+R3135:3138 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3153:3155 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3139:3142 ListLib.Base.Positional <> Znth def
+R3146:3150 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:51 var
+R3144:3144 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:55 var
+R3139:3142 ListLib.Base.Positional <> Znth def
+R3146:3150 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:51 var
+R3144:3144 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:55 var
+R3156:3156 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:55 var
+R3195:3204 SimpleC.EE.QCP_demos_LLM.kmp_lib <> len_nonneg proj
+not 3171:3171 KMP :::x_'.(len_nonneg)'
+R3261:3270 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range_0 proj
+not 3237:3237 KMP :::x_'.(in_range_0)'
+R3329:3340 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range_pos proj
+not 3303:3303 KMP :::x_'.(in_range_pos)'
+prf 3370:3381 <> in_range_gen
+binder 3391:3395 <> vnext:57
+R3412:3417 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3398:3405 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R3407:3411 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:57 var
+binder 3425:3425 <> k:58
+R3454:3457 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3433:3436 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3438:3440 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3437:3437 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:58 var
+R3437:3437 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:58 var
+R3441:3447 Coq.ZArith.Zcomplements <> Zlength def
+R3449:3453 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:57 var
+R3461:3464 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3479:3481 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3465:3468 ListLib.Base.Positional <> Znth def
+R3472:3476 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:57 var
+R3470:3470 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:58 var
+R3465:3468 ListLib.Base.Positional <> Znth def
+R3472:3476 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:57 var
+R3470:3470 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:58 var
+R3482:3482 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:58 var
+R3514:3520 Coq.Logic.Classical_Prop <> classic prfax
+R3524:3526 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3514:3520 Coq.Logic.Classical_Prop <> classic prfax
+R3524:3526 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3558:3570 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_0)' not
+R3558:3570 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_0)' not
+R3558:3570 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_0)' not
+R3598:3625 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_pos)' not
+R3598:3625 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_pos)' not
+R3678:3689 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range_gen thm
+not 3652:3652 KMP :::x_'.(in_range_gen)'
+prf 3719:3735 <> inner_step_j_decr
+binder 3747:3749 <> str:59
+binder 3751:3755 <> vnext:60
+binder 3757:3758 <> ch:61
+binder 3760:3760 <> j:62
+binder 3762:3763 <> j':63
+R3798:3805 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3770:3779 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step ind
+R3781:3783 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:59 var
+R3785:3789 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:60 var
+R3791:3792 SimpleC.EE.QCP_demos_LLM.kmp_lib <> ch:61 var
+R3794:3794 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:62 var
+R3796:3797 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j':63 var
+R3820:3827 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3806:3813 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R3815:3819 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:60 var
+R3851:3858 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3830:3833 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3835:3837 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3834:3834 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:62 var
+R3834:3834 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:62 var
+R3838:3844 Coq.ZArith.Zcomplements <> Zlength def
+R3846:3850 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:60 var
+R3861:3864 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3867:3869 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3865:3866 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j':63 var
+R3865:3866 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j':63 var
+R3870:3870 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:62 var
+R3927:3954 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R3927:3954 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+prf 3976:3993 <> inner_steps_j_decr
+binder 4005:4007 <> str:64
+binder 4009:4013 <> vnext:65
+binder 4015:4016 <> ch:66
+binder 4018:4018 <> j:67
+binder 4020:4021 <> j':68
+R4057:4064 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4028:4038 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps def
+R4040:4042 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:64 var
+R4044:4048 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:65 var
+R4050:4051 SimpleC.EE.QCP_demos_LLM.kmp_lib <> ch:66 var
+R4053:4053 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:67 var
+R4055:4056 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j':68 var
+R4079:4086 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4065:4072 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R4074:4078 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:65 var
+R4110:4117 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4089:4092 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4094:4096 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4093:4093 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:67 var
+R4093:4093 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:67 var
+R4097:4103 Coq.ZArith.Zcomplements <> Zlength def
+R4105:4109 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:65 var
+R4120:4123 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R4126:4129 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R4124:4125 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j':68 var
+R4124:4125 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j':68 var
+R4130:4130 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:67 var
+R4159:4169 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps def
+R4219:4235 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_j_decr thm
+R4219:4235 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_j_decr thm
+prf 4304:4334 <> inner_steps_in_range_for_constr
+binder 4346:4348 <> str:69
+binder 4350:4354 <> vnext:70
+binder 4356:4357 <> ch:71
+binder 4359:4359 <> j:72
+R4427:4434 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4366:4376 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps def
+R4378:4380 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:69 var
+R4382:4386 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:70 var
+R4388:4389 SimpleC.EE.QCP_demos_LLM.kmp_lib <> ch:71 var
+R4392:4395 ListLib.Base.Positional <> Znth def
+R4417:4421 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:70 var
+R4411:4413 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4398:4404 Coq.ZArith.Zcomplements <> Zlength def
+R4406:4410 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:70 var
+R4426:4426 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:72 var
+R4449:4456 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4435:4442 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R4444:4448 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:70 var
+R4459:4462 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4464:4466 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4463:4463 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:72 var
+R4463:4463 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:72 var
+R4480:4482 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4467:4473 Coq.ZArith.Zcomplements <> Zlength def
+R4475:4479 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:70 var
+R4518:4530 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R4518:4530 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R4548:4593 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R4578:4580 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4565:4571 Coq.ZArith.Zcomplements <> Zlength def
+R4548:4593 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R4578:4580 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4565:4571 Coq.ZArith.Zcomplements <> Zlength def
+R4609:4626 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_j_decr thm
+R4609:4626 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_j_decr thm
+prf 4674:4693 <> constr_step_len_incr
+binder 4705:4707 <> str:73
+binder 4709:4713 <> vnext:74
+binder 4715:4720 <> vnext':75
+R4755:4762 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4727:4737 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step ind
+R4739:4741 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:73 var
+R4743:4747 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:74 var
+R4749:4754 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':75 var
+R4777:4779 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4763:4769 Coq.ZArith.Zcomplements <> Zlength def
+R4771:4776 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':75 var
+R4793:4795 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4780:4786 Coq.ZArith.Zcomplements <> Zlength def
+R4788:4792 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:74 var
+R4850:4860 ListLib.General.Length <> Zlength_app thm
+R4850:4860 ListLib.General.Length <> Zlength_app thm
+R4850:4860 ListLib.General.Length <> Zlength_app thm
+R4892:4902 ListLib.General.Length <> Zlength_app thm
+R4892:4902 ListLib.General.Length <> Zlength_app thm
+R4892:4902 ListLib.General.Length <> Zlength_app thm
+prf 4934:4955 <> constr_step_in_range_0
+binder 4967:4969 <> str:76
+binder 4971:4975 <> vnext:77
+binder 4977:4982 <> vnext':78
+R5017:5024 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4989:4999 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step ind
+R5001:5003 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:76 var
+R5005:5009 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:77 var
+R5011:5016 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':78 var
+R5039:5046 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5025:5032 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R5034:5038 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:77 var
+R5062:5064 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5047:5050 ListLib.Base.Positional <> Znth def
+R5054:5059 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':78 var
+R5101:5113 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R5101:5113 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R5150:5158 ListLib.General.Length <> app_Znth1 thm
+R5150:5158 ListLib.General.Length <> app_Znth1 thm
+R5150:5158 ListLib.General.Length <> app_Znth1 thm
+R5180:5192 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_0)' not
+R5180:5192 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_0)' not
+R5207:5215 ListLib.General.Length <> app_Znth1 thm
+R5207:5215 ListLib.General.Length <> app_Znth1 thm
+R5207:5215 ListLib.General.Length <> app_Znth1 thm
+R5237:5249 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_0)' not
+R5237:5249 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_0)' not
+prf 5264:5287 <> constr_step_in_range_pos
+binder 5299:5301 <> str:79
+binder 5303:5307 <> vnext:80
+binder 5309:5314 <> vnext':81
+R5349:5356 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5321:5331 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step ind
+R5333:5335 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:79 var
+R5337:5341 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:80 var
+R5343:5348 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':81 var
+R5371:5379 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5440:5440 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5357:5364 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R5366:5370 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:80 var
+binder 5387:5387 <> k:82
+R5412:5415 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5391:5393 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R5395:5397 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R5394:5394 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:82 var
+R5394:5394 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:82 var
+R5398:5404 Coq.ZArith.Zcomplements <> Zlength def
+R5406:5411 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':81 var
+R5417:5420 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R5436:5438 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R5421:5424 ListLib.Base.Positional <> Znth def
+R5428:5433 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':81 var
+R5426:5426 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:82 var
+R5421:5424 ListLib.Base.Positional <> Znth def
+R5428:5433 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':81 var
+R5426:5426 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:82 var
+R5439:5439 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:82 var
+R5473:5492 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_len_incr thm
+R5473:5492 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_len_incr thm
+R5539:5545 Coq.Logic.Classical_Prop <> classic prfax
+R5549:5551 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5553:5555 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5539:5545 Coq.Logic.Classical_Prop <> classic prfax
+R5549:5551 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5553:5555 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5590:5598 ListLib.General.Length <> app_Znth2 thm
+R5590:5598 ListLib.General.Length <> app_Znth2 thm
+R5590:5598 ListLib.General.Length <> app_Znth2 thm
+R5628:5630 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R5624:5626 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5631:5637 Coq.ZArith.Zcomplements <> Zlength def
+R5628:5630 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R5624:5626 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5631:5637 Coq.ZArith.Zcomplements <> Zlength def
+R5675:5678 ListLib.Base.Positional <> Znth def
+R5682:5682 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R5688:5688 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R5684:5686 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5700:5702 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5675:5678 ListLib.Base.Positional <> Znth def
+R5682:5682 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R5688:5688 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R5684:5686 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5700:5702 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5700:5702 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5726:5753 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R5726:5753 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R5773:5790 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_j_decr thm
+R5773:5790 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_j_decr thm
+R5845:5853 ListLib.General.Length <> app_Znth1 thm
+R5845:5853 ListLib.General.Length <> app_Znth1 thm
+R5845:5853 ListLib.General.Length <> app_Znth1 thm
+R5882:5909 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_pos)' not
+R5882:5909 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_pos)' not
+R5939:5945 Coq.Logic.Classical_Prop <> classic prfax
+R5949:5951 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5953:5955 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5939:5945 Coq.Logic.Classical_Prop <> classic prfax
+R5949:5951 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5953:5955 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5990:5998 ListLib.General.Length <> app_Znth2 thm
+R5990:5998 ListLib.General.Length <> app_Znth2 thm
+R5990:5998 ListLib.General.Length <> app_Znth2 thm
+R6028:6030 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6024:6026 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6031:6037 Coq.ZArith.Zcomplements <> Zlength def
+R6028:6030 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6024:6026 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6031:6037 Coq.ZArith.Zcomplements <> Zlength def
+R6075:6078 ListLib.Base.Positional <> Znth def
+R6082:6082 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R6084:6084 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R6075:6078 ListLib.Base.Positional <> Znth def
+R6082:6082 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R6084:6084 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R6122:6130 ListLib.General.Length <> app_Znth1 thm
+R6122:6130 ListLib.General.Length <> app_Znth1 thm
+R6122:6130 ListLib.General.Length <> app_Znth1 thm
+R6159:6186 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_pos)' not
+R6159:6186 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_pos)' not
+prf 6214:6233 <> constr_step_in_range
+binder 6245:6247 <> str:83
+binder 6249:6253 <> vnext:84
+binder 6255:6260 <> vnext':85
+R6295:6302 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6267:6277 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step ind
+R6279:6281 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:83 var
+R6283:6287 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:84 var
+R6289:6294 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':85 var
+R6317:6324 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6303:6310 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R6312:6316 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:84 var
+R6359:6362 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R6339:6341 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6325:6331 Coq.ZArith.Zcomplements <> Zlength def
+R6333:6338 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':85 var
+R6355:6357 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6342:6348 Coq.ZArith.Zcomplements <> Zlength def
+R6350:6354 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:84 var
+R6363:6370 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R6372:6377 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':85 var
+R6432:6451 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_len_incr thm
+R6432:6451 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_len_incr thm
+R6488:6507 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_len_incr thm
+R6488:6507 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_len_incr thm
+R6535:6547 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R6535:6547 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R6574:6595 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_in_range_0 thm
+R6574:6595 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_in_range_0 thm
+R6635:6658 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_in_range_pos thm
+R6635:6658 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_in_range_pos thm
+prf 6695:6730 <> clos_refl_trans_constr_step_in_range
+binder 6742:6744 <> str:86
+binder 6746:6750 <> vnext:87
+binder 6752:6757 <> vnext':88
+R6810:6817 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6764:6778 SetsClass.RelsDomain <> clos_refl_trans def
+R6798:6802 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:87 var
+R6804:6809 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':88 var
+R6781:6791 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step ind
+R6793:6795 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:86 var
+R6832:6839 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6818:6825 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R6827:6831 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:87 var
+R6871:6874 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R6853:6856 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R6840:6846 Coq.ZArith.Zcomplements <> Zlength def
+R6848:6852 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:87 var
+R6857:6863 Coq.ZArith.Zcomplements <> Zlength def
+R6865:6870 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':88 var
+R6875:6882 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R6884:6889 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':88 var
+R6968:6987 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_in_range thm
+R6968:6987 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_in_range thm
+prf 7074:7094 <> constr_steps_in_range
+binder 7106:7108 <> str:89
+binder 7110:7114 <> vnext:90
+R7143:7150 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R7121:7132 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_steps def
+R7134:7136 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:89 var
+R7138:7142 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:90 var
+R7151:7158 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R7160:7164 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:90 var
+R7193:7204 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_steps def
+R7225:7260 SimpleC.EE.QCP_demos_LLM.kmp_lib <> clos_refl_trans_constr_step_in_range thm
+R7225:7260 SimpleC.EE.QCP_demos_LLM.kmp_lib <> clos_refl_trans_constr_step_in_range thm
+R7281:7288 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R7290:7290 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R7293:7293 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R7281:7288 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R7290:7290 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R7293:7293 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R7362:7368 Coq.ZArith.Zcomplements <> Zlength def
+R7370:7370 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R7373:7373 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R7362:7368 Coq.ZArith.Zcomplements <> Zlength def
+R7370:7370 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R7373:7373 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+prf 7457:7475 <> constr_rel_in_range
+binder 7487:7489 <> str:91
+binder 7491:7495 <> vnext:92
+R7522:7529 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R7502:7511 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_rel def
+R7513:7515 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:91 var
+R7517:7521 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:92 var
+R7561:7564 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R7543:7545 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7530:7536 Coq.ZArith.Zcomplements <> Zlength def
+R7538:7542 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:92 var
+R7557:7559 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7546:7552 Coq.ZArith.Zcomplements <> Zlength def
+R7554:7556 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str:91 var
+R7565:7572 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R7574:7578 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:92 var
+R7625:7645 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_steps_in_range thm
+R7625:7645 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_steps_in_range thm
+prf 7675:7693 <> match_step_in_range
+R7719:7722 Coq.Init.Datatypes <> list ind
+R7724:7724 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 7706:7710 <> str_p:93
+binder 7712:7716 <> str_t:94
+binder 7727:7731 <> vnext:95
+binder 7733:7733 <> i:96
+binder 7735:7735 <> j:97
+binder 7737:7738 <> i':98
+binder 7740:7741 <> j':99
+R7792:7799 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R7748:7757 SimpleC.EE.QCP_demos_LLM.kmp_lib <> match_step ind
+R7759:7763 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:93 var
+R7765:7769 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:94 var
+R7771:7775 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:95 var
+R7777:7777 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7779:7780 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7782:7782 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7778:7778 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:96 var
+R7781:7781 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:97 var
+R7784:7784 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7787:7788 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7791:7791 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7785:7786 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i':98 var
+R7789:7790 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j':99 var
+R7851:7858 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R7833:7836 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R7813:7815 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7800:7806 Coq.ZArith.Zcomplements <> Zlength def
+R7808:7812 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:95 var
+R7829:7831 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7816:7822 Coq.ZArith.Zcomplements <> Zlength def
+R7824:7828 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:93 var
+R7837:7844 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R7846:7850 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:95 var
+R7870:7877 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R7860:7863 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R7865:7868 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R7864:7864 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:97 var
+R7864:7864 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:97 var
+R7869:7869 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:96 var
+R7879:7882 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R7885:7888 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R7883:7884 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j':99 var
+R7883:7884 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j':99 var
+R7889:7890 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i':98 var
+R7947:7964 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_j_decr thm
+R7947:7964 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_j_decr thm
+prf 8023:8057 <> clos_refl_trans_match_step_in_range
+R8083:8086 Coq.Init.Datatypes <> list ind
+R8088:8088 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 8070:8074 <> str_p:100
+binder 8076:8080 <> str_t:101
+binder 8091:8095 <> vnext:102
+binder 8097:8097 <> i:103
+binder 8099:8099 <> j:104
+binder 8101:8102 <> i':105
+binder 8104:8105 <> j':106
+R8174:8181 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8112:8126 SetsClass.RelsDomain <> clos_refl_trans def
+R8159:8159 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8161:8162 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8164:8164 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8160:8160 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:103 var
+R8163:8163 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:104 var
+R8166:8166 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8169:8170 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8173:8173 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8167:8168 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i':105 var
+R8171:8172 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j':106 var
+R8129:8138 SimpleC.EE.QCP_demos_LLM.kmp_lib <> match_step ind
+R8140:8144 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:100 var
+R8146:8150 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:101 var
+R8152:8156 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:102 var
+R8233:8240 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8215:8218 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R8195:8197 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8182:8188 Coq.ZArith.Zcomplements <> Zlength def
+R8190:8194 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:102 var
+R8211:8213 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R8198:8204 Coq.ZArith.Zcomplements <> Zlength def
+R8206:8210 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:100 var
+R8219:8226 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R8228:8232 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:102 var
+R8252:8259 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8242:8245 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R8247:8250 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R8246:8246 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:104 var
+R8246:8246 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:104 var
+R8251:8251 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:103 var
+R8261:8264 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R8267:8270 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R8265:8266 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j':106 var
+R8265:8266 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j':106 var
+R8271:8272 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i':105 var
+R8336:8354 SimpleC.EE.QCP_demos_LLM.kmp_lib <> match_step_in_range thm
+R8336:8354 SimpleC.EE.QCP_demos_LLM.kmp_lib <> match_step_in_range thm
+prf 8440:8459 <> match_steps_in_range
+R8485:8488 Coq.Init.Datatypes <> list ind
+R8490:8490 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 8472:8476 <> str_p:107
+binder 8478:8482 <> str_t:108
+binder 8493:8497 <> vnext:109
+binder 8499:8499 <> i:110
+binder 8501:8501 <> j:111
+R8541:8548 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8508:8518 SimpleC.EE.QCP_demos_LLM.kmp_lib <> match_steps def
+R8520:8524 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:107 var
+R8526:8530 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:108 var
+R8532:8536 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:109 var
+R8538:8538 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:110 var
+R8540:8540 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:111 var
+R8600:8607 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8582:8585 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R8562:8564 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8549:8555 Coq.ZArith.Zcomplements <> Zlength def
+R8557:8561 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:109 var
+R8578:8580 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R8565:8571 Coq.ZArith.Zcomplements <> Zlength def
+R8573:8577 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:107 var
+R8586:8593 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R8595:8599 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:109 var
+R8609:8612 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R8614:8617 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R8613:8613 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:111 var
+R8613:8613 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:111 var
+R8618:8618 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:110 var
+R8647:8657 SimpleC.EE.QCP_demos_LLM.kmp_lib <> match_steps def
+R8678:8712 SimpleC.EE.QCP_demos_LLM.kmp_lib <> clos_refl_trans_match_step_in_range thm
+R8678:8712 SimpleC.EE.QCP_demos_LLM.kmp_lib <> clos_refl_trans_match_step_in_range thm
+def 8758:8766 <> presuffix
+R8793:8796 Coq.Init.Datatypes <> list ind
+R8798:8798 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 8782:8785 <> str1:112
+binder 8787:8790 <> str2:113
+R8809:8809 Coq.Numbers.BinNums <> Z ind
+binder 8802:8803 <> i1:114
+binder 8805:8806 <> i2:115
+binder 8824:8824 <> k:116
+R8842:8849 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8832:8835 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R8837:8839 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R8836:8836 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:116 var
+R8836:8836 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:116 var
+R8840:8841 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:114 var
+R8869:8871 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8850:8853 ListLib.Base.Positional <> Znth def
+R8862:8868 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R8857:8860 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:112 var
+R8855:8855 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:116 var
+R8872:8875 ListLib.Base.Positional <> Znth def
+R8898:8904 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R8893:8896 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:113 var
+R8879:8882 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R8890:8890 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R8878:8878 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:116 var
+R8885:8887 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R8883:8884 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:115 var
+R8888:8889 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:114 var
+def 8919:8930 <> presuffix_ub
+R8957:8960 Coq.Init.Datatypes <> list ind
+R8962:8962 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 8946:8949 <> str1:117
+binder 8951:8954 <> str2:118
+R8973:8973 Coq.Numbers.BinNums <> Z ind
+binder 8966:8967 <> i1:119
+binder 8969:8970 <> i2:120
+binder 8988:8988 <> k:121
+R9013:9016 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8992:8995 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R8997:9000 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R8996:8996 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:121 var
+R8996:8996 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:121 var
+R9001:9007 Coq.ZArith.Zcomplements <> Zlength def
+R9009:9012 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:117 var
+R9041:9044 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9017:9025 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R9027:9030 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:117 var
+R9032:9035 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:118 var
+R9037:9037 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:121 var
+R9039:9040 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:120 var
+R9046:9049 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R9045:9045 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:121 var
+R9050:9051 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:119 var
+def 9066:9083 <> greatest_presuffix
+R9110:9113 Coq.Init.Datatypes <> list ind
+R9115:9115 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 9099:9102 <> str1:122
+binder 9104:9107 <> str2:123
+R9126:9126 Coq.Numbers.BinNums <> Z ind
+binder 9119:9120 <> i1:124
+binder 9122:9123 <> i2:125
+R9159:9164 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R9134:9142 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R9144:9147 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:122 var
+R9149:9152 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:123 var
+R9154:9155 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:124 var
+R9157:9158 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:125 var
+R9165:9176 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R9178:9181 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:122 var
+R9183:9186 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:123 var
+R9188:9189 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:124 var
+R9191:9192 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:125 var
+prf 9202:9218 <> prefix_presuffix1
+R9242:9245 Coq.Init.Datatypes <> list ind
+R9247:9247 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 9231:9234 <> str1:126
+binder 9236:9239 <> str2:127
+R9262:9262 Coq.Numbers.BinNums <> Z ind
+binder 9251:9253 <> i1':128
+binder 9255:9256 <> i1:129
+binder 9258:9259 <> i2:130
+R9279:9287 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9365:9365 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9273:9276 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R9270:9272 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1':128 var
+R9277:9278 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:129 var
+R9314:9323 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R9288:9296 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R9298:9301 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:126 var
+R9303:9306 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:127 var
+R9308:9310 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1':128 var
+R9312:9313 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:130 var
+R9324:9332 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R9335:9341 ListLib.Base.Positional <> sublist def
+R9348:9351 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:126 var
+R9345:9346 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:129 var
+R9354:9357 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:127 var
+R9359:9361 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1':128 var
+R9363:9364 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:130 var
+R9442:9453 ListLib.General.Length <> Znth_sublist thm
+R9442:9453 ListLib.General.Length <> Znth_sublist thm
+R9442:9453 ListLib.General.Length <> Znth_sublist thm
+R9477:9479 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R9477:9479 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R9521:9532 ListLib.General.Length <> Znth_sublist thm
+R9521:9532 ListLib.General.Length <> Znth_sublist thm
+R9521:9532 ListLib.General.Length <> Znth_sublist thm
+R9562:9564 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R9562:9564 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+prf 9612:9628 <> prefix_presuffix2
+R9652:9655 Coq.Init.Datatypes <> list ind
+R9657:9657 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 9641:9644 <> str1:131
+binder 9646:9649 <> str2:132
+R9672:9672 Coq.Numbers.BinNums <> Z ind
+binder 9661:9662 <> i1:133
+binder 9664:9666 <> i2':134
+binder 9668:9669 <> i2:135
+R9695:9703 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9781:9781 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9682:9685 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R9689:9692 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R9680:9681 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:133 var
+R9686:9688 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2':134 var
+R9686:9688 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2':134 var
+R9693:9694 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:135 var
+R9730:9739 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R9704:9712 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R9714:9717 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:131 var
+R9719:9722 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:132 var
+R9724:9725 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:133 var
+R9727:9729 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2':134 var
+R9740:9748 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R9750:9753 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:131 var
+R9756:9762 ListLib.Base.Positional <> sublist def
+R9769:9772 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:132 var
+R9766:9767 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:135 var
+R9775:9776 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:133 var
+R9778:9780 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2':134 var
+R9858:9869 ListLib.General.Length <> Znth_sublist thm
+R9858:9869 ListLib.General.Length <> Znth_sublist thm
+R9858:9869 ListLib.General.Length <> Znth_sublist thm
+R9906:9908 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R9893:9896 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R9905:9905 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R9900:9902 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R9919:9922 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R9931:9931 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R9926:9928 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R9906:9908 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R9893:9896 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R9905:9905 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R9900:9902 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R9919:9922 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R9931:9931 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R9926:9928 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R9965:9976 ListLib.General.Length <> Znth_sublist thm
+R9965:9976 ListLib.General.Length <> Znth_sublist thm
+R9965:9976 ListLib.General.Length <> Znth_sublist thm
+R10019:10021 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10006:10009 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10018:10018 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10013:10015 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10032:10035 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10044:10044 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10039:10041 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10019:10021 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10006:10009 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10018:10018 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10013:10015 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10032:10035 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10044:10044 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10039:10041 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+prf 10084:10106 <> greatest_presuffix_fact
+R10130:10133 Coq.Init.Datatypes <> list ind
+R10135:10135 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 10119:10122 <> str1:136
+binder 10124:10127 <> str2:137
+R10146:10146 Coq.Numbers.BinNums <> Z ind
+binder 10139:10140 <> i1:138
+binder 10142:10143 <> i2:139
+R10188:10195 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10154:10171 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R10173:10176 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:136 var
+R10178:10181 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:137 var
+R10183:10184 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:138 var
+R10186:10187 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:139 var
+binder 10203:10203 <> k:140
+R10234:10243 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10213:10216 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R10218:10221 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R10217:10217 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:140 var
+R10217:10217 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:140 var
+R10222:10228 Coq.ZArith.Zcomplements <> Zlength def
+R10230:10233 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:136 var
+R10268:10277 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10244:10252 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R10254:10257 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:136 var
+R10259:10262 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:137 var
+R10264:10264 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:140 var
+R10266:10267 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:139 var
+R10278:10286 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R10288:10291 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:136 var
+R10293:10296 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:136 var
+R10298:10298 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:140 var
+R10300:10301 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:138 var
+R10412:10415 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10424:10424 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10418:10420 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10412:10415 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10424:10424 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10418:10420 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10481:10484 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10493:10493 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10487:10489 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10516:10519 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10527:10527 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10503:10506 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10515:10515 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10509:10511 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10522:10524 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10481:10484 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10493:10493 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10487:10489 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10516:10519 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10527:10527 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10503:10506 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10515:10515 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10509:10511 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10522:10524 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+prf 10570:10592 <> presuffix_presuffix_iff
+R10616:10619 Coq.Init.Datatypes <> list ind
+R10621:10621 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 10605:10608 <> str1:141
+binder 10610:10613 <> str2:142
+R10636:10636 Coq.Numbers.BinNums <> Z ind
+binder 10625:10627 <> i1':143
+binder 10629:10630 <> i1:144
+binder 10632:10633 <> i2:145
+R10669:10676 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10644:10652 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R10654:10657 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:141 var
+R10659:10662 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:142 var
+R10664:10665 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:144 var
+R10667:10668 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:145 var
+R10691:10699 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10762:10762 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10678:10681 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R10685:10688 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R10682:10684 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1':143 var
+R10682:10684 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1':143 var
+R10689:10690 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:144 var
+R10726:10735 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R10700:10708 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R10710:10713 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:141 var
+R10715:10718 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:141 var
+R10720:10722 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1':143 var
+R10724:10725 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:144 var
+R10736:10744 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R10746:10749 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:141 var
+R10751:10754 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:142 var
+R10756:10758 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1':143 var
+R10760:10761 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:145 var
+R10834:10837 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10846:10846 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10840:10842 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10834:10837 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10846:10846 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10840:10842 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10907:10910 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10919:10919 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10913:10915 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10942:10945 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10953:10953 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10929:10932 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10941:10941 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10935:10937 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10948:10950 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10907:10910 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10919:10919 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10913:10915 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10942:10945 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10953:10953 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10929:10932 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10941:10941 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10935:10937 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10948:10950 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11015:11018 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11027:11027 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11021:11023 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11015:11018 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11027:11027 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11021:11023 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11088:11091 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11100:11100 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11094:11096 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11123:11126 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11134:11134 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11110:11113 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11122:11122 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11116:11118 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11129:11131 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11088:11091 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11100:11100 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11094:11096 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11123:11126 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11134:11134 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11110:11113 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11122:11122 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11116:11118 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11129:11131 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+prf 11179:11189 <> presuffix_0
+R11213:11216 Coq.Init.Datatypes <> list ind
+R11218:11218 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 11202:11205 <> str1:146
+binder 11207:11210 <> str2:147
+R11225:11225 Coq.Numbers.BinNums <> Z ind
+binder 11222:11222 <> i:148
+R11233:11241 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R11243:11246 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:146 var
+R11248:11251 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:147 var
+R11255:11255 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:148 var
+prf 11308:11325 <> presuffix_add1_iff
+R11349:11352 Coq.Init.Datatypes <> list ind
+R11354:11354 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 11338:11341 <> str1:149
+binder 11343:11346 <> str2:150
+R11365:11365 Coq.Numbers.BinNums <> Z ind
+binder 11358:11359 <> i1:151
+binder 11361:11362 <> i2:152
+R11380:11387 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11374:11377 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R11378:11379 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:151 var
+R11395:11403 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11564:11564 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11389:11392 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R11393:11394 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:152 var
+R11435:11444 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R11404:11412 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R11414:11417 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:149 var
+R11419:11422 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:150 var
+R11424:11425 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:151 var
+R11430:11432 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11428:11429 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:152 var
+R11451:11459 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R11447:11449 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11445:11446 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:151 var
+R11466:11474 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R11462:11464 Coq.ZArith.BinInt <> ::Z_scope:x_'>'_x not
+R11460:11461 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:151 var
+R11506:11514 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R11475:11483 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R11485:11488 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:149 var
+R11490:11493 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:150 var
+R11498:11500 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11496:11497 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:151 var
+R11504:11505 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:152 var
+R11541:11543 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11515:11518 ListLib.Base.Positional <> Znth def
+R11534:11540 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R11529:11532 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:149 var
+R11523:11525 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11521:11522 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:151 var
+R11544:11547 ListLib.Base.Positional <> Znth def
+R11557:11563 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R11552:11555 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:150 var
+R11549:11550 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:152 var
+R11596:11602 Coq.Logic.Classical_Prop <> classic prfax
+R11607:11609 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11596:11602 Coq.Logic.Classical_Prop <> classic prfax
+R11607:11609 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11670:11680 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_0 thm
+R11670:11680 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_0 thm
+R11852:11854 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11852:11854 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11979:11987 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R12016:12022 Coq.Logic.Classical_Prop <> classic prfax
+R12026:12028 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12031:12033 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R12016:12022 Coq.Logic.Classical_Prop <> classic prfax
+R12026:12028 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12031:12033 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+prf 12190:12206 <> presuffix_ub_add1
+R12230:12233 Coq.Init.Datatypes <> list ind
+R12235:12235 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 12219:12222 <> str1:153
+binder 12224:12227 <> str2:154
+R12246:12246 Coq.Numbers.BinNums <> Z ind
+binder 12239:12240 <> i1:155
+binder 12242:12243 <> i2:156
+R12267:12274 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12255:12258 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R12261:12264 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R12259:12260 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:155 var
+R12259:12260 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:155 var
+R12265:12266 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:156 var
+R12303:12310 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12275:12286 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R12288:12291 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:153 var
+R12293:12296 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:154 var
+R12298:12299 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:155 var
+R12301:12302 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:156 var
+R12311:12322 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R12324:12327 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:153 var
+R12329:12332 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:154 var
+R12337:12339 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R12335:12336 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:155 var
+R12346:12348 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R12344:12345 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:156 var
+R12396:12413 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_add1_iff thm
+R12396:12413 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_add1_iff thm
+R12396:12413 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_add1_iff thm
+R12493:12495 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R12493:12495 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+prf 12553:12577 <> presuffix_ub_add1_sublist
+R12601:12604 Coq.Init.Datatypes <> list ind
+R12606:12606 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 12590:12593 <> str1:157
+binder 12595:12598 <> str2:158
+R12617:12617 Coq.Numbers.BinNums <> Z ind
+binder 12610:12611 <> i1:159
+binder 12613:12614 <> i2:160
+R12638:12645 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12626:12629 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R12632:12635 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R12630:12631 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:159 var
+R12630:12631 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:159 var
+R12636:12637 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:160 var
+R12711:12718 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12646:12657 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R12660:12666 ListLib.Base.Positional <> sublist def
+R12689:12692 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:157 var
+R12683:12685 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R12671:12677 Coq.ZArith.Zcomplements <> Zlength def
+R12679:12682 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:157 var
+R12695:12698 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:158 var
+R12703:12705 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R12701:12702 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:159 var
+R12709:12710 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:160 var
+R12719:12730 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R12732:12735 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:157 var
+R12737:12740 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:158 var
+R12742:12743 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:159 var
+R12748:12750 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R12746:12747 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:160 var
+R12798:12815 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_add1_iff thm
+R12798:12815 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_add1_iff thm
+R12798:12815 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_add1_iff thm
+R12895:12897 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R12895:12897 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R12913:12927 ListLib.General.Length <> Zlength_sublist thm
+R12913:12927 ListLib.General.Length <> Zlength_sublist thm
+R12913:12927 ListLib.General.Length <> Zlength_sublist thm
+R12956:12972 SimpleC.EE.QCP_demos_LLM.kmp_lib <> prefix_presuffix1 thm
+R12956:12972 SimpleC.EE.QCP_demos_LLM.kmp_lib <> prefix_presuffix1 thm
+R12956:12972 SimpleC.EE.QCP_demos_LLM.kmp_lib <> prefix_presuffix1 thm
+prf 13040:13063 <> greatest_presuffix_match
+R13087:13090 Coq.Init.Datatypes <> list ind
+R13092:13092 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 13076:13079 <> str1:161
+binder 13081:13084 <> str2:162
+R13103:13103 Coq.Numbers.BinNums <> Z ind
+binder 13096:13097 <> i1:163
+binder 13099:13100 <> i2:164
+R13118:13125 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13113:13116 Coq.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R13111:13112 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:163 var
+R13133:13140 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13128:13131 Coq.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R13126:13127 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:164 var
+R13181:13188 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13141:13152 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R13154:13157 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:161 var
+R13159:13162 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:162 var
+R13167:13169 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13165:13166 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:163 var
+R13176:13178 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13174:13175 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:164 var
+R13214:13221 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13189:13197 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R13199:13202 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:161 var
+R13204:13207 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:162 var
+R13209:13210 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:163 var
+R13212:13213 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:164 var
+R13265:13272 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13242:13244 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13222:13225 ListLib.Base.Positional <> Znth def
+R13235:13241 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R13230:13233 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:162 var
+R13227:13228 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:164 var
+R13245:13248 ListLib.Base.Positional <> Znth def
+R13258:13264 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R13253:13256 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:161 var
+R13250:13251 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:163 var
+R13273:13290 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R13292:13295 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:161 var
+R13297:13300 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:162 var
+R13305:13307 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13303:13304 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:163 var
+R13314:13316 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13312:13313 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:164 var
+R13358:13366 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R13395:13401 Coq.Logic.Classical_Prop <> classic prfax
+R13405:13407 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13395:13401 Coq.Logic.Classical_Prop <> classic prfax
+R13405:13407 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13446:13449 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13467:13467 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13456:13459 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R13466:13466 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R13452:13454 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13462:13464 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13446:13449 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13467:13467 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13456:13459 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R13466:13466 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R13452:13454 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13462:13464 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13525:13528 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13546:13546 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13535:13538 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R13545:13545 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R13531:13533 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13541:13543 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13556:13559 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13567:13567 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13562:13564 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R13525:13528 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13546:13546 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13535:13538 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R13545:13545 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R13531:13533 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13541:13543 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13556:13559 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13567:13567 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13562:13564 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R13610:13621 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+prf 13694:13720 <> greatest_presuffix_no_match
+R13744:13747 Coq.Init.Datatypes <> list ind
+R13749:13749 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 13733:13736 <> str1:165
+binder 13738:13741 <> str2:166
+R13756:13756 Coq.Numbers.BinNums <> Z ind
+binder 13753:13753 <> i:167
+R13770:13777 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13765:13768 Coq.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R13764:13764 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:167 var
+R13810:13817 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13778:13789 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R13791:13794 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:165 var
+R13796:13799 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:166 var
+R13805:13807 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13804:13804 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:167 var
+R13818:13835 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R13837:13840 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:165 var
+R13842:13845 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:166 var
+R13851:13853 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13850:13850 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:167 var
+R13894:13904 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_0 thm
+R13894:13904 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_0 thm
+prf 13930:13949 <> presuffix_ub_forward
+R13973:13976 Coq.Init.Datatypes <> list ind
+R13978:13978 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 13962:13965 <> str1:168
+binder 13967:13970 <> str2:169
+R13992:13992 Coq.Numbers.BinNums <> Z ind
+binder 13982:13983 <> i0:170
+binder 13985:13986 <> i1:171
+binder 13988:13989 <> i2:172
+R14012:14019 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14001:14004 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R14007:14009 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R14005:14006 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i0:170 var
+R14005:14006 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i0:170 var
+R14010:14011 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:171 var
+R14028:14035 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14022:14025 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R14020:14021 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:171 var
+R14026:14027 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:172 var
+R14054:14061 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14038:14041 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R14036:14037 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:171 var
+R14042:14048 Coq.ZArith.Zcomplements <> Zlength def
+R14050:14053 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:168 var
+R14102:14109 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14062:14073 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R14075:14078 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:168 var
+R14080:14083 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:169 var
+R14088:14090 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R14086:14087 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:171 var
+R14097:14099 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R14095:14096 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:172 var
+R14135:14142 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14110:14118 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R14120:14123 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:168 var
+R14125:14128 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:169 var
+R14130:14131 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:171 var
+R14133:14134 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:172 var
+R14187:14194 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14163:14166 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R14143:14146 ListLib.Base.Positional <> Znth def
+R14156:14162 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R14151:14154 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:169 var
+R14148:14149 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:172 var
+R14167:14170 ListLib.Base.Positional <> Znth def
+R14180:14186 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R14175:14178 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:168 var
+R14172:14173 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:171 var
+R14250:14257 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14195:14212 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R14215:14221 ListLib.Base.Positional <> sublist def
+R14234:14237 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:168 var
+R14228:14230 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R14226:14227 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:171 var
+R14240:14243 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:168 var
+R14245:14246 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i0:170 var
+R14248:14249 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i1:171 var
+R14298:14305 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R14258:14269 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R14271:14274 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:168 var
+R14276:14279 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:169 var
+R14284:14286 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R14282:14283 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i0:170 var
+R14293:14295 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R14291:14292 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:172 var
+R14306:14314 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R14316:14319 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:168 var
+R14321:14324 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:169 var
+R14326:14327 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i0:170 var
+R14329:14330 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i2:172 var
+R14370:14381 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R14438:14455 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_add1_iff thm
+R14438:14455 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_add1_iff thm
+R14589:14611 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_presuffix_iff thm
+R14619:14621 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R14589:14611 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_presuffix_iff thm
+R14619:14621 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R14693:14696 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R14689:14691 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R14693:14696 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R14689:14691 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R14757:14773 SimpleC.EE.QCP_demos_LLM.kmp_lib <> prefix_presuffix1 thm
+R14787:14789 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R14796:14798 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R14757:14773 SimpleC.EE.QCP_demos_LLM.kmp_lib <> prefix_presuffix1 thm
+R14787:14789 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R14796:14798 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R14859:14861 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R14879:14893 ListLib.General.Length <> Zlength_sublist thm
+R14859:14861 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R14879:14893 ListLib.General.Length <> Zlength_sublist thm
+R14879:14893 ListLib.General.Length <> Zlength_sublist thm
+R14879:14893 ListLib.General.Length <> Zlength_sublist thm
+R14879:14893 ListLib.General.Length <> Zlength_sublist thm
+R14956:14972 SimpleC.EE.QCP_demos_LLM.kmp_lib <> prefix_presuffix1 thm
+R14990:14992 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R14956:14972 SimpleC.EE.QCP_demos_LLM.kmp_lib <> prefix_presuffix1 thm
+R14990:14992 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R15026:15048 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_presuffix_iff thm
+R15026:15048 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_presuffix_iff thm
+prf 15105:15121 <> presuffix_ub_fail
+R15145:15148 Coq.Init.Datatypes <> list ind
+R15150:15150 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 15134:15137 <> str1:173
+binder 15139:15142 <> str2:174
+R15157:15157 Coq.Numbers.BinNums <> Z ind
+binder 15154:15154 <> i:175
+R15197:15204 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15165:15176 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R15178:15181 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:173 var
+R15183:15186 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:174 var
+R15192:15194 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R15191:15191 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:175 var
+R15247:15254 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15224:15227 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R15205:15208 ListLib.Base.Positional <> Znth def
+R15217:15223 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R15212:15215 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:174 var
+R15210:15210 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:175 var
+R15228:15231 ListLib.Base.Positional <> Znth def
+R15240:15246 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R15235:15238 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:173 var
+R15255:15266 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R15268:15271 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str1:173 var
+R15273:15276 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str2:174 var
+R15282:15284 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R15281:15281 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:175 var
+R15360:15366 Coq.Logic.Classical_Prop <> classic prfax
+R15370:15372 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15360:15366 Coq.Logic.Classical_Prop <> classic prfax
+R15370:15372 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15439:15442 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R15452:15452 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R15448:15450 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R15444:15446 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R15439:15442 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R15452:15452 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R15448:15450 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R15444:15446 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+prf 15513:15528 <> inner_step_sound
+R15554:15557 Coq.Init.Datatypes <> list ind
+R15559:15559 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 15541:15545 <> str_p:176
+binder 15547:15551 <> str_t:177
+binder 15562:15566 <> vnext:178
+binder 15568:15568 <> i:179
+binder 15570:15571 <> j1:180
+binder 15573:15574 <> j2:181
+R15632:15639 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15581:15590 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step ind
+R15592:15596 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:176 var
+R15598:15602 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:178 var
+R15605:15608 ListLib.Base.Positional <> Znth def
+R15618:15624 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R15612:15616 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:177 var
+R15610:15610 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:179 var
+R15627:15628 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:180 var
+R15630:15631 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:181 var
+R15647:15654 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15642:15645 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R15640:15641 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:180 var
+R15646:15646 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:179 var
+R15688:15695 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15668:15670 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15655:15661 Coq.ZArith.Zcomplements <> Zlength def
+R15663:15667 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:178 var
+R15684:15686 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R15671:15677 Coq.ZArith.Zcomplements <> Zlength def
+R15679:15683 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:176 var
+R15710:15717 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15696:15703 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R15705:15709 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:178 var
+R15746:15753 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15720:15723 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R15726:15728 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R15724:15725 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:180 var
+R15724:15725 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:180 var
+R15742:15744 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R15729:15735 Coq.ZArith.Zcomplements <> Zlength def
+R15737:15741 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:178 var
+R15754:15754 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15873:15881 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 15762:15762 <> k:182
+R15793:15803 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15773:15775 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R15777:15779 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R15776:15776 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:182 var
+R15776:15776 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:182 var
+R15780:15786 Coq.ZArith.Zcomplements <> Zlength def
+R15788:15792 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:178 var
+R15804:15821 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R15824:15830 ListLib.Base.Positional <> sublist def
+R15842:15846 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:176 var
+R15836:15838 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R15835:15835 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:182 var
+R15849:15853 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:176 var
+R15856:15859 ListLib.Base.Positional <> Znth def
+R15863:15867 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:178 var
+R15861:15861 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:182 var
+R15872:15872 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:182 var
+R15975:15982 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15923:15931 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R15974:15974 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R15882:15893 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R15895:15899 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:176 var
+R15901:15905 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:177 var
+R15910:15912 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R15908:15909 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:180 var
+R15918:15920 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R15917:15917 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:179 var
+R15939:15947 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R15934:15936 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15932:15933 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:180 var
+R15948:15956 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R15958:15962 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:176 var
+R15964:15968 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:177 var
+R15970:15971 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:180 var
+R15973:15973 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:179 var
+R16024:16032 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R16075:16075 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R15983:15994 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R15996:16000 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:176 var
+R16002:16006 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:177 var
+R16011:16013 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R16009:16010 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:181 var
+R16019:16021 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R16018:16018 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:179 var
+R16040:16048 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R16035:16037 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16033:16034 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:181 var
+R16049:16057 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R16059:16063 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:176 var
+R16065:16069 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:177 var
+R16071:16072 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:181 var
+R16074:16074 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:179 var
+R16158:16170 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R16158:16170 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R16188:16229 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R16205:16211 Coq.ZArith.Zcomplements <> Zlength def
+R16188:16229 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R16205:16211 Coq.ZArith.Zcomplements <> Zlength def
+R16247:16275 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R16247:16275 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R16330:16336 Coq.Logic.Classical_Prop <> classic prfax
+R16341:16343 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16330:16336 Coq.Logic.Classical_Prop <> classic prfax
+R16341:16343 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16378:16394 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub_fail thm
+R16378:16394 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub_fail thm
+R16423:16435 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_0)' not
+R16423:16435 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_0)' not
+R16423:16435 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_0)' not
+R16466:16494 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_pos)' not
+R16466:16494 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_pos)' not
+R16512:16531 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub_forward thm
+R16546:16549 ListLib.Base.Positional <> Znth def
+R16512:16531 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub_forward thm
+R16546:16549 ListLib.Base.Positional <> Znth def
+prf 16736:16752 <> inner_steps_sound
+R16778:16781 Coq.Init.Datatypes <> list ind
+R16783:16783 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 16765:16769 <> str_p:183
+binder 16771:16775 <> str_t:184
+binder 16786:16790 <> vnext:185
+binder 16792:16792 <> i:186
+binder 16794:16795 <> j1:187
+binder 16797:16798 <> j2:188
+R16857:16864 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16805:16815 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps def
+R16817:16821 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:183 var
+R16823:16827 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:185 var
+R16830:16833 ListLib.Base.Positional <> Znth def
+R16843:16849 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R16837:16841 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:184 var
+R16835:16835 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:186 var
+R16852:16853 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:187 var
+R16855:16856 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:188 var
+R16872:16879 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16867:16870 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R16865:16866 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:187 var
+R16871:16871 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:186 var
+R16913:16920 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16893:16895 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16880:16886 Coq.ZArith.Zcomplements <> Zlength def
+R16888:16892 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:185 var
+R16909:16911 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R16896:16902 Coq.ZArith.Zcomplements <> Zlength def
+R16904:16908 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:183 var
+R16935:16942 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16921:16928 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R16930:16934 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:185 var
+R16971:16978 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16945:16948 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R16951:16953 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R16949:16950 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:187 var
+R16949:16950 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:187 var
+R16967:16969 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R16954:16960 Coq.ZArith.Zcomplements <> Zlength def
+R16962:16966 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:185 var
+R16979:16979 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17098:17106 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 16987:16987 <> k:189
+R17018:17028 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16998:17000 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R17002:17004 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R17001:17001 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:189 var
+R17001:17001 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:189 var
+R17005:17011 Coq.ZArith.Zcomplements <> Zlength def
+R17013:17017 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:185 var
+R17029:17046 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R17049:17055 ListLib.Base.Positional <> sublist def
+R17067:17071 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:183 var
+R17061:17063 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R17060:17060 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:189 var
+R17074:17078 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:183 var
+R17081:17084 ListLib.Base.Positional <> Znth def
+R17088:17092 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:185 var
+R17086:17086 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:189 var
+R17097:17097 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:189 var
+R17200:17207 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17148:17156 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17199:17199 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17107:17118 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R17120:17124 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:183 var
+R17126:17130 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:184 var
+R17135:17137 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R17133:17134 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:187 var
+R17143:17145 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R17142:17142 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:186 var
+R17164:17172 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R17159:17161 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17157:17158 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:187 var
+R17173:17181 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R17183:17187 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:183 var
+R17189:17193 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:184 var
+R17195:17196 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:187 var
+R17198:17198 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:186 var
+R17249:17257 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17300:17300 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17208:17219 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R17221:17225 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:183 var
+R17227:17231 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:184 var
+R17236:17238 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R17234:17235 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:188 var
+R17244:17246 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R17243:17243 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:186 var
+R17265:17273 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R17260:17262 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17258:17259 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:188 var
+R17274:17282 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R17284:17288 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:183 var
+R17290:17294 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:184 var
+R17296:17297 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:188 var
+R17299:17299 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:186 var
+R17329:17339 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps def
+R17391:17407 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_j_decr thm
+R17391:17407 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_j_decr thm
+R17506:17521 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_sound thm
+R17506:17521 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_sound thm
+prf 17577:17609 <> inner_step_begin_sound_for_constr
+R17629:17632 Coq.Init.Datatypes <> list ind
+R17634:17634 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 17622:17626 <> str_p:190
+binder 17637:17641 <> vnext:191
+binder 17643:17643 <> i:192
+R17680:17687 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17663:17666 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R17650:17656 Coq.ZArith.Zcomplements <> Zlength def
+R17658:17662 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:191 var
+R17667:17673 Coq.ZArith.Zcomplements <> Zlength def
+R17675:17679 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:190 var
+R17709:17716 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17701:17703 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17688:17694 Coq.ZArith.Zcomplements <> Zlength def
+R17696:17700 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:191 var
+R17705:17707 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R17704:17704 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:192 var
+R17731:17738 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17717:17724 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R17726:17730 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:191 var
+R17739:17739 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17858:17866 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 17747:17747 <> k:193
+R17778:17788 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17758:17760 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R17762:17764 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R17761:17761 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:193 var
+R17761:17761 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:193 var
+R17765:17771 Coq.ZArith.Zcomplements <> Zlength def
+R17773:17777 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:191 var
+R17789:17806 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R17809:17815 ListLib.Base.Positional <> sublist def
+R17827:17831 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:190 var
+R17821:17823 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R17820:17820 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:193 var
+R17834:17838 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:190 var
+R17841:17844 ListLib.Base.Positional <> Znth def
+R17848:17852 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:191 var
+R17846:17846 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:193 var
+R17857:17857 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:193 var
+R17934:17942 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R18025:18025 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17867:17878 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R17881:17887 ListLib.Base.Positional <> sublist def
+R17893:17897 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:190 var
+R17891:17891 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:192 var
+R17900:17904 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:190 var
+R17921:17923 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R17907:17910 ListLib.Base.Positional <> Znth def
+R17914:17918 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:191 var
+R17912:17912 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:192 var
+R17929:17931 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R17928:17928 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:192 var
+R17962:17970 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R17957:17959 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17943:17946 ListLib.Base.Positional <> Znth def
+R17950:17954 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:191 var
+R17948:17948 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:192 var
+R17971:17979 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R17982:17988 ListLib.Base.Positional <> sublist def
+R17994:17998 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:190 var
+R17992:17992 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:192 var
+R18001:18005 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:190 var
+R18008:18011 ListLib.Base.Positional <> Znth def
+R18015:18019 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:191 var
+R18013:18013 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:192 var
+R18024:18024 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:192 var
+R18057:18063 Coq.Logic.Classical_Prop <> classic prfax
+R18067:18069 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18057:18063 Coq.Logic.Classical_Prop <> classic prfax
+R18067:18069 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18092:18104 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_0)' not
+R18092:18104 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_0)' not
+R18191:18204 ListLib.General.Length <> Zlength_nonneg thm
+R18191:18204 ListLib.General.Length <> Zlength_nonneg thm
+R18225:18239 ListLib.General.Length <> Zlength_sublist thm
+R18225:18239 ListLib.General.Length <> Zlength_sublist thm
+R18225:18239 ListLib.General.Length <> Zlength_sublist thm
+R18281:18293 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R18281:18293 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R18377:18404 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R18377:18404 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R18419:18443 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub_add1_sublist thm
+R18419:18443 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub_add1_sublist thm
+R18475:18489 ListLib.General.Length <> Zlength_sublist thm
+R18475:18489 ListLib.General.Length <> Zlength_sublist thm
+R18475:18489 ListLib.General.Length <> Zlength_sublist thm
+R18515:18532 ListLib.Base.Positional <> Zsublist_Zsublist0 thm
+R18515:18532 ListLib.Base.Positional <> Zsublist_Zsublist0 thm
+R18515:18532 ListLib.Base.Positional <> Zsublist_Zsublist0 thm
+R18564:18566 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R18560:18562 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R18577:18579 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R18564:18566 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R18560:18562 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R18577:18579 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R18626:18628 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R18622:18624 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R18608:18611 ListLib.Base.Positional <> Znth def
+R18638:18641 ListLib.Base.Positional <> Znth def
+R18626:18628 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R18622:18624 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R18608:18611 ListLib.Base.Positional <> Znth def
+R18638:18641 ListLib.Base.Positional <> Znth def
+R18709:18736 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R18709:18736 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R18756:18772 SimpleC.EE.QCP_demos_LLM.kmp_lib <> prefix_presuffix1 thm
+R18775:18781 ListLib.Base.Positional <> sublist def
+R18801:18804 ListLib.Base.Positional <> Znth def
+R18819:18821 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R18756:18772 SimpleC.EE.QCP_demos_LLM.kmp_lib <> prefix_presuffix1 thm
+R18775:18781 ListLib.Base.Positional <> sublist def
+R18801:18804 ListLib.Base.Positional <> Znth def
+R18819:18821 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R18842:18859 ListLib.Base.Positional <> Zsublist_Zsublist0 thm
+R18842:18859 ListLib.Base.Positional <> Zsublist_Zsublist0 thm
+R18842:18859 ListLib.Base.Positional <> Zsublist_Zsublist0 thm
+prf 18934:18951 <> inner_step_sublist
+R18971:18974 Coq.Init.Datatypes <> list ind
+R18976:18976 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 18964:18968 <> str_p:194
+binder 18979:18983 <> vnext:195
+binder 18985:18986 <> ch:196
+binder 18988:18988 <> i:197
+binder 18990:18991 <> j1:198
+binder 18993:18994 <> j2:199
+R19007:19014 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19003:19005 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R19001:19002 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:198 var
+R19006:19006 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:197 var
+R19046:19053 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19015:19024 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step ind
+R19026:19030 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:194 var
+R19032:19036 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:195 var
+R19038:19039 SimpleC.EE.QCP_demos_LLM.kmp_lib <> ch:196 var
+R19041:19042 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:198 var
+R19044:19045 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:199 var
+R19054:19063 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step ind
+R19066:19072 ListLib.Base.Positional <> sublist def
+R19078:19082 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:194 var
+R19076:19076 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:197 var
+R19085:19089 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:195 var
+R19091:19092 SimpleC.EE.QCP_demos_LLM.kmp_lib <> ch:196 var
+R19094:19095 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:198 var
+R19097:19098 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:199 var
+R19177:19188 ListLib.General.Length <> Znth_sublist thm
+R19177:19188 ListLib.General.Length <> Znth_sublist thm
+R19177:19188 ListLib.General.Length <> Znth_sublist thm
+R19211:19213 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R19211:19213 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+prf 19254:19272 <> inner_steps_sublist
+R19292:19295 Coq.Init.Datatypes <> list ind
+R19297:19297 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 19285:19289 <> str_p:200
+binder 19300:19304 <> vnext:201
+binder 19306:19307 <> ch:202
+binder 19309:19310 <> j1:203
+binder 19312:19313 <> j2:204
+R19334:19341 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19320:19327 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R19329:19333 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:201 var
+R19370:19377 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19344:19347 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R19350:19352 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R19348:19349 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:203 var
+R19348:19349 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:203 var
+R19366:19368 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R19353:19359 Coq.ZArith.Zcomplements <> Zlength def
+R19361:19365 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:201 var
+R19410:19417 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19378:19388 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps def
+R19390:19394 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:200 var
+R19396:19400 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:201 var
+R19402:19403 SimpleC.EE.QCP_demos_LLM.kmp_lib <> ch:202 var
+R19405:19406 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:203 var
+R19408:19409 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:204 var
+R19418:19428 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps def
+R19431:19437 ListLib.Base.Positional <> sublist def
+R19461:19465 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:200 var
+R19455:19457 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R19442:19448 Coq.ZArith.Zcomplements <> Zlength def
+R19450:19454 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:201 var
+R19468:19472 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:201 var
+R19474:19475 SimpleC.EE.QCP_demos_LLM.kmp_lib <> ch:202 var
+R19477:19478 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:203 var
+R19480:19481 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:204 var
+R19552:19568 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_j_decr thm
+R19552:19568 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_j_decr thm
+R19601:19618 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_sublist thm
+R19640:19642 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R19627:19633 Coq.ZArith.Zcomplements <> Zlength def
+R19601:19618 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_sublist thm
+R19640:19642 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R19627:19633 Coq.ZArith.Zcomplements <> Zlength def
+prf 19762:19789 <> inner_steps_sound_for_constr
+R19809:19812 Coq.Init.Datatypes <> list ind
+R19814:19814 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 19802:19806 <> str_p:205
+binder 19817:19821 <> vnext:206
+binder 19823:19823 <> i:207
+binder 19825:19826 <> j1:208
+binder 19828:19829 <> j2:209
+R19888:19895 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19836:19846 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps def
+R19848:19852 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:205 var
+R19854:19858 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:206 var
+R19861:19864 ListLib.Base.Positional <> Znth def
+R19874:19880 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R19868:19872 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:205 var
+R19866:19866 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:207 var
+R19883:19884 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:208 var
+R19886:19887 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:209 var
+R19926:19933 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19909:19912 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R19896:19902 Coq.ZArith.Zcomplements <> Zlength def
+R19904:19908 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:206 var
+R19913:19919 Coq.ZArith.Zcomplements <> Zlength def
+R19921:19925 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:205 var
+R19948:19955 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19934:19941 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R19943:19947 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:206 var
+R19977:19984 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19969:19971 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19956:19962 Coq.ZArith.Zcomplements <> Zlength def
+R19964:19968 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:206 var
+R19973:19975 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R19972:19972 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:207 var
+R20004:20011 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19987:19989 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19985:19986 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:208 var
+R19990:19993 ListLib.Base.Positional <> Znth def
+R19997:20001 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:206 var
+R19995:19995 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:207 var
+R20012:20012 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20131:20139 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 20020:20020 <> k:210
+R20051:20061 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20031:20033 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R20035:20037 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R20034:20034 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:210 var
+R20034:20034 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:210 var
+R20038:20044 Coq.ZArith.Zcomplements <> Zlength def
+R20046:20050 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:206 var
+R20062:20079 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R20082:20088 ListLib.Base.Positional <> sublist def
+R20100:20104 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:205 var
+R20094:20096 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R20093:20093 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:210 var
+R20107:20111 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:205 var
+R20114:20117 ListLib.Base.Positional <> Znth def
+R20121:20125 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:206 var
+R20119:20119 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:210 var
+R20130:20130 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:210 var
+R20261:20268 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20195:20203 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R20260:20260 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R20140:20151 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R20154:20160 ListLib.Base.Positional <> sublist def
+R20166:20170 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:205 var
+R20164:20164 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:207 var
+R20173:20177 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:205 var
+R20182:20184 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R20180:20181 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:208 var
+R20190:20192 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R20189:20189 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:207 var
+R20211:20219 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R20206:20208 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20204:20205 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:208 var
+R20220:20228 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R20231:20237 ListLib.Base.Positional <> sublist def
+R20243:20247 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:205 var
+R20241:20241 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:207 var
+R20250:20254 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:205 var
+R20256:20257 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j1:208 var
+R20259:20259 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:207 var
+R20324:20332 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R20389:20389 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R20269:20280 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R20283:20289 ListLib.Base.Positional <> sublist def
+R20295:20299 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:205 var
+R20293:20293 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:207 var
+R20302:20306 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:205 var
+R20311:20313 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R20309:20310 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:209 var
+R20319:20321 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R20318:20318 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:207 var
+R20340:20348 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R20335:20337 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20333:20334 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:209 var
+R20349:20357 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R20360:20366 ListLib.Base.Positional <> sublist def
+R20372:20376 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:205 var
+R20370:20370 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:207 var
+R20379:20383 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:205 var
+R20385:20386 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j2:209 var
+R20388:20388 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:207 var
+R20424:20436 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R20424:20436 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R20454:20481 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R20454:20481 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R20497:20515 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_sublist thm
+R20522:20525 ListLib.Base.Positional <> Znth def
+R20535:20541 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R20497:20515 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_sublist thm
+R20522:20525 ListLib.Base.Positional <> Znth def
+R20535:20541 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.default var
+R20580:20596 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_sound thm
+R20580:20596 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_sound thm
+R20624:20638 ListLib.General.Length <> Zlength_sublist thm
+R20624:20638 ListLib.General.Length <> Zlength_sublist thm
+R20624:20638 ListLib.General.Length <> Zlength_sublist thm
+R20745:20747 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R20741:20743 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R20745:20747 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R20741:20743 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R20857:20874 ListLib.Base.Positional <> Zsublist_Zsublist0 thm
+R20857:20874 ListLib.Base.Positional <> Zsublist_Zsublist0 thm
+R20857:20874 ListLib.Base.Positional <> Zsublist_Zsublist0 thm
+R20918:20934 SimpleC.EE.QCP_demos_LLM.kmp_lib <> prefix_presuffix2 thm
+R20918:20934 SimpleC.EE.QCP_demos_LLM.kmp_lib <> prefix_presuffix2 thm
+R20956:20983 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R20956:20983 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R21062:21078 SimpleC.EE.QCP_demos_LLM.kmp_lib <> prefix_presuffix2 thm
+R21062:21078 SimpleC.EE.QCP_demos_LLM.kmp_lib <> prefix_presuffix2 thm
+R21115:21129 ListLib.General.Length <> Zlength_sublist thm
+R21115:21129 ListLib.General.Length <> Zlength_sublist thm
+R21115:21129 ListLib.General.Length <> Zlength_sublist thm
+prf 21169:21185 <> constr_step_sound
+R21205:21208 Coq.Init.Datatypes <> list ind
+R21210:21210 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 21198:21202 <> str_p:211
+binder 21213:21217 <> vnext:212
+binder 21219:21224 <> vnext':213
+R21261:21268 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21231:21241 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step ind
+R21243:21247 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:211 var
+R21249:21253 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:212 var
+R21255:21260 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':213 var
+R21299:21306 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21282:21285 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R21269:21275 Coq.ZArith.Zcomplements <> Zlength def
+R21277:21281 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:212 var
+R21286:21292 Coq.ZArith.Zcomplements <> Zlength def
+R21294:21298 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:211 var
+R21321:21328 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21307:21314 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R21316:21320 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:212 var
+R21329:21329 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21448:21457 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21578:21578 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 21337:21337 <> k:214
+R21368:21378 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21348:21350 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R21352:21354 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R21351:21351 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:214 var
+R21351:21351 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:214 var
+R21355:21361 Coq.ZArith.Zcomplements <> Zlength def
+R21363:21367 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:212 var
+R21379:21396 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R21399:21405 ListLib.Base.Positional <> sublist def
+R21417:21421 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:211 var
+R21411:21413 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R21410:21410 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:214 var
+R21424:21428 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:211 var
+R21431:21434 ListLib.Base.Positional <> Znth def
+R21438:21442 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:212 var
+R21436:21436 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:214 var
+R21447:21447 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:214 var
+binder 21465:21465 <> k:215
+R21497:21507 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21476:21478 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R21480:21482 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R21479:21479 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:215 var
+R21479:21479 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:215 var
+R21483:21489 Coq.ZArith.Zcomplements <> Zlength def
+R21491:21496 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':213 var
+R21508:21525 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R21528:21534 ListLib.Base.Positional <> sublist def
+R21546:21550 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:211 var
+R21540:21542 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R21539:21539 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:215 var
+R21553:21557 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:211 var
+R21560:21563 ListLib.Base.Positional <> Znth def
+R21567:21572 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':213 var
+R21565:21565 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:215 var
+R21577:21577 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:215 var
+R21634:21640 Coq.Logic.Classical_Prop <> classic prfax
+R21644:21646 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R21647:21653 Coq.ZArith.Zcomplements <> Zlength def
+R21634:21640 Coq.Logic.Classical_Prop <> classic prfax
+R21644:21646 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R21647:21653 Coq.ZArith.Zcomplements <> Zlength def
+R21719:21731 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R21719:21731 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R21748:21756 ListLib.General.Length <> app_Znth1 thm
+R21748:21756 ListLib.General.Length <> app_Znth1 thm
+R21748:21756 ListLib.General.Length <> app_Znth1 thm
+R21794:21796 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21797:21803 Coq.ZArith.Zcomplements <> Zlength def
+R21794:21796 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21797:21803 Coq.ZArith.Zcomplements <> Zlength def
+R21831:21841 ListLib.General.Length <> Zlength_app thm
+R21831:21841 ListLib.General.Length <> Zlength_app thm
+R21831:21841 ListLib.General.Length <> Zlength_app thm
+R21866:21872 Coq.ZArith.Zcomplements <> Zlength def
+R21874:21874 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R21880:21880 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R21876:21878 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R21866:21872 Coq.ZArith.Zcomplements <> Zlength def
+R21874:21874 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R21880:21880 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R21876:21878 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R21960:21968 ListLib.General.Length <> app_Znth2 thm
+R21960:21968 ListLib.General.Length <> app_Znth2 thm
+R21960:21968 ListLib.General.Length <> app_Znth2 thm
+R22006:22008 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R21993:21999 Coq.ZArith.Zcomplements <> Zlength def
+R22009:22015 Coq.ZArith.Zcomplements <> Zlength def
+R22006:22008 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R21993:21999 Coq.ZArith.Zcomplements <> Zlength def
+R22009:22015 Coq.ZArith.Zcomplements <> Zlength def
+R22053:22056 ListLib.Base.Positional <> Znth def
+R22060:22060 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R22066:22066 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R22062:22064 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R22078:22080 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R22053:22056 ListLib.Base.Positional <> Znth def
+R22060:22060 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R22066:22066 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R22062:22064 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R22078:22080 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R22126:22128 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R22122:22124 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R22126:22128 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R22122:22124 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R22166:22178 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R22166:22178 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R22200:22227 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R22200:22227 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R22247:22274 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_sound_for_constr thm
+R22247:22274 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_sound_for_constr thm
+R22338:22370 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_begin_sound_for_constr thm
+R22338:22370 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_begin_sound_for_constr thm
+R22449:22466 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_j_decr thm
+R22449:22466 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_j_decr thm
+R22553:22576 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix_match thm
+R22553:22576 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix_match thm
+R22651:22662 ListLib.General.Length <> Znth_sublist thm
+R22651:22662 ListLib.General.Length <> Znth_sublist thm
+R22651:22662 ListLib.General.Length <> Znth_sublist thm
+R22690:22692 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R22690:22692 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R22740:22746 Coq.Logic.Classical_Prop <> classic prfax
+R22750:22752 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R22753:22759 Coq.ZArith.Zcomplements <> Zlength def
+R22740:22746 Coq.Logic.Classical_Prop <> classic prfax
+R22750:22752 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R22753:22759 Coq.ZArith.Zcomplements <> Zlength def
+R22825:22837 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R22825:22837 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R22854:22862 ListLib.General.Length <> app_Znth1 thm
+R22854:22862 ListLib.General.Length <> app_Znth1 thm
+R22854:22862 ListLib.General.Length <> app_Znth1 thm
+R22900:22902 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22903:22909 Coq.ZArith.Zcomplements <> Zlength def
+R22900:22902 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22903:22909 Coq.ZArith.Zcomplements <> Zlength def
+R22937:22947 ListLib.General.Length <> Zlength_app thm
+R22937:22947 ListLib.General.Length <> Zlength_app thm
+R22937:22947 ListLib.General.Length <> Zlength_app thm
+R22972:22978 Coq.ZArith.Zcomplements <> Zlength def
+R22980:22980 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R22982:22982 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R22972:22978 Coq.ZArith.Zcomplements <> Zlength def
+R22980:22980 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R22982:22982 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R23062:23070 ListLib.General.Length <> app_Znth2 thm
+R23062:23070 ListLib.General.Length <> app_Znth2 thm
+R23062:23070 ListLib.General.Length <> app_Znth2 thm
+R23108:23110 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R23095:23101 Coq.ZArith.Zcomplements <> Zlength def
+R23111:23117 Coq.ZArith.Zcomplements <> Zlength def
+R23108:23110 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R23095:23101 Coq.ZArith.Zcomplements <> Zlength def
+R23111:23117 Coq.ZArith.Zcomplements <> Zlength def
+R23155:23158 ListLib.Base.Positional <> Znth def
+R23162:23162 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R23164:23164 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R23155:23158 ListLib.Base.Positional <> Znth def
+R23162:23162 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R23164:23164 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R23220:23222 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R23216:23218 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R23220:23222 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R23216:23218 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R23260:23272 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R23260:23272 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(len_nonneg)' not
+R23294:23321 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R23294:23321 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP :::x_'.(in_range_gen)' not
+R23341:23368 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_sound_for_constr thm
+R23341:23368 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_sound_for_constr thm
+R23432:23464 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_begin_sound_for_constr thm
+R23432:23464 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_begin_sound_for_constr thm
+R23537:23563 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix_no_match thm
+R23537:23563 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix_no_match thm
+R23598:23600 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R23598:23600 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+prf 23652:23684 <> clos_refl_trans_constr_step_sound
+R23704:23707 Coq.Init.Datatypes <> list ind
+R23709:23709 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 23697:23701 <> str_p:216
+binder 23712:23716 <> vnext:217
+binder 23718:23723 <> vnext':218
+R23778:23785 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23730:23744 SetsClass.RelsDomain <> clos_refl_trans def
+R23766:23770 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:217 var
+R23772:23777 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':218 var
+R23747:23757 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step ind
+R23759:23763 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:216 var
+R23821:23828 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23800:23803 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R23786:23792 Coq.ZArith.Zcomplements <> Zlength def
+R23794:23799 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':218 var
+R23817:23819 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R23804:23810 Coq.ZArith.Zcomplements <> Zlength def
+R23812:23816 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:216 var
+R23843:23850 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23829:23836 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R23838:23842 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:217 var
+R23851:23851 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23970:23979 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24100:24100 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 23859:23859 <> k:219
+R23890:23900 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23870:23872 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R23874:23876 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R23873:23873 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:219 var
+R23873:23873 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:219 var
+R23877:23883 Coq.ZArith.Zcomplements <> Zlength def
+R23885:23889 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:217 var
+R23901:23918 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R23921:23927 ListLib.Base.Positional <> sublist def
+R23939:23943 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:216 var
+R23933:23935 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R23932:23932 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:219 var
+R23946:23950 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:216 var
+R23953:23956 ListLib.Base.Positional <> Znth def
+R23960:23964 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:217 var
+R23958:23958 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:219 var
+R23969:23969 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:219 var
+binder 23987:23987 <> k:220
+R24019:24029 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23998:24000 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R24002:24004 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R24001:24001 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:220 var
+R24001:24001 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:220 var
+R24005:24011 Coq.ZArith.Zcomplements <> Zlength def
+R24013:24018 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':218 var
+R24030:24047 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R24050:24056 ListLib.Base.Positional <> sublist def
+R24068:24072 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:216 var
+R24062:24064 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R24061:24061 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:220 var
+R24075:24079 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:216 var
+R24082:24085 ListLib.Base.Positional <> Znth def
+R24089:24094 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext':218 var
+R24087:24087 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:220 var
+R24099:24099 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:220 var
+R24226:24245 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_in_range thm
+R24226:24245 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_in_range thm
+R24322:24338 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_sound thm
+R24322:24338 SimpleC.EE.QCP_demos_LLM.kmp_lib <> constr_step_sound thm
+R24365:24400 SimpleC.EE.QCP_demos_LLM.kmp_lib <> clos_refl_trans_constr_step_in_range thm
+R24365:24400 SimpleC.EE.QCP_demos_LLM.kmp_lib <> clos_refl_trans_constr_step_in_range thm
+prf 24505:24536 <> inner_step_begin_sound_for_match
+R24562:24565 Coq.Init.Datatypes <> list ind
+R24567:24567 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 24549:24553 <> str_p:221
+binder 24555:24559 <> str_t:222
+binder 24570:24570 <> i:223
+binder 24572:24572 <> j:224
+R24613:24620 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24579:24596 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R24598:24602 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:221 var
+R24604:24608 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:222 var
+R24610:24610 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:224 var
+R24612:24612 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:223 var
+R24632:24639 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24622:24625 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R24627:24630 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R24626:24626 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:224 var
+R24626:24626 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:224 var
+R24631:24631 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:223 var
+R24680:24688 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R24724:24724 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R24640:24651 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub def
+R24653:24657 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:221 var
+R24659:24663 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:222 var
+R24667:24669 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R24666:24666 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:224 var
+R24675:24677 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R24674:24674 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:223 var
+R24695:24698 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R24690:24692 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24689:24689 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:224 var
+R24699:24707 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix def
+R24709:24713 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:221 var
+R24715:24719 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:222 var
+R24721:24721 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:224 var
+R24723:24723 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:223 var
+R24777:24793 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub_add1 thm
+R24777:24793 SimpleC.EE.QCP_demos_LLM.kmp_lib <> presuffix_ub_add1 thm
+prf 24826:24841 <> match_step_sound
+R24867:24870 Coq.Init.Datatypes <> list ind
+R24872:24872 SimpleC.EE.QCP_demos_LLM.kmp_lib <> KMP.A var
+binder 24854:24858 <> str_p:225
+binder 24860:24864 <> str_t:226
+binder 24875:24879 <> vnext:227
+binder 24881:24881 <> i:228
+binder 24883:24883 <> j:229
+binder 24885:24886 <> i':230
+binder 24888:24889 <> j':231
+R24940:24947 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24896:24905 SimpleC.EE.QCP_demos_LLM.kmp_lib <> match_step ind
+R24907:24911 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:225 var
+R24913:24917 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:226 var
+R24919:24923 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:227 var
+R24925:24925 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24927:24928 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24930:24930 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24926:24926 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:228 var
+R24929:24929 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:229 var
+R24932:24932 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24935:24936 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24939:24939 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24933:24934 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i':230 var
+R24937:24938 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j':231 var
+R24999:25006 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24981:24984 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R24961:24963 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24948:24954 Coq.ZArith.Zcomplements <> Zlength def
+R24956:24960 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:227 var
+R24977:24979 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R24964:24970 Coq.ZArith.Zcomplements <> Zlength def
+R24972:24976 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:225 var
+R24985:24992 SimpleC.EE.QCP_demos_LLM.kmp_lib <> in_range rec
+R24994:24998 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:227 var
+R25018:25025 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25008:25011 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R25013:25016 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<='_x not
+R25012:25012 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:229 var
+R25012:25012 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:229 var
+R25017:25017 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:228 var
+R25026:25026 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25145:25153 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 25034:25034 <> k:232
+R25065:25075 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25045:25047 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R25049:25051 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R25048:25048 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:232 var
+R25048:25048 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:232 var
+R25052:25058 Coq.ZArith.Zcomplements <> Zlength def
+R25060:25064 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:227 var
+R25076:25093 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R25096:25102 ListLib.Base.Positional <> sublist def
+R25114:25118 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:225 var
+R25108:25110 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R25107:25107 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:232 var
+R25121:25125 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:225 var
+R25128:25131 ListLib.Base.Positional <> Znth def
+R25135:25139 SimpleC.EE.QCP_demos_LLM.kmp_lib <> vnext:227 var
+R25133:25133 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:232 var
+R25144:25144 SimpleC.EE.QCP_demos_LLM.kmp_lib <> k:232 var
+R25188:25195 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25154:25171 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R25173:25177 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:225 var
+R25179:25183 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:226 var
+R25185:25185 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j:229 var
+R25187:25187 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i:228 var
+R25196:25213 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix def
+R25215:25219 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_p:225 var
+R25221:25225 SimpleC.EE.QCP_demos_LLM.kmp_lib <> str_t:226 var
+R25227:25228 SimpleC.EE.QCP_demos_LLM.kmp_lib <> j':231 var
+R25230:25231 SimpleC.EE.QCP_demos_LLM.kmp_lib <> i':230 var
+R25288:25304 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_sound thm
+R25288:25304 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_sound thm
+R25402:25419 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_j_decr thm
+R25402:25419 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_j_decr thm
+R25475:25506 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_begin_sound_for_match thm
+R25475:25506 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_begin_sound_for_match thm
+R25633:25656 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix_match thm
+R25633:25656 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix_match thm
+R25735:25751 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_sound thm
+R25735:25751 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_sound thm
+R25848:25865 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_j_decr thm
+R25848:25865 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_steps_j_decr thm
+R25920:25951 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_begin_sound_for_match thm
+R25920:25951 SimpleC.EE.QCP_demos_LLM.kmp_lib <> inner_step_begin_sound_for_match thm
+R26062:26088 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix_no_match thm
+R26062:26088 SimpleC.EE.QCP_demos_LLM.kmp_lib <> greatest_presuffix_no_match thm
+R26128:26130 SimpleC.EE.QCP_demos_LLM.kmp_lib KMP <> sec

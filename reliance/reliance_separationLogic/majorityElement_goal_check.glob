@@ -1,0 +1,10 @@
+DIGEST 92a278f24cba0f6d4a37d21cdf0098a3
+FSimpleC.EE.QCP_demos_LLM.majorityElement_goal_check
+R45:64 SimpleC.EE.QCP_demos_LLM.majorityElement_goal <> <> lib
+R66:91 SimpleC.EE.QCP_demos_LLM.majorityElement_proof_auto <> <> lib
+R93:120 SimpleC.EE.QCP_demos_LLM.majorityElement_proof_manual <> <> lib
+R148:157 SimpleC.EE.QCP_demos_LLM.majorityElement_goal VC_Correct <> mod
+mod 131:144 <> VC_Correctness
+R170:195 SimpleC.EE.QCP_demos_LLM.majorityElement_proof_auto <> <> modtype
+R208:235 SimpleC.EE.QCP_demos_LLM.majorityElement_proof_manual <> <> modtype
+R242:255 SimpleC.EE.QCP_demos_LLM.majorityElement_goal_check VC_Correctness <> mod

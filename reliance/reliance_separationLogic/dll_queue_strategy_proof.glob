@@ -1,0 +1,14 @@
+DIGEST ae0bd2f88b474843f68a0363c2b34322
+FSimpleC.EE.QCP_demos_LLM.dll_queue_strategy_proof
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:92 Coq.Lists.List <> <> lib
+R110:127 Coq.Strings.String <> <> lib
+R161:175 SimpleC.SL.SeparationLogic <> <> lib
+R223:245 SimpleC.EE.QCP_demos_LLM.dll_queue_strategy_goal <> <> lib
+R293:305 SimpleC.EE.QCP_demos_LLM.dll_queue_lib <> <> lib
+R315:327 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+prf 410:440 <> dll_queue_strategy0_correctness
+R444:462 SimpleC.EE.QCP_demos_LLM.dll_queue_strategy_goal <> dll_queue_strategy0 def
+prf 543:573 <> dll_queue_strategy1_correctness
+R577:595 SimpleC.EE.QCP_demos_LLM.dll_queue_strategy_goal <> dll_queue_strategy1 def

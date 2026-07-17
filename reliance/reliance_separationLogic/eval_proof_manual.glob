@@ -1,0 +1,390 @@
+DIGEST 4a0a80cdac82651016d6db3f8575ffed
+FSimpleC.EE.QCP_demos_LLM.eval_proof_manual
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:96 Coq.Strings.String <> <> lib
+R114:127 Coq.Lists.List <> <> lib
+R145:171 Coq.Classes.RelationClasses <> <> lib
+R189:209 Coq.Classes.Morphisms <> <> lib
+R227:245 Coq.micromega.Psatz <> <> lib
+R263:285 Coq.Sorting.Permutation <> <> lib
+R315:322 AUXLib.int_auto <> <> lib
+R324:329 AUXLib.Axioms <> <> lib
+R331:333 AUXLib.Feq <> <> lib
+R335:340 AUXLib.Idents <> <> lib
+R342:348 AUXLib.ListLib <> <> lib
+R350:353 AUXLib.VMap <> <> lib
+R371:389 SetsClass.SetsClass <> <> lib
+R399:410 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R444:446 SimpleC.SL.Mem <> <> lib
+R448:462 SimpleC.SL.SeparationLogic <> <> lib
+R510:518 SimpleC.EE.QCP_demos_LLM.eval_goal <> <> lib
+R536:573 Logic.LogicGenerator.demo932.Interface <> <> lib
+R680:692 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+R710:742 SimpleC.EE.QCP_demos_LLM.eval_lib <> <> lib
+prf 774:800 <> proof_of_eval_safety_wit_13
+R804:821 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_safety_wit_13 def
+R889:891 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R892:897 SimpleC.EE.QCP_demos_LLM.eval_lib <> T_plus constr
+R889:891 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R892:897 SimpleC.EE.QCP_demos_LLM.eval_lib <> T_plus constr
+R1081:1093 SimpleC.EE.QCP_demos_LLM.eval_lib <> bin_safe_cond def
+prf 1142:1168 <> proof_of_eval_safety_wit_15
+R1172:1189 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_safety_wit_15 def
+R1258:1260 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1261:1267 SimpleC.EE.QCP_demos_LLM.eval_lib <> T_minus constr
+R1258:1260 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1261:1267 SimpleC.EE.QCP_demos_LLM.eval_lib <> T_minus constr
+R1452:1464 SimpleC.EE.QCP_demos_LLM.eval_lib <> bin_safe_cond def
+prf 1513:1539 <> proof_of_eval_safety_wit_17
+R1543:1560 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_safety_wit_17 def
+R1629:1631 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1632:1636 SimpleC.EE.QCP_demos_LLM.eval_lib <> T_mul constr
+R1629:1631 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1632:1636 SimpleC.EE.QCP_demos_LLM.eval_lib <> T_mul constr
+R1821:1833 SimpleC.EE.QCP_demos_LLM.eval_lib <> bin_safe_cond def
+prf 1882:1908 <> proof_of_eval_safety_wit_19
+R1912:1929 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_safety_wit_19 def
+R1998:2000 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2001:2005 SimpleC.EE.QCP_demos_LLM.eval_lib <> T_div constr
+R1998:2000 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2001:2005 SimpleC.EE.QCP_demos_LLM.eval_lib <> T_div constr
+R2190:2202 SimpleC.EE.QCP_demos_LLM.eval_lib <> bin_safe_cond def
+prf 2251:2277 <> proof_of_eval_safety_wit_21
+R2281:2298 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_safety_wit_21 def
+R2367:2369 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2370:2374 SimpleC.EE.QCP_demos_LLM.eval_lib <> T_mod constr
+R2367:2369 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2370:2374 SimpleC.EE.QCP_demos_LLM.eval_lib <> T_mod constr
+R2559:2571 SimpleC.EE.QCP_demos_LLM.eval_lib <> bin_safe_cond def
+prf 2620:2646 <> proof_of_eval_safety_wit_28
+R2650:2667 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_safety_wit_28 def
+prf 2749:2775 <> proof_of_eval_safety_wit_31
+R2779:2796 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_safety_wit_31 def
+R2838:2840 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2841:2848 SimpleC.EE.QCP_demos_LLM.eval_lib <> T_uminus constr
+R2838:2840 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2841:2848 SimpleC.EE.QCP_demos_LLM.eval_lib <> T_uminus constr
+R2964:2980 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_un_cond thm
+R2964:2980 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_un_cond thm
+R3001:3012 SimpleC.EE.QCP_demos_LLM.eval_lib <> un_safe_cond def
+prf 3049:3075 <> proof_of_eval_safety_wit_32
+R3079:3096 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_safety_wit_32 def
+prf 3198:3223 <> proof_of_eval_entail_wit_1
+R3227:3243 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_entail_wit_1 def
+prf 3440:3465 <> proof_of_eval_entail_wit_2
+R3469:3485 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_entail_wit_2 def
+prf 3666:3691 <> proof_of_eval_entail_wit_3
+R3695:3711 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_entail_wit_3 def
+R3749:3769 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full_Zlength thm
+R4063:4077 Coq.ZArith.Zcomplements <> Zlength_correct thm
+R4063:4077 Coq.ZArith.Zcomplements <> Zlength_correct thm
+R4063:4077 Coq.ZArith.Zcomplements <> Zlength_correct thm
+prf 4252:4277 <> proof_of_eval_entail_wit_4
+R4281:4297 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_entail_wit_4 def
+R4484:4490 SimpleC.EE.QCP_demos_LLM.eval_lib <> BinOpID def
+R4484:4490 SimpleC.EE.QCP_demos_LLM.eval_lib <> BinOpID def
+prf 4539:4564 <> proof_of_eval_entail_wit_5
+R4568:4584 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_entail_wit_5 def
+R4720:4725 SimpleC.EE.QCP_demos_LLM.eval_lib <> UnOpID def
+R4720:4725 SimpleC.EE.QCP_demos_LLM.eval_lib <> UnOpID def
+R4869:4871 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4872:4880 SimpleC.EE.QCP_demos_LLM.eval_lib <> expr_eval def
+R4869:4871 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4872:4880 SimpleC.EE.QCP_demos_LLM.eval_lib <> expr_eval def
+R4899:4907 SimpleC.EE.QCP_demos_LLM.eval_lib <> expr_eval def
+R4899:4907 SimpleC.EE.QCP_demos_LLM.eval_lib <> expr_eval def
+R4954:4956 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4939:4947 SimpleC.EE.QCP_demos_LLM.eval_lib <> expr_eval def
+R4954:4956 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4939:4947 SimpleC.EE.QCP_demos_LLM.eval_lib <> expr_eval def
+R4971:4979 SimpleC.EE.QCP_demos_LLM.eval_lib <> expr_eval def
+R4971:4979 SimpleC.EE.QCP_demos_LLM.eval_lib <> expr_eval def
+R5056:5059 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R5056:5059 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R5074:5078 Coq.ZArith.BinInt Z eqb def
+R5074:5078 Coq.ZArith.BinInt Z eqb def
+R5206:5209 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R5206:5209 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R5224:5228 Coq.ZArith.BinInt Z eqb def
+R5224:5228 Coq.ZArith.BinInt Z eqb def
+R5362:5366 Coq.ZArith.BinInt Z eqb def
+R5362:5366 Coq.ZArith.BinInt Z eqb def
+R5534:5538 Coq.ZArith.BinInt Z ltb def
+R5534:5538 Coq.ZArith.BinInt Z ltb def
+R5705:5709 Coq.ZArith.BinInt Z leb def
+R5705:5709 Coq.ZArith.BinInt Z leb def
+R5876:5880 Coq.ZArith.BinInt Z geb def
+R5876:5880 Coq.ZArith.BinInt Z geb def
+R6086:6090 Coq.ZArith.BinInt Z gtb def
+R6086:6090 Coq.ZArith.BinInt Z gtb def
+R6312:6315 Coq.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R6297:6305 SimpleC.EE.QCP_demos_LLM.eval_lib <> expr_eval def
+R6312:6315 Coq.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R6297:6305 SimpleC.EE.QCP_demos_LLM.eval_lib <> expr_eval def
+R6375:6379 Coq.ZArith.BinInt Z eqb def
+R6382:6390 SimpleC.EE.QCP_demos_LLM.eval_lib <> expr_eval def
+R6417:6424 Coq.ZArith.BinInt Z eqb_eq thm
+R6440:6448 Coq.ZArith.BinInt Z eqb_neq thm
+R6152:6156 Coq.ZArith.BinInt Z gtb def
+R6186:6193 Coq.ZArith.BinInt Z gtb_lt thm
+R6211:6219 Coq.ZArith.BinInt Z gtb_ltb thm
+R6236:6243 Coq.ZArith.BinInt Z ltb_ge thm
+R5942:5946 Coq.ZArith.BinInt Z geb def
+R5976:5983 Coq.ZArith.BinInt Z geb_le thm
+R6001:6009 Coq.ZArith.BinInt Z geb_leb thm
+R6026:6033 Coq.ZArith.BinInt Z leb_gt thm
+R5771:5775 Coq.ZArith.BinInt Z leb def
+R5799:5806 Coq.ZArith.BinInt Z leb_le thm
+R5822:5829 Coq.ZArith.BinInt Z leb_gt thm
+R5600:5604 Coq.ZArith.BinInt Z ltb def
+R5628:5635 Coq.ZArith.BinInt Z ltb_lt thm
+R5651:5658 Coq.ZArith.BinInt Z ltb_ge thm
+R5428:5432 Coq.ZArith.BinInt Z eqb def
+R5456:5463 Coq.ZArith.BinInt Z eqb_eq thm
+R5479:5487 Coq.ZArith.BinInt Z eqb_neq thm
+R5290:5294 Coq.ZArith.BinInt Z eqb def
+R5318:5325 Coq.ZArith.BinInt Z eqb_eq thm
+R5140:5144 Coq.ZArith.BinInt Z eqb def
+R5168:5175 Coq.ZArith.BinInt Z eqb_eq thm
+R6520:6522 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6520:6522 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6530:6533 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6560:6560 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6540:6543 Coq.Strings.String <> ::string_scope:x_'=?'_x not
+R6530:6533 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6560:6560 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6540:6543 Coq.Strings.String <> ::string_scope:x_'=?'_x not
+R6606:6608 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6606:6608 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6615:6618 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6645:6645 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6625:6628 Coq.Strings.String <> ::string_scope:x_'=?'_x not
+R6615:6618 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6645:6645 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6625:6628 Coq.Strings.String <> ::string_scope:x_'=?'_x not
+R6688:6691 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R6688:6691 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R6698:6701 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6728:6728 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6708:6711 Coq.Strings.String <> ::string_scope:x_'=?'_x not
+R6698:6701 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6728:6728 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6708:6711 Coq.Strings.String <> ::string_scope:x_'=?'_x not
+R6854:6857 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R6854:6857 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R6865:6868 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6895:6895 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6875:6878 Coq.Strings.String <> ::string_scope:x_'=?'_x not
+R6865:6868 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6895:6895 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6875:6878 Coq.Strings.String <> ::string_scope:x_'=?'_x not
+R6950:6954 Coq.ZArith.BinInt Z eqb def
+R6978:6985 Coq.ZArith.BinInt Z eqb_eq thm
+R6783:6787 Coq.ZArith.BinInt Z eqb def
+R6811:6818 Coq.ZArith.BinInt Z eqb_eq thm
+R7176:7178 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7165:7171 SimpleC.EE.QCP_demos_LLM.eval_lib <> BinOpID def
+R7176:7178 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7165:7171 SimpleC.EE.QCP_demos_LLM.eval_lib <> BinOpID def
+R7260:7262 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7263:7269 SimpleC.EE.QCP_demos_LLM.eval_lib <> BinOpID def
+R7260:7262 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7263:7269 SimpleC.EE.QCP_demos_LLM.eval_lib <> BinOpID def
+R7361:7363 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7351:7356 SimpleC.EE.QCP_demos_LLM.eval_lib <> UnOpID def
+R7361:7363 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7351:7356 SimpleC.EE.QCP_demos_LLM.eval_lib <> UnOpID def
+R7445:7447 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7448:7453 SimpleC.EE.QCP_demos_LLM.eval_lib <> UnOpID def
+R7445:7447 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7448:7453 SimpleC.EE.QCP_demos_LLM.eval_lib <> UnOpID def
+R7536:7540 SimpleC.EE.QCP_demos_LLM.eval_lib <> binop ind
+R7536:7540 SimpleC.EE.QCP_demos_LLM.eval_lib <> binop ind
+R7600:7603 SimpleC.EE.QCP_demos_LLM.eval_lib <> unop ind
+R7600:7603 SimpleC.EE.QCP_demos_LLM.eval_lib <> unop ind
+R7703:7705 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'EX'_x_'..'_x_','_x not
+R7711:7712 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'EX'_x_'..'_x_','_x not
+R7710:7710 Coq.Numbers.BinNums <> Z ind
+R7713:7715 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'EX'_x_'..'_x_','_x not
+R7721:7722 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'EX'_x_'..'_x_','_x not
+R7720:7720 Coq.Numbers.BinNums <> Z ind
+R7703:7705 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'EX'_x_'..'_x_','_x not
+R7711:7712 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'EX'_x_'..'_x_','_x not
+R7710:7710 Coq.Numbers.BinNums <> Z ind
+R7713:7715 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'EX'_x_'..'_x_','_x not
+R7721:7722 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'EX'_x_'..'_x_','_x not
+R7720:7720 Coq.Numbers.BinNums <> Z ind
+R7823:7825 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'EX'_x_'..'_x_','_x not
+R7831:7832 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'EX'_x_'..'_x_','_x not
+R7830:7830 Coq.Numbers.BinNums <> Z ind
+R7823:7825 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'EX'_x_'..'_x_','_x not
+R7831:7832 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'EX'_x_'..'_x_','_x not
+R7830:7830 Coq.Numbers.BinNums <> Z ind
+R7874:7874 Coq.Numbers.BinNums <> Z ind
+R7874:7874 Coq.Numbers.BinNums <> Z ind
+R7764:7764 Coq.Numbers.BinNums <> Z ind
+R7764:7764 Coq.Numbers.BinNums <> Z ind
+R7772:7772 Coq.Numbers.BinNums <> Z ind
+R7772:7772 Coq.Numbers.BinNums <> Z ind
+R8102:8104 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8105:8110 SimpleC.EE.QCP_demos_LLM.eval_lib <> EBinop constr
+R8102:8104 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8105:8110 SimpleC.EE.QCP_demos_LLM.eval_lib <> EBinop constr
+R8158:8179 SimpleC.EE.QCP_demos_LLM.eval_lib <> store_expr_binop_intro thm
+R8216:8228 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full def
+R8274:8276 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8277:8282 SimpleC.EE.QCP_demos_LLM.eval_lib <> EBinop constr
+R8274:8276 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8277:8282 SimpleC.EE.QCP_demos_LLM.eval_lib <> EBinop constr
+R8318:8327 SimpleC.EE.QCP_demos_LLM.eval_lib <> store_expr def
+R8351:8360 SimpleC.EE.QCP_demos_LLM.eval_lib <> store_expr def
+R8410:8420 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Int'_'|->'_x not
+R8386:8388 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R8409:8409 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R8399:8405 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R8390:8392 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R8454:8456 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8457:8462 SimpleC.EE.QCP_demos_LLM.eval_lib <> EBinop constr
+R8454:8456 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8457:8462 SimpleC.EE.QCP_demos_LLM.eval_lib <> EBinop constr
+R8545:8555 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Int'_'|->'_x not
+R8498:8500 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R8544:8544 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R8534:8539 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'.ₛ'_x not
+R8521:8526 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'.ₛ'_x not
+R8511:8517 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R8502:8504 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R8556:8562 SimpleC.EE.QCP_demos_LLM.eval_lib <> BinOpID def
+R8634:8644 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Ptr'_'|->'_x not
+R8585:8587 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R8633:8633 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R8621:8626 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'.ₛ'_x not
+R8608:8613 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'.ₛ'_x not
+R8598:8604 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R8589:8591 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R8710:8720 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Ptr'_'|->'_x not
+R8660:8662 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R8709:8709 SimpleC.SL.CNotation <> :::'&('_x_')' not
+R8696:8701 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'.ₛ'_x not
+R8683:8688 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'.ₛ'_x not
+R8673:8679 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'->ₛ'_x not
+R8664:8666 SimpleC.SL.CNotation <> :lvalue_expr_entry::x_'#'_x not
+R8819:8821 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8822:8828 SimpleC.EE.QCP_demos_LLM.eval_lib <> BinOpID def
+R8819:8821 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8822:8828 SimpleC.EE.QCP_demos_LLM.eval_lib <> BinOpID def
+R8843:8845 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8843:8845 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8933:8935 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8936:8942 SimpleC.EE.QCP_demos_LLM.eval_lib <> BinOpID def
+R8933:8935 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8936:8942 SimpleC.EE.QCP_demos_LLM.eval_lib <> BinOpID def
+R8956:8958 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8956:8958 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9073:9075 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9073:9075 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9087:9089 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9090:9095 SimpleC.EE.QCP_demos_LLM.eval_lib <> EBinop constr
+R9087:9089 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9090:9095 SimpleC.EE.QCP_demos_LLM.eval_lib <> EBinop constr
+R9118:9120 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9121:9127 SimpleC.EE.QCP_demos_LLM.eval_lib <> BinOpID def
+R9118:9120 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9121:9127 SimpleC.EE.QCP_demos_LLM.eval_lib <> BinOpID def
+prf 9287:9312 <> proof_of_eval_return_wit_1
+R9316:9332 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_1 def
+prf 9372:9397 <> proof_of_eval_return_wit_2
+R9401:9417 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_2 def
+prf 9474:9499 <> proof_of_eval_return_wit_3
+R9503:9519 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_3 def
+R9562:9566 Coq.ZArith.BinInt Z eqb def
+R9569:9577 SimpleC.EE.QCP_demos_LLM.eval_lib <> expr_eval def
+R9562:9566 Coq.ZArith.BinInt Z eqb def
+R9569:9577 SimpleC.EE.QCP_demos_LLM.eval_lib <> expr_eval def
+R9607:9614 Coq.ZArith.BinInt Z eqb_eq thm
+R9607:9614 Coq.ZArith.BinInt Z eqb_eq thm
+R9639:9647 Coq.ZArith.BinInt Z eqb_neq thm
+R9639:9647 Coq.ZArith.BinInt Z eqb_neq thm
+prf 9673:9698 <> proof_of_eval_return_wit_4
+R9702:9718 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_4 def
+prf 9794:9819 <> proof_of_eval_return_wit_5
+R9823:9839 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_5 def
+prf 9915:9940 <> proof_of_eval_return_wit_6
+R9944:9960 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_6 def
+prf 10036:10061 <> proof_of_eval_return_wit_7
+R10065:10081 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_7 def
+prf 10157:10182 <> proof_of_eval_return_wit_8
+R10186:10202 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_8 def
+prf 10278:10303 <> proof_of_eval_return_wit_9
+R10307:10323 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_9 def
+prf 10399:10425 <> proof_of_eval_return_wit_10
+R10429:10446 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_10 def
+prf 10522:10548 <> proof_of_eval_return_wit_11
+R10552:10569 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_11 def
+prf 10645:10671 <> proof_of_eval_return_wit_12
+R10675:10692 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_12 def
+prf 10768:10794 <> proof_of_eval_return_wit_13
+R10798:10815 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_13 def
+prf 10891:10917 <> proof_of_eval_return_wit_14
+R10921:10938 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_14 def
+prf 11014:11040 <> proof_of_eval_return_wit_15
+R11044:11061 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_15 def
+prf 11137:11163 <> proof_of_eval_return_wit_16
+R11167:11184 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_16 def
+prf 11260:11286 <> proof_of_eval_return_wit_17
+R11290:11307 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_17 def
+prf 11383:11409 <> proof_of_eval_return_wit_18
+R11413:11430 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_18 def
+prf 11506:11532 <> proof_of_eval_return_wit_19
+R11536:11553 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_19 def
+prf 11629:11655 <> proof_of_eval_return_wit_20
+R11659:11676 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_20 def
+prf 11752:11778 <> proof_of_eval_return_wit_21
+R11782:11799 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_21 def
+prf 11875:11901 <> proof_of_eval_return_wit_22
+R11905:11922 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_22 def
+prf 11998:12024 <> proof_of_eval_return_wit_23
+R12028:12045 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_23 def
+prf 12121:12147 <> proof_of_eval_return_wit_24
+R12151:12168 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_24 def
+prf 12244:12270 <> proof_of_eval_return_wit_25
+R12274:12291 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_25 def
+prf 12367:12393 <> proof_of_eval_return_wit_26
+R12397:12414 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_26 def
+prf 12490:12516 <> proof_of_eval_return_wit_27
+R12520:12537 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_27 def
+prf 12577:12603 <> proof_of_eval_return_wit_28
+R12607:12624 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_return_wit_28 def
+prf 12665:12702 <> proof_of_eval_partial_solve_wit_2_pure
+R12706:12734 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_partial_solve_wit_2_pure def
+R12794:12811 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_bin_left thm
+R12794:12811 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_bin_left thm
+prf 12825:12862 <> proof_of_eval_partial_solve_wit_3_pure
+R12866:12894 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_partial_solve_wit_3_pure def
+R12954:12972 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_bin_right thm
+R12954:12972 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_bin_right thm
+prf 12986:13023 <> proof_of_eval_partial_solve_wit_4_pure
+R13027:13055 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_partial_solve_wit_4_pure def
+R13115:13132 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_bin_left thm
+R13115:13132 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_bin_left thm
+prf 13146:13183 <> proof_of_eval_partial_solve_wit_5_pure
+R13187:13215 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_partial_solve_wit_5_pure def
+R13275:13293 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_bin_right thm
+R13275:13293 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_bin_right thm
+prf 13307:13344 <> proof_of_eval_partial_solve_wit_6_pure
+R13348:13376 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_partial_solve_wit_6_pure def
+R13436:13453 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_bin_left thm
+R13436:13453 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_bin_left thm
+prf 13467:13504 <> proof_of_eval_partial_solve_wit_7_pure
+R13508:13536 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_partial_solve_wit_7_pure def
+R13596:13614 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_bin_right thm
+R13596:13614 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_bin_right thm
+prf 13628:13665 <> proof_of_eval_partial_solve_wit_8_pure
+R13669:13697 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_partial_solve_wit_8_pure def
+R13757:13772 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_un_arg thm
+R13757:13772 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_un_arg thm
+prf 13786:13823 <> proof_of_eval_partial_solve_wit_9_pure
+R13827:13855 SimpleC.EE.QCP_demos_LLM.eval_goal <> eval_partial_solve_wit_9_pure def
+R13915:13930 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_un_arg thm
+R13915:13930 SimpleC.EE.QCP_demos_LLM.eval_lib <> safe_eval_un_arg thm

@@ -1,0 +1,10 @@
+DIGEST 518787e7724c29d1be8b6c616a1ac811
+FSimpleC.EE.QCP_demos_LLM.chars_goal_check
+R45:54 SimpleC.EE.QCP_demos_LLM.chars_goal <> <> lib
+R56:71 SimpleC.EE.QCP_demos_LLM.chars_proof_auto <> <> lib
+R73:90 SimpleC.EE.QCP_demos_LLM.chars_proof_manual <> <> lib
+R118:127 SimpleC.EE.QCP_demos_LLM.chars_goal VC_Correct <> mod
+mod 101:114 <> VC_Correctness
+R140:155 SimpleC.EE.QCP_demos_LLM.chars_proof_auto <> <> modtype
+R168:185 SimpleC.EE.QCP_demos_LLM.chars_proof_manual <> <> modtype
+R192:205 SimpleC.EE.QCP_demos_LLM.chars_goal_check VC_Correctness <> mod

@@ -1,0 +1,121 @@
+DIGEST e8e30776d2d8a5ab38185c185ebd6531
+FSimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:92 Coq.Lists.List <> <> lib
+R110:127 Coq.Strings.String <> <> lib
+R145:163 Coq.micromega.Psatz <> <> lib
+R197:211 SimpleC.SL.SeparationLogic <> <> lib
+R221:233 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+R251:282 SimpleC.EE.QCP_demos_LLM.sll_lib <> <> lib
+R300:337 SimpleC.EE.QCP_demos_LLM.sll_queue_lib <> <> lib
+def 425:443 <> sll_queue_strategy0
+R462:462 Coq.Numbers.BinNums <> Z ind
+binder 458:458 <> p:1
+R473:476 Coq.Init.Datatypes <> list ind
+R478:478 Coq.Numbers.BinNums <> Z ind
+binder 466:467 <> l0:2
+R528:540 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'|--'_x not
+R489:496 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R487:488 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'TT' not
+R500:509 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R526:527 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R497:499 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'emp' not
+R510:520 SimpleC.EE.QCP_demos_LLM.sll_queue_lib <> store_queue def
+R522:522 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> p:1 var
+R524:525 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> l0:2 var
+R541:546 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R560:575 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R703:710 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R549:556 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R547:548 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'TT' not
+R557:559 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'emp' not
+R576:580 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'ALL'_x_'..'_x_','_x not
+R594:603 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'ALL'_x_'..'_x_','_x not
+R588:591 Coq.Init.Datatypes <> list ind
+R593:593 Coq.Numbers.BinNums <> Z ind
+binder 581:582 <> l1:3
+R648:657 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'-*'_x not
+R635:644 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R606:616 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R634:634 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R604:605 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'TT' not
+R617:621 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R629:633 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R624:626 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R622:623 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> l0:2 var
+R627:628 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> l1:3 var
+R645:647 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'emp' not
+R660:669 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R658:659 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'TT' not
+R673:684 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R701:702 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R670:672 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'emp' not
+R685:695 SimpleC.EE.QCP_demos_LLM.sll_queue_lib <> store_queue def
+R697:697 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> p:1 var
+R699:700 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> l1:3 var
+def 725:743 <> sll_queue_strategy1
+R761:769 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'|--'_x not
+R752:757 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R750:751 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'TT' not
+R758:760 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'emp' not
+R770:773 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R785:796 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R999:1004 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R776:781 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R774:775 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'TT' not
+R782:784 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'emp' not
+R797:801 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'ALL'_x_'..'_x_','_x not
+R851:857 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'ALL'_x_'..'_x_','_x not
+R809:812 Coq.Init.Datatypes <> list ind
+R814:814 Coq.Numbers.BinNums <> Z ind
+binder 802:803 <> l1:4
+R826:829 Coq.Init.Datatypes <> list ind
+R831:831 Coq.Numbers.BinNums <> Z ind
+binder 819:820 <> l2:5
+R841:841 Coq.Numbers.BinNums <> Z ind
+binder 836:837 <> x2:6
+R850:850 Coq.Numbers.BinNums <> Z ind
+binder 845:846 <> x1:7
+R925:932 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'-*'_x not
+R914:921 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R887:895 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R913:913 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R860:868 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R886:886 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R858:859 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'TT' not
+R869:873 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R881:885 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R876:878 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R874:875 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> x1:7 var
+R879:880 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> x2:6 var
+R896:900 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R908:912 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R903:905 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R901:902 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> l1:4 var
+R906:907 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> l2:5 var
+R922:924 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'emp' not
+R988:995 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R935:943 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R987:987 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R933:934 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'TT' not
+R944:948 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R982:986 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R949:949 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R963:967 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R981:981 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R951:954 Coq.Init.Datatypes <> cons constr
+R956:956 Coq.Numbers.BinNums <> Z ind
+R958:959 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> x1:7 var
+R961:962 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> l1:4 var
+R969:972 Coq.Init.Datatypes <> cons constr
+R974:974 Coq.Numbers.BinNums <> Z ind
+R976:977 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> x2:6 var
+R979:980 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> l2:5 var
+R996:998 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'emp' not
+modtype 1020:1045 <> sll_queue_Strategy_Correct
+ax 1057:1087 sll_queue_Strategy_Correct sll_queue_strategy0_correctness
+R1091:1109 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> sll_queue_strategy0 def
+ax 1120:1150 sll_queue_Strategy_Correct sll_queue_strategy1_correctness
+R1154:1172 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal <> sll_queue_strategy1 def
+R1180:1205 SimpleC.EE.QCP_demos_LLM.sll_queue_strategy_goal sll_queue_Strategy_Correct <> modtype

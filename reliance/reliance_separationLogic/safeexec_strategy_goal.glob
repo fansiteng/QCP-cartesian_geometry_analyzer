@@ -1,0 +1,106 @@
+DIGEST 44ecf697cc29aa6ca5830d1734fa4bcf
+FSimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:92 Coq.Lists.List <> <> lib
+R110:127 Coq.Strings.String <> <> lib
+R145:163 Coq.micromega.Psatz <> <> lib
+R197:211 SimpleC.SL.SeparationLogic <> <> lib
+R221:233 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+R265:272 MonadLib.MonadLib <> <> lib
+R318:330 MonadLib.StateRelMonad.StateRelMonad <> <> lib
+R340:352 MonadLib.Monad MonadNotation <> mod
+R406:413 AUXLib.int_auto <> <> lib
+R415:420 AUXLib.Axioms <> <> lib
+R422:424 AUXLib.Feq <> <> lib
+R426:431 AUXLib.Idents <> <> lib
+R433:439 AUXLib.ListLib <> <> lib
+R441:444 AUXLib.VMap <> <> lib
+R446:454 AUXLib.relations <> <> lib
+R480:498 FP.PartialOrder_Setoid <> <> lib
+R500:511 FP.BourbakiWitt <> <> lib
+def 599:616 <> safeexec_strategy1
+binder 631:635 <> Sigma:1
+binder 646:646 <> A:2
+R664:678 MonadLib.StateRelMonad.StateRelBasic StateRelMonad M def
+R681:685 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> Sigma:1 var
+R687:687 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> A:2 var
+binder 657:657 <> c:3
+R698:702 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R716:716 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R697:697 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> A:2 var
+R708:711 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R703:707 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> Sigma:1 var
+binder 692:692 <> X:4
+R731:734 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R726:730 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> Sigma:1 var
+binder 721:721 <> P:5
+R794:806 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'|--'_x not
+R783:790 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R749:757 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R782:782 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R747:748 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'TT' not
+R758:762 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R777:781 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R763:770 MonadLib.StateRelMonad.safeexec_lib <> safeExec def
+R776:776 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> X:4 var
+R774:774 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> c:3 var
+R772:772 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> P:5 var
+R791:793 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'emp' not
+R807:812 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R826:841 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R1107:1114 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'**'_x not
+R815:822 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R813:814 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'TT' not
+R823:825 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'emp' not
+R842:846 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'ALL'_x_'..'_x_','_x not
+R943:952 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'ALL'_x_'..'_x_','_x not
+binder 847:847 <> B:6
+R866:880 MonadLib.StateRelMonad.StateRelBasic StateRelMonad M def
+R883:887 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> Sigma:1 var
+R889:889 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> B:6 var
+binder 858:859 <> c2:7
+R901:905 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R919:919 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R900:900 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> B:6 var
+R911:914 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R906:910 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> Sigma:1 var
+binder 894:895 <> X2:8
+R935:938 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R930:934 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> Sigma:1 var
+binder 924:925 <> P2:9
+R1007:1016 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'-*'_x not
+R994:1003 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R955:965 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R993:993 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R953:954 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'TT' not
+R966:970 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R988:992 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R971:978 MonadLib.StateRelMonad.safeexec_lib <> safeExec def
+R986:987 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> X2:8 var
+R983:984 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> c2:7 var
+R980:981 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> P2:9 var
+R1004:1006 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'emp' not
+R1094:1103 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R1055:1065 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R1093:1093 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R1019:1029 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R1054:1054 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R1017:1018 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'TT' not
+R1030:1034 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R1049:1053 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R1035:1042 MonadLib.StateRelMonad.safeexec_lib <> safeExec def
+R1048:1048 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> X:4 var
+R1046:1046 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> c:3 var
+R1044:1044 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> P:5 var
+R1066:1070 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R1088:1092 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'“'_x_'”' not
+R1071:1078 MonadLib.StateRelMonad.safeexec_lib <> safeExec def
+R1086:1087 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> X2:8 var
+R1083:1084 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> c2:7 var
+R1080:1081 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> P2:9 var
+R1104:1106 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:'emp' not
+modtype 1130:1154 <> safeexec_Strategy_Correct
+ax 1166:1195 safeexec_Strategy_Correct safeexec_strategy1_correctness
+R1199:1216 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> safeexec_strategy1 def
+R1224:1248 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal safeexec_Strategy_Correct <> modtype

@@ -1,0 +1,75 @@
+DIGEST b04d74bc4d73beb5220a41ce25a3eb11
+FSimpleC.EE.QCP_demos_LLM.avl_strategy_proof
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:92 Coq.Lists.List <> <> lib
+R110:127 Coq.Strings.String <> <> lib
+R145:163 Coq.micromega.Psatz <> <> lib
+R197:211 SimpleC.SL.SeparationLogic <> <> lib
+R259:275 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> <> lib
+R323:331 SimpleC.EE.QCP_demos_LLM.avl_shape <> <> lib
+R341:353 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+prf 436:460 <> avl_strategy0_correctness
+R464:476 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy0 def
+prf 559:583 <> avl_strategy9_correctness
+R587:599 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy9 def
+prf 637:662 <> avl_strategy12_correctness
+R666:679 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy12 def
+prf 717:741 <> avl_strategy7_correctness
+R745:757 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy7 def
+R799:814 SimpleC.EE.QCP_demos_LLM.avl_shape <> single_tree_node def
+prf 869:893 <> avl_strategy8_correctness
+R897:909 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy8 def
+R951:966 SimpleC.EE.QCP_demos_LLM.avl_shape <> single_tree_node def
+prf 1021:1045 <> avl_strategy1_correctness
+R1049:1061 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy1 def
+R1369:1385 SimpleC.SL.SeparationLogic naive_C_Rules elim_wand_emp_emp thm
+R1369:1385 SimpleC.SL.SeparationLogic naive_C_Rules elim_wand_emp_emp thm
+R1369:1385 SimpleC.SL.SeparationLogic naive_C_Rules elim_wand_emp_emp thm
+R1456:1471 SimpleC.EE.QCP_demos_LLM.avl_shape <> single_tree_node def
+prf 1679:1703 <> avl_strategy2_correctness
+R1707:1719 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy2 def
+R2096:2111 SimpleC.EE.QCP_demos_LLM.avl_shape <> single_tree_node def
+prf 2228:2252 <> avl_strategy3_correctness
+R2256:2268 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy3 def
+prf 2605:2629 <> avl_strategy4_correctness
+R2633:2645 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy4 def
+prf 2929:2954 <> avl_strategy10_correctness
+R2958:2971 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy10 def
+R3056:3072 SimpleC.SL.SeparationLogic naive_C_Rules elim_wand_emp_emp thm
+R3056:3072 SimpleC.SL.SeparationLogic naive_C_Rules elim_wand_emp_emp thm
+R3056:3072 SimpleC.SL.SeparationLogic naive_C_Rules elim_wand_emp_emp thm
+prf 3109:3134 <> avl_strategy11_correctness
+R3138:3151 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy11 def
+R3193:3208 SimpleC.EE.QCP_demos_LLM.avl_shape <> store_tree_shape def
+prf 3246:3271 <> avl_strategy13_correctness
+R3275:3288 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy13 def
+R3330:3349 SimpleC.EE.QCP_demos_LLM.avl_shape <> store_non_empty_tree def
+prf 3447:3472 <> avl_strategy15_correctness
+R3476:3489 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy15 def
+R3595:3614 SimpleC.EE.QCP_demos_LLM.avl_shape <> store_non_empty_tree def
+prf 3741:3766 <> avl_strategy16_correctness
+R3770:3783 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy16 def
+R4160:4175 SimpleC.EE.QCP_demos_LLM.avl_shape <> single_tree_node def
+prf 4285:4310 <> avl_strategy17_correctness
+R4314:4327 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy17 def
+prf 4480:4504 <> avl_strategy5_correctness
+R4508:4520 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy5 def
+R4562:4577 SimpleC.EE.QCP_demos_LLM.avl_shape <> single_tree_node def
+prf 4632:4656 <> avl_strategy6_correctness
+R4660:4672 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy6 def
+R4714:4729 SimpleC.EE.QCP_demos_LLM.avl_shape <> single_tree_node def
+prf 4784:4809 <> avl_strategy25_correctness
+R4813:4826 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy25 def
+R4873:4889 SimpleC.SL.SeparationLogic naive_C_Rules valid_store_uchar thm
+R4873:4889 SimpleC.SL.SeparationLogic naive_C_Rules valid_store_uchar thm
+prf 5045:5070 <> avl_strategy26_correctness
+R5074:5087 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> avl_strategy26 def
+R5134:5150 SimpleC.SL.SeparationLogic naive_C_Rules valid_store_uchar thm
+R5134:5150 SimpleC.SL.SeparationLogic naive_C_Rules valid_store_uchar thm
+R5297:5313 compcert.lib.Integers Byte max_unsigned def
+R5326:5328 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R5322:5324 Coq.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R5297:5313 compcert.lib.Integers Byte max_unsigned def
+R5326:5328 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R5322:5324 Coq.ZArith.BinInt <> ::Z_scope:x_'^'_x not

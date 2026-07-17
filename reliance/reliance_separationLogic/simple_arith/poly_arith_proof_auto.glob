@@ -1,0 +1,115 @@
+DIGEST 2030e0d78e47f82a4626edc493321c72
+FSimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_proof_auto
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:96 Coq.Strings.String <> <> lib
+R114:130 Coq.Strings.Ascii <> <> lib
+R148:161 Coq.Lists.List <> <> lib
+R179:205 Coq.Classes.RelationClasses <> <> lib
+R223:243 Coq.Classes.Morphisms <> <> lib
+R261:279 Coq.micromega.Psatz <> <> lib
+R297:319 Coq.Sorting.Permutation <> <> lib
+R349:356 AUXLib.int_auto <> <> lib
+R358:363 AUXLib.Axioms <> <> lib
+R365:367 AUXLib.Feq <> <> lib
+R369:374 AUXLib.Idents <> <> lib
+R376:382 AUXLib.ListLib <> <> lib
+R384:387 AUXLib.VMap <> <> lib
+R405:423 SetsClass.SetsClass <> <> lib
+R433:444 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R478:480 SimpleC.SL.Mem <> <> lib
+R482:496 SimpleC.SL.SeparationLogic <> <> lib
+R544:558 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> <> lib
+R576:613 Logic.LogicGenerator.demo932.Interface <> <> lib
+R726:738 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+R756:807 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> <> lib
+prf 839:868 <> proof_of_poly_add_safety_wit_1
+R872:892 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_add_safety_wit_1 def
+prf 920:949 <> proof_of_poly_add_safety_wit_3
+R953:973 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_add_safety_wit_3 def
+prf 1001:1037 <> proof_of_poly_add_partial_solve_wit_1
+R1041:1068 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_add_partial_solve_wit_1 def
+prf 1096:1132 <> proof_of_poly_add_partial_solve_wit_2
+R1136:1163 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_add_partial_solve_wit_2 def
+prf 1191:1227 <> proof_of_poly_add_partial_solve_wit_3
+R1231:1258 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_add_partial_solve_wit_3 def
+prf 1286:1315 <> proof_of_poly_sub_safety_wit_1
+R1319:1339 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_sub_safety_wit_1 def
+prf 1367:1396 <> proof_of_poly_sub_safety_wit_3
+R1400:1420 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_sub_safety_wit_3 def
+prf 1448:1484 <> proof_of_poly_sub_partial_solve_wit_1
+R1488:1515 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_sub_partial_solve_wit_1 def
+prf 1543:1579 <> proof_of_poly_sub_partial_solve_wit_2
+R1583:1610 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_sub_partial_solve_wit_2 def
+prf 1638:1674 <> proof_of_poly_sub_partial_solve_wit_3
+R1678:1705 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_sub_partial_solve_wit_3 def
+prf 1733:1762 <> proof_of_poly_mul_safety_wit_1
+R1766:1786 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_safety_wit_1 def
+prf 1814:1843 <> proof_of_poly_mul_safety_wit_2
+R1847:1867 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_safety_wit_2 def
+prf 1895:1924 <> proof_of_poly_mul_safety_wit_3
+R1928:1948 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_safety_wit_3 def
+prf 1976:2005 <> proof_of_poly_mul_safety_wit_4
+R2009:2029 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_safety_wit_4 def
+prf 2057:2086 <> proof_of_poly_mul_safety_wit_5
+R2090:2110 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_safety_wit_5 def
+prf 2138:2167 <> proof_of_poly_mul_safety_wit_6
+R2171:2191 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_safety_wit_6 def
+prf 2219:2248 <> proof_of_poly_mul_safety_wit_7
+R2252:2272 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_safety_wit_7 def
+prf 2300:2329 <> proof_of_poly_mul_safety_wit_8
+R2333:2353 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_safety_wit_8 def
+prf 2381:2410 <> proof_of_poly_mul_safety_wit_9
+R2414:2434 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_safety_wit_9 def
+prf 2462:2492 <> proof_of_poly_mul_safety_wit_12
+R2496:2517 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_safety_wit_12 def
+prf 2545:2575 <> proof_of_poly_mul_safety_wit_13
+R2579:2600 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_safety_wit_13 def
+prf 2628:2658 <> proof_of_poly_mul_safety_wit_14
+R2662:2683 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_safety_wit_14 def
+prf 2711:2747 <> proof_of_poly_mul_partial_solve_wit_1
+R2751:2778 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_partial_solve_wit_1 def
+prf 2806:2842 <> proof_of_poly_mul_partial_solve_wit_2
+R2846:2873 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_partial_solve_wit_2 def
+prf 2901:2937 <> proof_of_poly_mul_partial_solve_wit_3
+R2941:2968 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_partial_solve_wit_3 def
+prf 2996:3032 <> proof_of_poly_mul_partial_solve_wit_4
+R3036:3063 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_partial_solve_wit_4 def
+prf 3091:3127 <> proof_of_poly_mul_partial_solve_wit_5
+R3131:3158 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_mul_partial_solve_wit_5 def
+prf 3186:3220 <> proof_of_poly_frac_add_safety_wit_1
+R3224:3249 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_add_safety_wit_1 def
+prf 3277:3311 <> proof_of_poly_frac_add_safety_wit_2
+R3315:3340 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_add_safety_wit_2 def
+prf 3368:3402 <> proof_of_poly_frac_add_safety_wit_3
+R3406:3431 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_add_safety_wit_3 def
+prf 3459:3500 <> proof_of_poly_frac_add_partial_solve_wit_1
+R3504:3536 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_add_partial_solve_wit_1 def
+prf 3564:3605 <> proof_of_poly_frac_add_partial_solve_wit_2
+R3609:3641 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_add_partial_solve_wit_2 def
+prf 3669:3710 <> proof_of_poly_frac_add_partial_solve_wit_3
+R3714:3746 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_add_partial_solve_wit_3 def
+prf 3774:3815 <> proof_of_poly_frac_add_partial_solve_wit_4
+R3819:3851 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_add_partial_solve_wit_4 def
+prf 3879:3913 <> proof_of_poly_frac_sub_safety_wit_1
+R3917:3942 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_sub_safety_wit_1 def
+prf 3970:4004 <> proof_of_poly_frac_sub_safety_wit_2
+R4008:4033 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_sub_safety_wit_2 def
+prf 4061:4095 <> proof_of_poly_frac_sub_safety_wit_3
+R4099:4124 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_sub_safety_wit_3 def
+prf 4152:4193 <> proof_of_poly_frac_sub_partial_solve_wit_1
+R4197:4229 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_sub_partial_solve_wit_1 def
+prf 4257:4298 <> proof_of_poly_frac_sub_partial_solve_wit_2
+R4302:4334 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_sub_partial_solve_wit_2 def
+prf 4362:4403 <> proof_of_poly_frac_sub_partial_solve_wit_3
+R4407:4439 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_sub_partial_solve_wit_3 def
+prf 4467:4508 <> proof_of_poly_frac_sub_partial_solve_wit_4
+R4512:4544 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_sub_partial_solve_wit_4 def
+prf 4572:4613 <> proof_of_poly_frac_mul_partial_solve_wit_1
+R4617:4649 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_mul_partial_solve_wit_1 def
+prf 4677:4718 <> proof_of_poly_frac_mul_partial_solve_wit_2
+R4722:4754 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_mul_partial_solve_wit_2 def
+prf 4782:4823 <> proof_of_poly_frac_div_partial_solve_wit_1
+R4827:4859 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_div_partial_solve_wit_1 def
+prf 4887:4928 <> proof_of_poly_frac_div_partial_solve_wit_2
+R4932:4964 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_goal <> poly_frac_div_partial_solve_wit_2 def

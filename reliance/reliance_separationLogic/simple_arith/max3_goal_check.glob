@@ -1,0 +1,10 @@
+DIGEST 90ad8394af784a38df51e20b574756c6
+FSimpleC.EE.QCP_demos_LLM.simple_arith.max3_goal_check
+R58:66 SimpleC.EE.QCP_demos_LLM.simple_arith.max3_goal <> <> lib
+R68:82 SimpleC.EE.QCP_demos_LLM.simple_arith.max3_proof_auto <> <> lib
+R84:100 SimpleC.EE.QCP_demos_LLM.simple_arith.max3_proof_manual <> <> lib
+R128:137 SimpleC.EE.QCP_demos_LLM.simple_arith.max3_goal VC_Correct <> mod
+mod 111:124 <> VC_Correctness
+R150:164 SimpleC.EE.QCP_demos_LLM.simple_arith.max3_proof_auto <> <> modtype
+R177:193 SimpleC.EE.QCP_demos_LLM.simple_arith.max3_proof_manual <> <> modtype
+R200:213 SimpleC.EE.QCP_demos_LLM.simple_arith.max3_goal_check VC_Correctness <> mod

@@ -1,0 +1,86 @@
+DIGEST ebe42b9c3f243afd0e8851dfeff47e5c
+FSimpleC.EE.QCP_demos_LLM.common_strategy_proof
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:92 Coq.Lists.List <> <> lib
+R110:127 Coq.Strings.String <> <> lib
+R145:163 Coq.micromega.Psatz <> <> lib
+R197:211 SimpleC.SL.SeparationLogic <> <> lib
+R259:278 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> <> lib
+R288:300 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+prf 383:410 <> common_strategy0_correctness
+R414:429 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy0 def
+prf 467:494 <> common_strategy1_correctness
+R498:513 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy1 def
+prf 551:578 <> common_strategy6_correctness
+R582:597 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy6 def
+R639:653 SimpleC.SL.SeparationLogic <> should_be_equal def
+R665:691 SimpleC.SL.SeparationLogic naive_C_Rules derivable1s_coq_prop_andp_r def
+R665:691 SimpleC.SL.SeparationLogic naive_C_Rules derivable1s_coq_prop_andp_r def
+R705:705 Coq.Init.Logic <> I constr
+R705:705 Coq.Init.Logic <> I constr
+R717:740 SimpleC.SL.SeparationLogic naive_C_Rules derivable1s_emp_l_unfold def
+R717:740 SimpleC.SL.SeparationLogic naive_C_Rules derivable1s_emp_l_unfold def
+R751:780 SimpleC.SL.SeparationLogic naive_C_Rules derivable1_wand_sepcon_adjoint def
+R751:780 SimpleC.SL.SeparationLogic naive_C_Rules derivable1_wand_sepcon_adjoint def
+prf 831:858 <> common_strategy3_correctness
+R862:877 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy3 def
+prf 915:942 <> common_strategy7_correctness
+R946:961 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy7 def
+prf 999:1026 <> common_strategy8_correctness
+R1030:1045 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy8 def
+prf 1197:1224 <> common_strategy9_correctness
+R1228:1243 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy9 def
+R1277:1303 SimpleC.SL.SeparationLogic naive_C_Rules poly_store_poly_undef_store thm
+R1277:1303 SimpleC.SL.SeparationLogic naive_C_Rules poly_store_poly_undef_store thm
+prf 1318:1346 <> common_strategy10_correctness
+R1350:1366 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy10 def
+prf 1404:1432 <> common_strategy11_correctness
+R1436:1452 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy11 def
+R1498:1520 SimpleC.SL.SeparationLogic naive_C_Rules logic_equiv_coq_prop_or def
+R1498:1520 SimpleC.SL.SeparationLogic naive_C_Rules logic_equiv_coq_prop_or def
+R1498:1520 SimpleC.SL.SeparationLogic naive_C_Rules logic_equiv_coq_prop_or def
+prf 1912:1940 <> common_strategy12_correctness
+R1944:1960 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy12 def
+prf 2005:2033 <> common_strategy13_correctness
+R2037:2053 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy13 def
+prf 2099:2127 <> common_strategy14_correctness
+R2131:2147 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy14 def
+R2188:2214 SimpleC.SL.SeparationLogic naive_C_Rules poly_store_poly_undef_store thm
+R2188:2214 SimpleC.SL.SeparationLogic naive_C_Rules poly_store_poly_undef_store thm
+prf 2229:2257 <> common_strategy15_correctness
+R2261:2277 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy15 def
+R2319:2340 SimpleC.SL.SeparationLogic naive_C_Rules dup_data_at_error_prop def
+R2401:2417 SimpleC.SL.SeparationLogic naive_C_Rules dup_data_at_error def
+prf 2468:2496 <> common_strategy16_correctness
+R2500:2516 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy16 def
+R2558:2579 SimpleC.SL.SeparationLogic naive_C_Rules dup_data_at_error_prop def
+R2640:2656 SimpleC.SL.SeparationLogic naive_C_Rules dup_data_at_error def
+prf 2707:2735 <> common_strategy17_correctness
+R2739:2755 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy17 def
+R2797:2818 SimpleC.SL.SeparationLogic naive_C_Rules dup_data_at_error_prop def
+R2879:2895 SimpleC.SL.SeparationLogic naive_C_Rules dup_data_at_error def
+prf 2946:2974 <> common_strategy18_correctness
+R2978:2994 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy18 def
+prf 3039:3067 <> common_strategy19_correctness
+R3071:3087 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy19 def
+R3134:3148 SimpleC.SL.SeparationLogic naive_C_Rules valid_store_int thm
+R3134:3148 SimpleC.SL.SeparationLogic naive_C_Rules valid_store_int thm
+R3227:3240 compcert.lib.Integers Int min_signed def
+R3227:3240 compcert.lib.Integers Int min_signed def
+prf 3317:3345 <> common_strategy20_correctness
+R3349:3365 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy20 def
+R3412:3426 SimpleC.SL.SeparationLogic naive_C_Rules valid_store_int thm
+R3412:3426 SimpleC.SL.SeparationLogic naive_C_Rules valid_store_int thm
+prf 3567:3595 <> common_strategy21_correctness
+R3599:3615 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy21 def
+R3662:3677 SimpleC.SL.SeparationLogic naive_C_Rules valid_store_uint thm
+R3662:3677 SimpleC.SL.SeparationLogic naive_C_Rules valid_store_uint thm
+prf 3811:3839 <> common_strategy22_correctness
+R3843:3859 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy22 def
+R3906:3921 SimpleC.SL.SeparationLogic naive_C_Rules valid_store_uint thm
+R3906:3921 SimpleC.SL.SeparationLogic naive_C_Rules valid_store_uint thm
+prf 4062:4090 <> common_strategy23_correctness
+R4094:4110 SimpleC.EE.QCP_demos_LLM.common_strategy_goal <> common_strategy23 def
+R4210:4233 SimpleC.SL.IntLib <> unsigned_Lastnbits_range thm
+R4210:4233 SimpleC.SL.IntLib <> unsigned_Lastnbits_range thm

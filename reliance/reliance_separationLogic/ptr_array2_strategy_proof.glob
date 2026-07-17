@@ -1,0 +1,75 @@
+DIGEST 040f644f5cbe3e87e7ad40aac763586d
+FSimpleC.EE.QCP_demos_LLM.ptr_array2_strategy_proof
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:92 Coq.Lists.List <> <> lib
+R110:127 Coq.Strings.String <> <> lib
+R145:163 Coq.micromega.Psatz <> <> lib
+R197:211 SimpleC.SL.SeparationLogic <> <> lib
+R259:282 SimpleC.EE.QCP_demos_LLM.ptr_array2_strategy_goal <> <> lib
+R292:304 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+prf 387:418 <> ptr_array2_strategy1_correctness
+R422:441 SimpleC.EE.QCP_demos_LLM.ptr_array2_strategy_goal <> ptr_array2_strategy1 def
+R488:513 SimpleC.SL.SeparationLogic naive_C_Rules.CharPtrArray2 full_Zlength thm
+R488:513 SimpleC.SL.SeparationLogic naive_C_Rules.CharPtrArray2 full_Zlength thm
+R558:594 SimpleC.SL.SeparationLogic naive_C_Rules.CharPtrArray2 full_split_to_missing_i thm
+R558:594 SimpleC.SL.SeparationLogic naive_C_Rules.CharPtrArray2 full_split_to_missing_i thm
+R693:702 ListLib.General.Length <> Znth_indep thm
+R711:713 Coq.Init.Datatypes <> nil constr
+R693:702 ListLib.General.Length <> Znth_indep thm
+R711:713 Coq.Init.Datatypes <> nil constr
+R693:702 ListLib.General.Length <> Znth_indep thm
+R711:713 Coq.Init.Datatypes <> nil constr
+R752:775 SimpleC.SL.SeparationLogic naive_C_Rules.StorePtrAsElement storeA def
+R790:799 SimpleC.SL.CNotation <> sizeof_ptr prfax
+R790:799 SimpleC.SL.CNotation <> sizeof_ptr prfax
+R790:799 SimpleC.SL.CNotation <> sizeof_ptr prfax
+R815:842 SimpleC.SL.SeparationLogic naive_C_Rules.CharPtrArray2.ElemArray full def
+R853:859 Coq.ZArith.Zcomplements <> Zlength def
+R862:865 ListLib.Base.Positional <> Znth def
+R894:897 ListLib.Base.Positional <> Znth def
+R931:944 SimpleC.SL.SeparationLogic naive_C_Rules.CharArray full def
+R955:961 Coq.ZArith.Zcomplements <> Zlength def
+R964:967 ListLib.Base.Positional <> Znth def
+R996:999 ListLib.Base.Positional <> Znth def
+R815:842 SimpleC.SL.SeparationLogic naive_C_Rules.CharPtrArray2.ElemArray full def
+R853:859 Coq.ZArith.Zcomplements <> Zlength def
+R862:865 ListLib.Base.Positional <> Znth def
+R894:897 ListLib.Base.Positional <> Znth def
+R931:944 SimpleC.SL.SeparationLogic naive_C_Rules.CharArray full def
+R955:961 Coq.ZArith.Zcomplements <> Zlength def
+R964:967 ListLib.Base.Positional <> Znth def
+R996:999 ListLib.Base.Positional <> Znth def
+prf 1134:1165 <> ptr_array2_strategy4_correctness
+R1169:1188 SimpleC.EE.QCP_demos_LLM.ptr_array2_strategy_goal <> ptr_array2_strategy4 def
+prf 1272:1303 <> ptr_array2_strategy5_correctness
+R1307:1326 SimpleC.EE.QCP_demos_LLM.ptr_array2_strategy_goal <> ptr_array2_strategy5 def
+prf 1371:1402 <> ptr_array2_strategy2_correctness
+R1406:1425 SimpleC.EE.QCP_demos_LLM.ptr_array2_strategy_goal <> ptr_array2_strategy2 def
+R1472:1508 SimpleC.SL.SeparationLogic naive_C_Rules.CharPtrArray2 missing_i_merge_to_full thm
+R1538:1541 ListLib.Base.Positional <> Znth def
+R1472:1508 SimpleC.SL.SeparationLogic naive_C_Rules.CharPtrArray2 missing_i_merge_to_full thm
+R1538:1541 ListLib.Base.Positional <> Znth def
+R1579:1602 SimpleC.SL.SeparationLogic naive_C_Rules.StorePtrAsElement storeA def
+R1621:1630 SimpleC.SL.CNotation <> sizeof_ptr prfax
+R1621:1630 SimpleC.SL.CNotation <> sizeof_ptr prfax
+R1621:1630 SimpleC.SL.CNotation <> sizeof_ptr prfax
+R1643:1670 SimpleC.SL.SeparationLogic naive_C_Rules.CharPtrArray2.ElemArray full def
+R1681:1687 Coq.ZArith.Zcomplements <> Zlength def
+R1690:1693 ListLib.Base.Positional <> Znth def
+R1722:1725 ListLib.Base.Positional <> Znth def
+R1759:1772 SimpleC.SL.SeparationLogic naive_C_Rules.CharArray full def
+R1783:1789 Coq.ZArith.Zcomplements <> Zlength def
+R1792:1795 ListLib.Base.Positional <> Znth def
+R1824:1827 ListLib.Base.Positional <> Znth def
+R1643:1670 SimpleC.SL.SeparationLogic naive_C_Rules.CharPtrArray2.ElemArray full def
+R1681:1687 Coq.ZArith.Zcomplements <> Zlength def
+R1690:1693 ListLib.Base.Positional <> Znth def
+R1722:1725 ListLib.Base.Positional <> Znth def
+R1759:1772 SimpleC.SL.SeparationLogic naive_C_Rules.CharArray full def
+R1783:1789 Coq.ZArith.Zcomplements <> Zlength def
+R1792:1795 ListLib.Base.Positional <> Znth def
+R1824:1827 ListLib.Base.Positional <> Znth def
+R1898:1914 ListLib.Base.Positional <> replace_Znth_Znth thm
+R1898:1914 ListLib.Base.Positional <> replace_Znth_Znth thm
+R1898:1914 ListLib.Base.Positional <> replace_Znth_Znth thm

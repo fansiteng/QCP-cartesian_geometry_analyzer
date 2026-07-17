@@ -1,0 +1,269 @@
+DIGEST ba00c6bd68083c3dd1c7ac6ab5a9ecf7
+FSimpleC.EE.QCP_demos_LLM.kmp_rel_lib
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:96 Coq.Strings.String <> <> lib
+R114:127 Coq.Lists.List <> <> lib
+R145:171 Coq.Classes.RelationClasses <> <> lib
+R189:207 Coq.micromega.Psatz <> <> lib
+R240:248 SetsClass.SetsClass <> <> lib
+R278:284 AUXLib.ListLib <> <> lib
+R286:289 AUXLib.VMap <> <> lib
+R291:299 AUXLib.relations <> <> lib
+R333:335 SimpleC.SL.Mem <> <> lib
+R337:351 SimpleC.SL.SeparationLogic <> <> lib
+R369:382 AUXLib.ListLib <> <> lib
+R420:431 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R464:476 Coq.Lists.List ListNotations <> mod
+R534:546 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+R601:608 MonadLib.MonadLib <> <> lib
+R618:633 MonadLib.MonadErr.StateRelMonadErr <> <> mod
+R674:676 MonadLib.Examples.kmp <> <> lib
+R687:699 MonadLib.Monad MonadNotation <> mod
+def 738:743 <> applyf
+binder 746:746 <> A:1
+binder 748:748 <> B:2
+R762:765 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R761:761 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> A:1 var
+R766:766 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> B:2 var
+binder 758:758 <> f:3
+R773:773 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> A:1 var
+binder 770:770 <> a:4
+R779:779 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> f:3 var
+R781:781 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> a:4 var
+def 796:810 <> option_int_repr
+R816:821 Coq.Init.Datatypes <> option ind
+R823:823 Coq.Numbers.BinNums <> Z ind
+binder 813:813 <> x:5
+R827:827 Coq.Numbers.BinNums <> Z ind
+R840:840 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> x:5 var
+R851:854 Coq.Init.Datatypes <> Some constr
+R867:870 Coq.Init.Datatypes <> None constr
+def 897:912 <> constr_loop_from
+binder 915:915 <> A:7
+R934:934 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> A:7 var
+binder 925:931 <> default:8
+binder 937:939 <> str:9
+binder 941:941 <> i:10
+binder 943:947 <> vnext:11
+binder 949:949 <> j:12
+R956:956 MonadLib.Monad MonadNotation ::monad_scope:''''_x_'<-'_x_';;'_x not
+R969:972 MonadLib.Monad MonadNotation ::monad_scope:''''_x_'<-'_x_';;'_x not
+R1036:1040 MonadLib.Monad MonadNotation ::monad_scope:''''_x_'<-'_x_';;'_x not
+R973:982 MonadLib.MonadErr.MonadErrLoop <> range_iter def
+R1026:1026 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1032:1033 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1035:1035 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1027:1031 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> vnext:11 var
+R1034:1034 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> j:12 var
+R1001:1011 MonadLib.Examples.kmp <> constr_body def
+R1021:1023 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> str:9 var
+R1013:1019 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> default:8 var
+R987:993 Coq.ZArith.Zcomplements <> Zlength def
+R995:997 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> str:9 var
+R984:984 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> i:10 var
+R957:957 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R964:965 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R968:968 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 966:967 <> j':13
+binder 958:963 <> vnext':14
+binder 957:968 <> pat:15
+R1041:1047 MonadLib.Monad MonadNotation ::monad_scope:'return'_x not
+R1048:1053 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> vnext':14 var
+def 1068:1089 <> constr_loop_from_after
+binder 1092:1092 <> A:16
+R1111:1111 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> A:16 var
+binder 1102:1108 <> default:17
+binder 1114:1116 <> str:18
+binder 1118:1118 <> i:19
+binder 1120:1124 <> vnext:20
+binder 1135:1135 <> j:21
+R1140:1155 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> constr_loop_from def
+R1190:1190 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> j:21 var
+R1181:1184 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R1176:1180 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> vnext:20 var
+R1185:1185 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1187:1187 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1186:1186 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> j:21 var
+R1171:1171 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1170:1170 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> i:19 var
+R1165:1167 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> str:18 var
+R1157:1163 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> default:17 var
+def 1207:1221 <> match_loop_from
+binder 1224:1224 <> A:22
+R1243:1243 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> A:22 var
+binder 1234:1240 <> default:23
+binder 1246:1249 <> patn:24
+binder 1251:1254 <> text:25
+binder 1256:1260 <> vnext:26
+binder 1262:1262 <> i:27
+binder 1264:1264 <> j:28
+R1274:1277 MonadLib.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R1350:1354 MonadLib.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R1278:1293 MonadLib.MonadErr.MonadErrLoop <> range_iter_break def
+R1349:1349 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> j:28 var
+R1313:1322 MonadLib.Examples.kmp <> match_body def
+R1342:1346 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> vnext:26 var
+R1337:1340 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> text:25 var
+R1332:1335 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> patn:24 var
+R1324:1330 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> default:23 var
+R1298:1304 Coq.ZArith.Zcomplements <> Zlength def
+R1306:1309 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> text:25 var
+R1295:1295 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> i:27 var
+binder 1271:1273 <> res:29
+R1361:1363 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> res:29 var
+R1374:1384 MonadLib.Monad <> by_continue constr
+R1391:1397 MonadLib.Monad MonadNotation ::monad_scope:'return'_x not
+R1398:1401 Coq.Init.Datatypes <> None constr
+R1407:1414 MonadLib.Monad <> by_break constr
+R1421:1428 MonadLib.Monad MonadNotation ::monad_scope:'return'_x not
+R1435:1435 MonadLib.Monad MonadNotation ::monad_scope:'return'_x not
+R1429:1432 Coq.Init.Datatypes <> Some constr
+def 1457:1477 <> match_loop_from_after
+binder 1480:1480 <> A:31
+R1499:1499 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> A:31 var
+binder 1490:1496 <> default:32
+binder 1502:1505 <> patn:33
+binder 1507:1510 <> text:34
+binder 1512:1516 <> vnext:35
+binder 1518:1518 <> i:36
+binder 1529:1529 <> j:37
+R1541:1550 MonadLib.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R1695:1701 MonadLib.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R1551:1556 MonadLib.MonadErr.MonadErrBasic <> choice def
+R1672:1683 MonadLib.Monad MonadNotation ::monad_scope:x_';;'_x not
+R1645:1654 MonadLib.MonadErr.MonadErrBasic <> :::'assume!!'_x not
+R1671:1671 MonadLib.MonadErr.MonadErrBasic <> :::'assume!!'_x not
+R1656:1658 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1655:1655 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> j:37 var
+R1659:1665 Coq.ZArith.Zcomplements <> Zlength def
+R1667:1670 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> patn:33 var
+R1684:1691 MonadLib.MonadErr.MonadErrLoop <> continue def
+R1693:1693 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> j:37 var
+R1594:1605 MonadLib.Monad MonadNotation ::monad_scope:x_';;'_x not
+R1567:1576 MonadLib.MonadErr.MonadErrBasic <> :::'assume!!'_x not
+R1593:1593 MonadLib.MonadErr.MonadErrBasic <> :::'assume!!'_x not
+R1578:1580 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1577:1577 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> j:37 var
+R1581:1587 Coq.ZArith.Zcomplements <> Zlength def
+R1589:1592 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> patn:33 var
+R1606:1610 MonadLib.MonadErr.MonadErrLoop <> break def
+R1629:1631 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1614:1616 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1613:1613 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> i:36 var
+R1617:1623 Coq.ZArith.Zcomplements <> Zlength def
+R1625:1628 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> patn:33 var
+binder 1538:1540 <> res:38
+R1706:1715 MonadLib.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R1882:1888 MonadLib.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R1722:1724 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> res:38 var
+R1739:1749 MonadLib.Monad <> by_continue constr
+R1766:1781 MonadLib.MonadErr.MonadErrLoop <> range_iter_break def
+R1841:1841 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> j:37 var
+R1805:1814 MonadLib.Examples.kmp <> match_body def
+R1834:1838 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> vnext:35 var
+R1829:1832 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> text:34 var
+R1824:1827 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> patn:33 var
+R1816:1822 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> default:32 var
+R1790:1796 Coq.ZArith.Zcomplements <> Zlength def
+R1798:1801 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> text:34 var
+R1785:1785 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1784:1784 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> i:36 var
+R1851:1858 MonadLib.Monad <> by_break constr
+R1865:1869 MonadLib.MonadErr.MonadErrLoop <> break def
+binder 1702:1705 <> res':40
+R1895:1898 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> res':40 var
+R1911:1921 MonadLib.Monad <> by_continue constr
+R1928:1934 MonadLib.Monad MonadNotation ::monad_scope:'return'_x not
+R1935:1938 Coq.Init.Datatypes <> None constr
+R1946:1953 MonadLib.Monad <> by_break constr
+R1960:1967 MonadLib.Monad MonadNotation ::monad_scope:'return'_x not
+R1974:1974 MonadLib.Monad MonadNotation ::monad_scope:'return'_x not
+R1968:1971 Coq.Init.Datatypes <> Some constr
+prf 1992:2009 <> first_occur_nonneg
+binder 2012:2012 <> A:42
+R2040:2043 Coq.Init.Datatypes <> list ind
+R2045:2045 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> A:42 var
+binder 2029:2032 <> patn:43
+binder 2034:2037 <> text:44
+binder 2048:2048 <> z:45
+R2064:2069 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2057:2060 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R2053:2056 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> patn:43 var
+R2061:2063 Coq.Init.Datatypes <> nil constr
+R2093:2096 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2070:2080 MonadLib.Examples.kmp <> first_occur def
+R2092:2092 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> z:45 var
+R2087:2090 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> text:44 var
+R2082:2085 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> patn:43 var
+R2098:2101 Coq.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R2097:2097 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> z:45 var
+R2159:2169 Coq.ZArith.ZArith_dec <> Z_lt_ge_dec def
+R2159:2169 Coq.ZArith.ZArith_dec <> Z_lt_ge_dec def
+R2197:2203 Coq.Init.Logic <> f_equal thm
+R2207:2213 Coq.ZArith.Zcomplements <> Zlength def
+R2197:2203 Coq.Init.Logic <> f_equal thm
+R2207:2213 Coq.ZArith.Zcomplements <> Zlength def
+R2233:2248 ListLib.General.Length <> Zlength_sublist' thm
+R2233:2248 ListLib.General.Length <> Zlength_sublist' thm
+R2233:2248 ListLib.General.Length <> Zlength_sublist' thm
+R2265:2278 MonadLib.Examples.kmp <> Zlength_nonnil thm
+R2265:2278 MonadLib.Examples.kmp <> Zlength_nonnil thm
+prf 2303:2316 <> string_Zlength
+R2332:2335 Coq.Init.Datatypes <> list ind
+R2337:2337 Coq.Numbers.BinNums <> Z ind
+binder 2327:2329 <> str:46
+binder 2340:2340 <> a:47
+binder 2342:2342 <> n:48
+R2380:2383 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2372:2374 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2347:2353 Coq.ZArith.Zcomplements <> Zlength def
+R2359:2362 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R2356:2358 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> str:46 var
+R2364:2367 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R2363:2363 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> a:47 var
+R2368:2370 Coq.Init.Datatypes <> nil constr
+R2376:2378 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2375:2375 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> n:48 var
+R2395:2397 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2384:2390 Coq.ZArith.Zcomplements <> Zlength def
+R2392:2394 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> str:46 var
+R2398:2398 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> n:48 var
+R2428:2438 ListLib.General.Length <> Zlength_app thm
+R2428:2438 ListLib.General.Length <> Zlength_app thm
+R2428:2438 ListLib.General.Length <> Zlength_app thm
+R2457:2463 Coq.ZArith.Zcomplements <> Zlength def
+R2465:2465 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R2467:2467 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R2457:2463 Coq.ZArith.Zcomplements <> Zlength def
+R2465:2465 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R2467:2467 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+prf 2511:2529 <> replace_Znth_length
+binder 2532:2532 <> A:49
+R2554:2557 Coq.Init.Datatypes <> list ind
+R2559:2559 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> A:49 var
+binder 2552:2552 <> l:50
+binder 2562:2562 <> n:51
+binder 2564:2564 <> a:52
+R2600:2602 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2572:2578 Coq.ZArith.Zcomplements <> Zlength def
+R2581:2592 ListLib.Base.Positional <> replace_Znth def
+R2598:2598 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> l:50 var
+R2596:2596 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> a:52 var
+R2594:2594 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> n:51 var
+R2603:2609 Coq.ZArith.Zcomplements <> Zlength def
+R2611:2611 SimpleC.EE.QCP_demos_LLM.kmp_rel_lib <> l:50 var
+R2642:2653 ListLib.Base.Positional <> replace_Znth def
+R2669:2676 Coq.ZArith.BinInt Z to_nat def
+R2669:2676 Coq.ZArith.BinInt Z to_nat def
+R2799:2810 Coq.ZArith.Zcomplements <> Zlength_cons thm
+R2799:2810 Coq.ZArith.Zcomplements <> Zlength_cons thm
+R2799:2810 Coq.ZArith.Zcomplements <> Zlength_cons thm
+R2799:2810 Coq.ZArith.Zcomplements <> Zlength_cons thm
+R2799:2810 Coq.ZArith.Zcomplements <> Zlength_cons thm
+R2799:2810 Coq.ZArith.Zcomplements <> Zlength_cons thm
+R2799:2810 Coq.ZArith.Zcomplements <> Zlength_cons thm
+R2799:2810 Coq.ZArith.Zcomplements <> Zlength_cons thm
+R2799:2810 Coq.ZArith.Zcomplements <> Zlength_cons thm
+R2799:2810 Coq.ZArith.Zcomplements <> Zlength_cons thm
+R2799:2810 Coq.ZArith.Zcomplements <> Zlength_cons thm

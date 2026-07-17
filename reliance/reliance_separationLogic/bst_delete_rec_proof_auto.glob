@@ -1,0 +1,54 @@
+DIGEST c8e2e6d0cf6243f845ddd630f7259c4b
+FSimpleC.EE.QCP_demos_LLM.bst_delete_rec_proof_auto
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:96 Coq.Strings.String <> <> lib
+R114:130 Coq.Strings.Ascii <> <> lib
+R148:161 Coq.Lists.List <> <> lib
+R179:205 Coq.Classes.RelationClasses <> <> lib
+R223:243 Coq.Classes.Morphisms <> <> lib
+R261:279 Coq.micromega.Psatz <> <> lib
+R297:319 Coq.Sorting.Permutation <> <> lib
+R349:356 AUXLib.int_auto <> <> lib
+R358:363 AUXLib.Axioms <> <> lib
+R365:367 AUXLib.Feq <> <> lib
+R369:374 AUXLib.Idents <> <> lib
+R376:382 AUXLib.ListLib <> <> lib
+R384:387 AUXLib.VMap <> <> lib
+R405:423 SetsClass.SetsClass <> <> lib
+R433:444 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R478:480 SimpleC.SL.Mem <> <> lib
+R482:496 SimpleC.SL.SeparationLogic <> <> lib
+R544:562 SimpleC.EE.QCP_demos_LLM.bst_delete_rec_goal <> <> lib
+R580:617 Logic.LogicGenerator.demo932.Interface <> <> lib
+R730:742 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+R760:791 SimpleC.EE.QCP_demos_LLM.bst_lib <> <> lib
+R801:814 SimpleC.EE.QCP_demos_LLM.bst_lib get_right_most <> mod
+prf 846:874 <> proof_of_get_pre_safety_wit_1
+R878:897 SimpleC.EE.QCP_demos_LLM.bst_delete_rec_goal <> get_pre_safety_wit_1 def
+prf 925:965 <> proof_of_get_pre_partial_solve_wit_1_pure
+R969:1000 SimpleC.EE.QCP_demos_LLM.bst_delete_rec_goal <> get_pre_partial_solve_wit_1_pure def
+prf 1028:1063 <> proof_of_get_pre_partial_solve_wit_1
+R1067:1093 SimpleC.EE.QCP_demos_LLM.bst_delete_rec_goal <> get_pre_partial_solve_wit_1 def
+prf 1121:1148 <> proof_of_delete_safety_wit_1
+R1152:1170 SimpleC.EE.QCP_demos_LLM.bst_delete_rec_goal <> delete_safety_wit_1 def
+prf 1198:1225 <> proof_of_delete_safety_wit_2
+R1229:1247 SimpleC.EE.QCP_demos_LLM.bst_delete_rec_goal <> delete_safety_wit_2 def
+prf 1275:1302 <> proof_of_delete_safety_wit_3
+R1306:1324 SimpleC.EE.QCP_demos_LLM.bst_delete_rec_goal <> delete_safety_wit_3 def
+prf 1352:1391 <> proof_of_delete_partial_solve_wit_1_pure
+R1395:1425 SimpleC.EE.QCP_demos_LLM.bst_delete_rec_goal <> delete_partial_solve_wit_1_pure def
+prf 1453:1487 <> proof_of_delete_partial_solve_wit_1
+R1491:1516 SimpleC.EE.QCP_demos_LLM.bst_delete_rec_goal <> delete_partial_solve_wit_1 def
+prf 1544:1583 <> proof_of_delete_partial_solve_wit_2_pure
+R1587:1617 SimpleC.EE.QCP_demos_LLM.bst_delete_rec_goal <> delete_partial_solve_wit_2_pure def
+prf 1645:1679 <> proof_of_delete_partial_solve_wit_2
+R1683:1708 SimpleC.EE.QCP_demos_LLM.bst_delete_rec_goal <> delete_partial_solve_wit_2 def
+prf 1736:1770 <> proof_of_delete_partial_solve_wit_3
+R1774:1799 SimpleC.EE.QCP_demos_LLM.bst_delete_rec_goal <> delete_partial_solve_wit_3 def
+prf 1827:1866 <> proof_of_delete_partial_solve_wit_4_pure
+R1870:1900 SimpleC.EE.QCP_demos_LLM.bst_delete_rec_goal <> delete_partial_solve_wit_4_pure def
+prf 1928:1962 <> proof_of_delete_partial_solve_wit_4
+R1966:1991 SimpleC.EE.QCP_demos_LLM.bst_delete_rec_goal <> delete_partial_solve_wit_4 def
+prf 2019:2053 <> proof_of_delete_partial_solve_wit_5
+R2057:2082 SimpleC.EE.QCP_demos_LLM.bst_delete_rec_goal <> delete_partial_solve_wit_5 def

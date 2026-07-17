@@ -1,0 +1,192 @@
+DIGEST 2ed5e904576757205746fe0885345fc3
+FSimpleC.EE.QCP_demos_LLM.array_shape_strategy_proof
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:92 Coq.Lists.List <> <> lib
+R110:127 Coq.Strings.String <> <> lib
+R145:163 Coq.micromega.Psatz <> <> lib
+R197:211 SimpleC.SL.SeparationLogic <> <> lib
+R259:283 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> <> lib
+R293:305 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+prf 388:420 <> array_shape_strategy1_correctness
+R424:444 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy1 def
+R499:543 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray full_shape_split_to_missing_i_shape thm
+R499:543 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray full_shape_split_to_missing_i_shape thm
+R639:663 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray missing_i_shape def
+R639:663 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray missing_i_shape def
+R687:687 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'UInt'_'|->'_x not
+R711:723 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'UInt'_'|->'_x not
+R689:691 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R693:695 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R696:710 SimpleC.SL.CNotation <> :::'sizeof'_'('_'UINT'_')' not
+R687:687 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'UInt'_'|->'_x not
+R711:723 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'UInt'_'|->'_x not
+R689:691 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R693:695 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R696:710 SimpleC.SL.CNotation <> :::'sizeof'_'('_'UINT'_')' not
+prf 808:840 <> array_shape_strategy3_correctness
+R844:864 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy3 def
+R919:962 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_split_to_missing_i_shape thm
+R919:962 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_split_to_missing_i_shape thm
+R1059:1101 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray missing_i_shape_to_seg_shape_head thm
+R1059:1101 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray missing_i_shape_to_seg_shape_head thm
+R1177:1195 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape def
+R1201:1203 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1177:1195 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape def
+R1201:1203 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1225:1225 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'UInt'_'|->'_x not
+R1249:1261 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'UInt'_'|->'_x not
+R1227:1229 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1231:1233 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1234:1248 SimpleC.SL.CNotation <> :::'sizeof'_'('_'UINT'_')' not
+R1225:1225 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'UInt'_'|->'_x not
+R1249:1261 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'UInt'_'|->'_x not
+R1227:1229 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1231:1233 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1234:1248 SimpleC.SL.CNotation <> :::'sizeof'_'('_'UINT'_')' not
+prf 1355:1387 <> array_shape_strategy6_correctness
+R1391:1411 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy6 def
+R1465:1489 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_empty thm
+R1465:1489 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_empty thm
+R1465:1489 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_empty thm
+prf 1514:1546 <> array_shape_strategy7_correctness
+R1550:1570 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy7 def
+R1624:1648 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_empty thm
+R1624:1648 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_empty thm
+R1624:1648 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_empty thm
+prf 1673:1705 <> array_shape_strategy8_correctness
+R1709:1729 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy8 def
+R1783:1808 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray full_shape_empty thm
+R1783:1808 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray full_shape_empty thm
+R1783:1808 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray full_shape_empty thm
+prf 1833:1865 <> array_shape_strategy9_correctness
+R1869:1889 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy9 def
+R1955:1987 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_to_full_shape thm
+R1955:1987 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_to_full_shape thm
+R2009:2011 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2013:2015 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2016:2030 SimpleC.SL.CNotation <> :::'sizeof'_'('_'UINT'_')' not
+R2009:2011 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2013:2015 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2016:2030 SimpleC.SL.CNotation <> :::'sizeof'_'('_'UINT'_')' not
+R2060:2062 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2060:2062 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+prf 2103:2136 <> array_shape_strategy10_correctness
+R2140:2161 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy10 def
+prf 2228:2261 <> array_shape_strategy11_correctness
+R2265:2286 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy11 def
+R2341:2384 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full_shape_split_to_missing_i_shape thm
+R2341:2384 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full_shape_split_to_missing_i_shape thm
+R2480:2503 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i_shape def
+R2480:2503 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i_shape def
+R2527:2527 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Int'_'|->'_x not
+R2550:2561 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Int'_'|->'_x not
+R2529:2531 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2533:2535 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2536:2549 SimpleC.SL.CNotation <> :::'sizeof'_'('_'INT'_')' not
+R2527:2527 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Int'_'|->'_x not
+R2550:2561 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Int'_'|->'_x not
+R2529:2531 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2533:2535 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2536:2549 SimpleC.SL.CNotation <> :::'sizeof'_'('_'INT'_')' not
+prf 2646:2679 <> array_shape_strategy13_correctness
+R2683:2704 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy13 def
+R2759:2801 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_split_to_missing_i_shape thm
+R2759:2801 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_split_to_missing_i_shape thm
+R2898:2939 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i_shape_to_seg_shape_head thm
+R2898:2939 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i_shape_to_seg_shape_head thm
+R3015:3015 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Int'_'|->'_x not
+R3038:3049 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Int'_'|->'_x not
+R3017:3019 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3021:3023 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3024:3037 SimpleC.SL.CNotation <> :::'sizeof'_'('_'INT'_')' not
+R3015:3015 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Int'_'|->'_x not
+R3038:3049 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'#'_'Int'_'|->'_x not
+R3017:3019 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3021:3023 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3024:3037 SimpleC.SL.CNotation <> :::'sizeof'_'('_'INT'_')' not
+R3069:3086 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape def
+R3092:3094 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3069:3086 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape def
+R3092:3094 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+prf 3190:3223 <> array_shape_strategy16_correctness
+R3227:3248 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy16 def
+R3302:3325 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_empty thm
+R3302:3325 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_empty thm
+R3302:3325 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_empty thm
+prf 3350:3383 <> array_shape_strategy17_correctness
+R3387:3408 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy17 def
+R3462:3485 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_empty thm
+R3462:3485 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_empty thm
+R3462:3485 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_empty thm
+prf 3510:3543 <> array_shape_strategy18_correctness
+R3547:3568 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy18 def
+R3622:3646 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full_shape_empty thm
+R3622:3646 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full_shape_empty thm
+R3622:3646 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full_shape_empty thm
+prf 3671:3704 <> array_shape_strategy19_correctness
+R3708:3729 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy19 def
+R3795:3826 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_to_full_shape thm
+R3795:3826 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_to_full_shape thm
+R3848:3850 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3852:3854 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3855:3868 SimpleC.SL.CNotation <> :::'sizeof'_'('_'INT'_')' not
+R3848:3850 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3852:3854 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3855:3868 SimpleC.SL.CNotation <> :::'sizeof'_'('_'INT'_')' not
+R3898:3900 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3898:3900 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+prf 3941:3974 <> array_shape_strategy20_correctness
+R3978:3999 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy20 def
+prf 4066:4098 <> array_shape_strategy2_correctness
+R4102:4122 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy2 def
+R4177:4221 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray missing_i_shape_merge_to_full_shape thm
+R4177:4221 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray missing_i_shape_merge_to_full_shape thm
+prf 4288:4320 <> array_shape_strategy4_correctness
+R4324:4344 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy4 def
+R4410:4435 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_single thm
+R4410:4435 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_single thm
+R4459:4483 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_valid thm
+R4489:4491 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4459:4483 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_valid thm
+R4489:4491 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4531:4568 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_merge_to_seg_shape thm
+R4576:4578 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4531:4568 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_merge_to_seg_shape thm
+R4576:4578 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+prf 4641:4673 <> array_shape_strategy5_correctness
+R4677:4697 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy5 def
+R4752:4777 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_single thm
+R4752:4777 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_single thm
+R4801:4825 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_valid thm
+R4801:4825 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_valid thm
+R4867:4904 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_merge_to_seg_shape thm
+R4914:4916 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4867:4904 SimpleC.SL.SeparationLogic naive_C_Rules.UIntArray seg_shape_merge_to_seg_shape thm
+R4914:4916 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+prf 4977:5010 <> array_shape_strategy12_correctness
+R5014:5035 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy12 def
+R5090:5133 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i_shape_merge_to_full_shape thm
+R5090:5133 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray missing_i_shape_merge_to_full_shape thm
+prf 5200:5233 <> array_shape_strategy14_correctness
+R5237:5258 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy14 def
+R5324:5348 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_single thm
+R5324:5348 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_single thm
+R5372:5395 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_valid thm
+R5401:5403 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5372:5395 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_valid thm
+R5401:5403 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5443:5479 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_merge_to_seg_shape thm
+R5487:5489 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5443:5479 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_merge_to_seg_shape thm
+R5487:5489 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+prf 5552:5585 <> array_shape_strategy15_correctness
+R5589:5610 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_goal <> array_shape_strategy15 def
+R5665:5689 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_single thm
+R5665:5689 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_single thm
+R5713:5736 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_valid thm
+R5713:5736 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_valid thm
+R5778:5814 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_merge_to_seg_shape thm
+R5824:5826 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5778:5814 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_shape_merge_to_seg_shape thm
+R5824:5826 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not

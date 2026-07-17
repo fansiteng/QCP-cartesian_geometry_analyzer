@@ -1,0 +1,24 @@
+DIGEST 30321bb10c5d2666a9ae8154fed329ce
+FSimpleC.EE.QCP_demos_LLM.safeexec_strategy_proof
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:92 Coq.Lists.List <> <> lib
+R110:127 Coq.Strings.String <> <> lib
+R145:163 Coq.micromega.Psatz <> <> lib
+R197:211 SimpleC.SL.SeparationLogic <> <> lib
+R259:280 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> <> lib
+R290:302 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+R334:341 MonadLib.MonadLib <> <> lib
+R387:399 MonadLib.StateRelMonad.StateRelMonad <> <> lib
+R409:421 MonadLib.Monad MonadNotation <> mod
+R475:482 AUXLib.int_auto <> <> lib
+R484:489 AUXLib.Axioms <> <> lib
+R491:493 AUXLib.Feq <> <> lib
+R495:500 AUXLib.Idents <> <> lib
+R502:508 AUXLib.ListLib <> <> lib
+R510:513 AUXLib.VMap <> <> lib
+R515:523 AUXLib.relations <> <> lib
+R549:567 FP.PartialOrder_Setoid <> <> lib
+R569:580 FP.BourbakiWitt <> <> lib
+prf 663:692 <> safeexec_strategy1_correctness
+R696:713 SimpleC.EE.QCP_demos_LLM.safeexec_strategy_goal <> safeexec_strategy1 def

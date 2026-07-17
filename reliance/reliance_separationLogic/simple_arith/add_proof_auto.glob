@@ -1,0 +1,60 @@
+DIGEST 134c6d153414a54b56c9d81b62c69fc8
+FSimpleC.EE.QCP_demos_LLM.simple_arith.add_proof_auto
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:96 Coq.Strings.String <> <> lib
+R114:130 Coq.Strings.Ascii <> <> lib
+R148:161 Coq.Lists.List <> <> lib
+R179:205 Coq.Classes.RelationClasses <> <> lib
+R223:243 Coq.Classes.Morphisms <> <> lib
+R261:279 Coq.micromega.Psatz <> <> lib
+R297:319 Coq.Sorting.Permutation <> <> lib
+R349:356 AUXLib.int_auto <> <> lib
+R358:363 AUXLib.Axioms <> <> lib
+R365:367 AUXLib.Feq <> <> lib
+R369:374 AUXLib.Idents <> <> lib
+R376:382 AUXLib.ListLib <> <> lib
+R384:387 AUXLib.VMap <> <> lib
+R405:423 SetsClass.SetsClass <> <> lib
+R433:444 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R478:480 SimpleC.SL.Mem <> <> lib
+R482:496 SimpleC.SL.SeparationLogic <> <> lib
+R557:564 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> <> lib
+R582:619 Logic.LogicGenerator.demo932.Interface <> <> lib
+R732:744 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+prf 776:800 <> proof_of_add_safety_wit_1
+R804:819 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> add_safety_wit_1 def
+prf 847:871 <> proof_of_add_return_wit_1
+R875:890 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> add_return_wit_1 def
+prf 918:947 <> proof_of_slow_add_safety_wit_1
+R951:971 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> slow_add_safety_wit_1 def
+prf 999:1028 <> proof_of_slow_add_safety_wit_2
+R1032:1052 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> slow_add_safety_wit_2 def
+prf 1080:1109 <> proof_of_slow_add_safety_wit_3
+R1113:1133 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> slow_add_safety_wit_3 def
+prf 1161:1190 <> proof_of_slow_add_safety_wit_4
+R1194:1214 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> slow_add_safety_wit_4 def
+prf 1242:1271 <> proof_of_slow_add_safety_wit_5
+R1275:1295 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> slow_add_safety_wit_5 def
+prf 1323:1352 <> proof_of_slow_add_entail_wit_1
+R1356:1376 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> slow_add_entail_wit_1 def
+prf 1404:1433 <> proof_of_slow_add_entail_wit_2
+R1437:1457 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> slow_add_entail_wit_2 def
+prf 1485:1514 <> proof_of_slow_add_return_wit_1
+R1518:1538 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> slow_add_return_wit_1 def
+prf 1566:1593 <> proof_of_add1_1_safety_wit_1
+R1597:1615 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> add1_1_safety_wit_1 def
+prf 1643:1670 <> proof_of_add1_1_safety_wit_2
+R1674:1692 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> add1_1_safety_wit_2 def
+prf 1720:1747 <> proof_of_add1_1_return_wit_1
+R1751:1769 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> add1_1_return_wit_1 def
+prf 1797:1824 <> proof_of_add1_2_safety_wit_1
+R1828:1846 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> add1_2_safety_wit_1 def
+prf 1874:1901 <> proof_of_add1_2_return_wit_1
+R1905:1923 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> add1_2_return_wit_1 def
+prf 1951:1978 <> proof_of_add1_3_safety_wit_1
+R1982:2000 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> add1_3_safety_wit_1 def
+prf 2028:2055 <> proof_of_add1_3_safety_wit_2
+R2059:2077 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> add1_3_safety_wit_2 def
+prf 2105:2132 <> proof_of_add1_3_return_wit_1
+R2136:2154 SimpleC.EE.QCP_demos_LLM.simple_arith.add_goal <> add1_3_return_wit_1 def

@@ -1,0 +1,8 @@
+DIGEST 7b4c4de3379f8ef845d4705b6a534bfe
+FSimpleC.EE.QCP_demos_LLM.bst_strategy_goal_check
+R45:61 SimpleC.EE.QCP_demos_LLM.bst_strategy_goal <> <> lib
+R63:80 SimpleC.EE.QCP_demos_LLM.bst_strategy_proof <> <> lib
+R118:137 SimpleC.EE.QCP_demos_LLM.bst_strategy_goal bst_Strategy_Correct <> mod
+mod 91:114 <> bst_Strategy_Correctness
+R150:167 SimpleC.EE.QCP_demos_LLM.bst_strategy_proof <> <> modtype
+R174:197 SimpleC.EE.QCP_demos_LLM.bst_strategy_goal_check bst_Strategy_Correctness <> mod
