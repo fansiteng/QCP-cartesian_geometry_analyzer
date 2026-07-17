@@ -1,0 +1,988 @@
+#include "rat_geo_def.h"
+
+id : 1
+priority : core(4)
+left : rat_point_store_Z(?p, ?x_num_ptr, ?x_den_ptr, ?y_num_ptr, ?y_den_ptr, ?x_num_deg, ?x_den_deg, ?y_num_deg, ?y_den_deg, ?x_num, ?x_den, ?y_num, ?y_den) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_Z(field_addr(p, rat_point, x), x_num_ptr, x_den_ptr, x_num_deg, x_den_deg, x_num, x_den));
+         left_add(rat_poly_store_Z(field_addr(p, rat_point, y), y_num_ptr, y_den_ptr, y_num_deg, y_den_deg, y_num, y_den));
+
+id : 2
+priority : core(4)
+right : rat_point_store_Z(?p, ?x_num_ptr, ?x_den_ptr, ?y_num_ptr, ?y_den_ptr, ?x_num_deg, ?x_den_deg, ?y_num_deg, ?y_den_deg, ?x_num, ?x_den, ?y_num, ?y_den) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_Z(field_addr(p, rat_point, x), x_num_ptr, x_den_ptr, x_num_deg, x_den_deg, x_num, x_den));
+         right_add(rat_poly_store_Z(field_addr(p, rat_point, y), y_num_ptr, y_den_ptr, y_num_deg, y_den_deg, y_num, y_den));
+
+id : 3
+priority : post(1)
+left : rat_poly_store_Z(field_addr(?p, rat_point, x), ?x_num_ptr, ?x_den_ptr, ?x_num_deg, ?x_den_deg, ?x_num, ?x_den) at 0
+       rat_poly_store_Z(field_addr(p, rat_point, y), ?y_num_ptr, ?y_den_ptr, ?y_num_deg, ?y_den_deg, ?y_num, ?y_den) at 1
+action : left_erase(0);
+         left_erase(1);
+         left_add(rat_point_store_Z(p, x_num_ptr, x_den_ptr, y_num_ptr, y_den_ptr, x_num_deg, x_den_deg, y_num_deg, y_den_deg, x_num, x_den, y_num, y_den));
+
+id : 4
+priority : post(1)
+right : rat_poly_store_Z(field_addr(?p, rat_point, x), ?x_num_ptr, ?x_den_ptr, ?x_num_deg, ?x_den_deg, ?x_num, ?x_den) at 0
+        rat_poly_store_Z(field_addr(p, rat_point, y), ?y_num_ptr, ?y_den_ptr, ?y_num_deg, ?y_den_deg, ?y_num, ?y_den) at 1
+action : right_erase(0);
+         right_erase(1);
+         right_add(rat_point_store_Z(p, x_num_ptr, x_den_ptr, y_num_ptr, y_den_ptr, x_num_deg, x_den_deg, y_num_deg, y_den_deg, x_num, x_den, y_num, y_den));
+
+id : 5
+priority : core(4)
+left : rat_point_store_undef_Z(?p, ?x_num_ptr, ?x_den_ptr, ?y_num_ptr, ?y_den_ptr, ?old_x_num_deg, ?old_x_den_deg, ?old_y_num_deg, ?old_y_den_deg, ?x_num_cap, ?x_den_cap, ?y_num_cap, ?y_den_cap) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_undef_Z(field_addr(p, rat_point, x), x_num_ptr, x_den_ptr, old_x_num_deg, old_x_den_deg, x_num_cap, x_den_cap));
+         left_add(rat_poly_store_undef_Z(field_addr(p, rat_point, y), y_num_ptr, y_den_ptr, old_y_num_deg, old_y_den_deg, y_num_cap, y_den_cap));
+
+id : 6
+priority : core(4)
+right : rat_point_store_undef_Z(?p, ?x_num_ptr, ?x_den_ptr, ?y_num_ptr, ?y_den_ptr, ?old_x_num_deg, ?old_x_den_deg, ?old_y_num_deg, ?old_y_den_deg, ?x_num_cap, ?x_den_cap, ?y_num_cap, ?y_den_cap) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_undef_Z(field_addr(p, rat_point, x), x_num_ptr, x_den_ptr, old_x_num_deg, old_x_den_deg, x_num_cap, x_den_cap));
+         right_add(rat_poly_store_undef_Z(field_addr(p, rat_point, y), y_num_ptr, y_den_ptr, old_y_num_deg, old_y_den_deg, y_num_cap, y_den_cap));
+
+id : 7
+priority : post(1)
+left : rat_poly_store_undef_Z(field_addr(?p, rat_point, x), ?x_num_ptr, ?x_den_ptr, ?old_x_num_deg, ?old_x_den_deg, ?x_num_cap, ?x_den_cap) at 0
+       rat_poly_store_undef_Z(field_addr(p, rat_point, y), ?y_num_ptr, ?y_den_ptr, ?old_y_num_deg, ?old_y_den_deg, ?y_num_cap, ?y_den_cap) at 1
+action : left_erase(0);
+         left_erase(1);
+         left_add(rat_point_store_undef_Z(p, x_num_ptr, x_den_ptr, y_num_ptr, y_den_ptr, old_x_num_deg, old_x_den_deg, old_y_num_deg, old_y_den_deg, x_num_cap, x_den_cap, y_num_cap, y_den_cap));
+
+id : 8
+priority : post(1)
+right : rat_poly_store_undef_Z(field_addr(?p, rat_point, x), ?x_num_ptr, ?x_den_ptr, ?old_x_num_deg, ?old_x_den_deg, ?x_num_cap, ?x_den_cap) at 0
+        rat_poly_store_undef_Z(field_addr(p, rat_point, y), ?y_num_ptr, ?y_den_ptr, ?old_y_num_deg, ?old_y_den_deg, ?y_num_cap, ?y_den_cap) at 1
+action : right_erase(0);
+         right_erase(1);
+         right_add(rat_point_store_undef_Z(p, x_num_ptr, x_den_ptr, y_num_ptr, y_den_ptr, old_x_num_deg, old_x_den_deg, old_y_num_deg, old_y_den_deg, x_num_cap, x_den_cap, y_num_cap, y_den_cap));
+
+id : 9
+priority : core(4)
+left : rat_line_store_Z(?p, ?a_num_ptr, ?a_den_ptr, ?b_num_ptr, ?b_den_ptr, ?c_num_ptr, ?c_den_ptr, ?n, ?m, ?a_num, ?a_den, ?b_num, ?b_den, ?c_num, ?c_den) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_Z(field_addr(p, rat_line, A), a_num_ptr, a_den_ptr, n, m, a_num, a_den));
+         left_add(rat_poly_store_Z(field_addr(p, rat_line, B), b_num_ptr, b_den_ptr, n, m, b_num, b_den));
+         left_add(rat_poly_store_Z(field_addr(p, rat_line, C), c_num_ptr, c_den_ptr, n, m, c_num, c_den));
+
+id : 10
+priority : core(4)
+right : rat_line_store_Z(?p, ?a_num_ptr, ?a_den_ptr, ?b_num_ptr, ?b_den_ptr, ?c_num_ptr, ?c_den_ptr, ?n, ?m, ?a_num, ?a_den, ?b_num, ?b_den, ?c_num, ?c_den) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_Z(field_addr(p, rat_line, A), a_num_ptr, a_den_ptr, n, m, a_num, a_den));
+         right_add(rat_poly_store_Z(field_addr(p, rat_line, B), b_num_ptr, b_den_ptr, n, m, b_num, b_den));
+         right_add(rat_poly_store_Z(field_addr(p, rat_line, C), c_num_ptr, c_den_ptr, n, m, c_num, c_den));
+
+id : 11
+priority : post(1)
+left : rat_poly_store_Z(field_addr(?p, rat_line, A), ?a_num_ptr, ?a_den_ptr, ?n, ?m, ?a_num, ?a_den) at 0
+       rat_poly_store_Z(field_addr(p, rat_line, B), ?b_num_ptr, ?b_den_ptr, n, m, ?b_num, ?b_den) at 1
+       rat_poly_store_Z(field_addr(p, rat_line, C), ?c_num_ptr, ?c_den_ptr, n, m, ?c_num, ?c_den) at 2
+action : left_erase(0);
+         left_erase(1);
+         left_erase(2);
+         left_add(rat_line_store_Z(p, a_num_ptr, a_den_ptr, b_num_ptr, b_den_ptr, c_num_ptr, c_den_ptr, n, m, a_num, a_den, b_num, b_den, c_num, c_den));
+
+id : 12
+priority : post(1)
+right : rat_poly_store_Z(field_addr(?p, rat_line, A), ?a_num_ptr, ?a_den_ptr, ?n, ?m, ?a_num, ?a_den) at 0
+        rat_poly_store_Z(field_addr(p, rat_line, B), ?b_num_ptr, ?b_den_ptr, n, m, ?b_num, ?b_den) at 1
+        rat_poly_store_Z(field_addr(p, rat_line, C), ?c_num_ptr, ?c_den_ptr, n, m, ?c_num, ?c_den) at 2
+action : right_erase(0);
+         right_erase(1);
+         right_erase(2);
+         right_add(rat_line_store_Z(p, a_num_ptr, a_den_ptr, b_num_ptr, b_den_ptr, c_num_ptr, c_den_ptr, n, m, a_num, a_den, b_num, b_den, c_num, c_den));
+
+id : 13
+priority : core(3)
+left : rat_poly_store_Z(?p, ?num_ptr, ?den_ptr, ?num_deg, ?den_deg, ?num, ?den) at 0
+right : rat_poly_store_undef_Z(?p, ?num_ptr, ?den_ptr, ?old_num_deg, ?old_den_deg, ?num_cap, ?den_cap) at 1
+check : infer(old_num_deg == num_deg);
+        infer(old_den_deg == den_deg);
+        infer(num_cap == num_deg);
+        infer(den_cap == den_deg);
+action : left_erase(0);
+         left_add(rat_poly_store_undef_Z(p, num_ptr, den_ptr, num_deg, den_deg, num_deg, den_deg));
+
+id : 14
+priority : core(4)
+left : rat_angle_store_Z(?p, ?det_num_ptr, ?det_den_ptr, ?dot_num_ptr, ?dot_den_ptr, ?det_num_deg, ?det_den_deg, ?dot_num_deg, ?dot_den_deg, ?det_num, ?det_den, ?dot_num, ?dot_den) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_Z(field_addr(p, rat_angle, det), det_num_ptr, det_den_ptr, det_num_deg, det_den_deg, det_num, det_den));
+         left_add(rat_poly_store_Z(field_addr(p, rat_angle, dot), dot_num_ptr, dot_den_ptr, dot_num_deg, dot_den_deg, dot_num, dot_den));
+
+id : 148
+priority : post(1)
+left : store(field_addr(?p, rat_poly, num), PTR, ?num_ptr) at 0
+       store(field_addr(p, rat_poly, num_deg), I32, ?num_deg) at 1
+       store(field_addr(p, rat_poly, den), PTR, ?den_ptr) at 2
+       store(field_addr(p, rat_poly, den_deg), I32, ?den_deg) at 3
+       IntArray::full(num_ptr, num_deg, ?num) at 4
+       IntArray::full(den_ptr, den_deg, ?den) at 5
+action : left_erase(0);
+         left_erase(1);
+         left_erase(2);
+         left_erase(3);
+         left_erase(4);
+         left_erase(5);
+         left_add(rat_poly_store_Z(p, num_ptr, den_ptr, num_deg, den_deg, num, den));
+
+id : 149
+priority : post(1)
+left : rat_poly_store_value_exists_Z(?p, ?num_deg, ?den_deg, ?num, ?den) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_exists_Z(p));
+
+id : 150
+priority : post(1)
+left : rat_poly_store_exists_Z(?p) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_Z(p, ?num_ptr, ?den_ptr, ?num_deg, ?den_deg, ?num, ?den));
+
+id : 151
+priority : post(1)
+right : rat_poly_store_exists_Z(?p) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_Z(p, ?num_ptr, ?den_ptr, ?num_deg, ?den_deg, ?num, ?den));
+
+id : 152
+priority : post(1)
+right : rat_poly_store_value_exists_Z(?p, ?num_deg, ?den_deg, ?num, ?den) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_Z(p, ?num_ptr, ?den_ptr, num_deg, den_deg, num, den));
+
+id : 15
+priority : core(4)
+right : rat_angle_store_Z(?p, ?det_num_ptr, ?det_den_ptr, ?dot_num_ptr, ?dot_den_ptr, ?det_num_deg, ?det_den_deg, ?dot_num_deg, ?dot_den_deg, ?det_num, ?det_den, ?dot_num, ?dot_den) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_Z(field_addr(p, rat_angle, det), det_num_ptr, det_den_ptr, det_num_deg, det_den_deg, det_num, det_den));
+         right_add(rat_poly_store_Z(field_addr(p, rat_angle, dot), dot_num_ptr, dot_den_ptr, dot_num_deg, dot_den_deg, dot_num, dot_den));
+
+id : 16
+priority : post(1)
+left : rat_poly_store_Z(field_addr(?p, rat_angle, det), ?det_num_ptr, ?det_den_ptr, ?det_num_deg, ?det_den_deg, ?det_num, ?det_den) at 0
+       rat_poly_store_Z(field_addr(p, rat_angle, dot), ?dot_num_ptr, ?dot_den_ptr, ?dot_num_deg, ?dot_den_deg, ?dot_num, ?dot_den) at 1
+action : left_erase(0);
+         left_erase(1);
+         left_add(rat_angle_store_Z(p, det_num_ptr, det_den_ptr, dot_num_ptr, dot_den_ptr, det_num_deg, det_den_deg, dot_num_deg, dot_den_deg, det_num, det_den, dot_num, dot_den));
+
+id : 17
+priority : post(1)
+right : rat_poly_store_Z(field_addr(?p, rat_angle, det), ?det_num_ptr, ?det_den_ptr, ?det_num_deg, ?det_den_deg, ?det_num, ?det_den) at 0
+        rat_poly_store_Z(field_addr(p, rat_angle, dot), ?dot_num_ptr, ?dot_den_ptr, ?dot_num_deg, ?dot_den_deg, ?dot_num, ?dot_den) at 1
+action : right_erase(0);
+         right_erase(1);
+         right_add(rat_angle_store_Z(p, det_num_ptr, det_den_ptr, dot_num_ptr, dot_den_ptr, det_num_deg, det_den_deg, dot_num_deg, dot_den_deg, det_num, det_den, dot_num, dot_den));
+
+id : 18
+priority : core(4)
+left : rat_angle_store_undef_Z(?p, ?det_num_ptr, ?det_den_ptr, ?dot_num_ptr, ?dot_den_ptr, ?old_det_num_deg, ?old_det_den_deg, ?old_dot_num_deg, ?old_dot_den_deg, ?det_num_cap, ?det_den_cap, ?dot_num_cap, ?dot_den_cap) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_undef_Z(field_addr(p, rat_angle, det), det_num_ptr, det_den_ptr, old_det_num_deg, old_det_den_deg, det_num_cap, det_den_cap));
+         left_add(rat_poly_store_undef_Z(field_addr(p, rat_angle, dot), dot_num_ptr, dot_den_ptr, old_dot_num_deg, old_dot_den_deg, dot_num_cap, dot_den_cap));
+
+id : 19
+priority : core(4)
+right : rat_angle_store_undef_Z(?p, ?det_num_ptr, ?det_den_ptr, ?dot_num_ptr, ?dot_den_ptr, ?old_det_num_deg, ?old_det_den_deg, ?old_dot_num_deg, ?old_dot_den_deg, ?det_num_cap, ?det_den_cap, ?dot_num_cap, ?dot_den_cap) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_undef_Z(field_addr(p, rat_angle, det), det_num_ptr, det_den_ptr, old_det_num_deg, old_det_den_deg, det_num_cap, det_den_cap));
+         right_add(rat_poly_store_undef_Z(field_addr(p, rat_angle, dot), dot_num_ptr, dot_den_ptr, old_dot_num_deg, old_dot_den_deg, dot_num_cap, dot_den_cap));
+
+id : 20
+priority : post(1)
+left : rat_poly_store_undef_Z(field_addr(?p, rat_angle, det), ?det_num_ptr, ?det_den_ptr, ?old_det_num_deg, ?old_det_den_deg, ?det_num_cap, ?det_den_cap) at 0
+       rat_poly_store_undef_Z(field_addr(p, rat_angle, dot), ?dot_num_ptr, ?dot_den_ptr, ?old_dot_num_deg, ?old_dot_den_deg, ?dot_num_cap, ?dot_den_cap) at 1
+action : left_erase(0);
+         left_erase(1);
+         left_add(rat_angle_store_undef_Z(p, det_num_ptr, det_den_ptr, dot_num_ptr, dot_den_ptr, old_det_num_deg, old_det_den_deg, old_dot_num_deg, old_dot_den_deg, det_num_cap, det_den_cap, dot_num_cap, dot_den_cap));
+
+id : 21
+priority : post(1)
+right : rat_poly_store_undef_Z(field_addr(?p, rat_angle, det), ?det_num_ptr, ?det_den_ptr, ?old_det_num_deg, ?old_det_den_deg, ?det_num_cap, ?det_den_cap) at 0
+        rat_poly_store_undef_Z(field_addr(p, rat_angle, dot), ?dot_num_ptr, ?dot_den_ptr, ?old_dot_num_deg, ?old_dot_den_deg, ?dot_num_cap, ?dot_den_cap) at 1
+action : right_erase(0);
+         right_erase(1);
+         right_add(rat_angle_store_undef_Z(p, det_num_ptr, det_den_ptr, dot_num_ptr, dot_den_ptr, old_det_num_deg, old_det_den_deg, old_dot_num_deg, old_dot_den_deg, det_num_cap, det_den_cap, dot_num_cap, dot_den_cap));
+
+id : 22
+priority : core(4)
+left : line_angle_tmpbuf_undef_Z(?ws, ?out_det_num, ?out_det_den, ?out_dot_num, ?out_dot_den, ?old_out_det_num_deg, ?old_out_det_den_deg, ?old_out_dot_num_deg, ?old_out_dot_den_deg, ?sub_tmp1, ?sub_tmp2, ?out_num_cap, ?out_den_cap, ?arr_cap) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_undef_Z(field_addr(field_addr(ws, rat_line_angle_workspace, out), rat_angle, dot), out_dot_num, out_dot_den, old_out_dot_num_deg, old_out_dot_den_deg, out_num_cap, out_den_cap));
+         left_add(store(field_addr(ws, rat_line_angle_workspace, sub_tmp1), PTR, sub_tmp1));
+         left_add(store(field_addr(ws, rat_line_angle_workspace, sub_tmp2), PTR, sub_tmp2));
+         left_add(IntArray::undef_full(sub_tmp1, arr_cap));
+         left_add(IntArray::undef_full(sub_tmp2, arr_cap));
+
+id : 23
+priority : core(4)
+right : line_angle_tmpbuf_undef_Z(?ws, ?out_det_num, ?out_det_den, ?out_dot_num, ?out_dot_den, ?old_out_det_num_deg, ?old_out_det_den_deg, ?old_out_dot_num_deg, ?old_out_dot_den_deg, ?sub_tmp1, ?sub_tmp2, ?out_num_cap, ?out_den_cap, ?arr_cap) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_undef_Z(field_addr(field_addr(ws, rat_line_angle_workspace, out), rat_angle, dot), out_dot_num, out_dot_den, old_out_dot_num_deg, old_out_dot_den_deg, out_num_cap, out_den_cap));
+         right_add(store(field_addr(ws, rat_line_angle_workspace, sub_tmp1), PTR, sub_tmp1));
+         right_add(store(field_addr(ws, rat_line_angle_workspace, sub_tmp2), PTR, sub_tmp2));
+         right_add(IntArray::undef_full(sub_tmp1, arr_cap));
+         right_add(IntArray::undef_full(sub_tmp2, arr_cap));
+
+id : 26
+priority : core(4)
+left : line_angle_tmpbuf_undef_Z(?ws, ?out_det_num, ?out_det_den, ?out_dot_num, ?out_dot_den, ?old_out_det_num_deg, ?old_out_det_den_deg, ?old_out_dot_num_deg, ?old_out_dot_den_deg, ?sub_tmp1, ?sub_tmp2, ?out_num_cap, ?out_den_cap, ?arr_cap) at 1
+action : left_erase(1);
+         left_add(rat_poly_store_undef_Z(field_addr(field_addr(ws, rat_line_angle_workspace, out), rat_angle, dot), out_dot_num, out_dot_den, old_out_dot_num_deg, old_out_dot_den_deg, out_num_cap, out_den_cap));
+         left_add(store(field_addr(ws, rat_line_angle_workspace, sub_tmp1), PTR, sub_tmp1));
+         left_add(store(field_addr(ws, rat_line_angle_workspace, sub_tmp2), PTR, sub_tmp2));
+         left_add(IntArray::undef_full(sub_tmp1, arr_cap));
+         left_add(IntArray::undef_full(sub_tmp2, arr_cap));
+
+id : 27
+priority : core(4)
+right : line_angle_tmpbuf_undef_Z(?ws, ?out_det_num, ?out_det_den, ?out_dot_num, ?out_dot_den, ?old_out_det_num_deg, ?old_out_det_den_deg, ?old_out_dot_num_deg, ?old_out_dot_den_deg, ?sub_tmp1, ?sub_tmp2, ?out_num_cap, ?out_den_cap, ?arr_cap) at 1
+action : right_erase(1);
+         right_add(rat_poly_store_undef_Z(field_addr(field_addr(ws, rat_line_angle_workspace, out), rat_angle, dot), out_dot_num, out_dot_den, old_out_dot_num_deg, old_out_dot_den_deg, out_num_cap, out_den_cap));
+         right_add(store(field_addr(ws, rat_line_angle_workspace, sub_tmp1), PTR, sub_tmp1));
+         right_add(store(field_addr(ws, rat_line_angle_workspace, sub_tmp2), PTR, sub_tmp2));
+         right_add(IntArray::undef_full(sub_tmp1, arr_cap));
+         right_add(IntArray::undef_full(sub_tmp2, arr_cap));
+
+id : 24
+priority : post(1)
+left : rat_poly_store_undef_Z(field_addr(field_addr(?ws, rat_line_angle_workspace, out), rat_angle, dot), ?out_dot_num, ?out_dot_den, ?old_out_dot_num_deg, ?old_out_dot_den_deg, ?out_num_cap, ?out_den_cap) at 0
+       store(field_addr(ws, rat_line_angle_workspace, sub_tmp1), PTR, ?sub_tmp1) at 1
+       store(field_addr(ws, rat_line_angle_workspace, sub_tmp2), PTR, ?sub_tmp2) at 2
+       IntArray::undef_full(sub_tmp1, ?arr_cap) at 3
+       IntArray::undef_full(sub_tmp2, arr_cap) at 4
+action : left_erase(0);
+         left_erase(1);
+         left_erase(2);
+         left_erase(3);
+         left_erase(4);
+         left_add(line_angle_tmpbuf_undef_Z(ws, 0, 0, out_dot_num, out_dot_den, 0, 0, old_out_dot_num_deg, old_out_dot_den_deg, sub_tmp1, sub_tmp2, out_num_cap, out_den_cap, arr_cap));
+
+id : 25
+priority : post(1)
+right : rat_poly_store_undef_Z(field_addr(field_addr(?ws, rat_line_angle_workspace, out), rat_angle, dot), ?out_dot_num, ?out_dot_den, ?old_out_dot_num_deg, ?old_out_dot_den_deg, ?out_num_cap, ?out_den_cap) at 0
+        store(field_addr(ws, rat_line_angle_workspace, sub_tmp1), PTR, ?sub_tmp1) at 1
+        store(field_addr(ws, rat_line_angle_workspace, sub_tmp2), PTR, ?sub_tmp2) at 2
+        IntArray::undef_full(sub_tmp1, ?arr_cap) at 3
+        IntArray::undef_full(sub_tmp2, arr_cap) at 4
+action : right_erase(0);
+         right_erase(1);
+         right_erase(2);
+         right_erase(3);
+         right_erase(4);
+         right_add(line_angle_tmpbuf_undef_Z(ws, 0, 0, out_dot_num, out_dot_den, 0, 0, old_out_dot_num_deg, old_out_dot_den_deg, sub_tmp1, sub_tmp2, out_num_cap, out_den_cap, arr_cap));
+
+id : 32
+priority : core(4)
+right : line_intersection_init_frame_Z(?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_x_pre_num, ?tmp_x_pre_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?old_tmp_x_pre_num_deg, ?old_tmp_x_pre_den_deg, ?old_tmp_y_pre_num_deg, ?old_tmp_y_pre_den_deg, ?old_tmp_det_num_deg, ?old_tmp_det_den_deg, ?a1_num_ptr, ?a1_den_ptr, ?b1_num_ptr, ?b1_den_ptr, ?c1_num_ptr, ?c1_den_ptr, ?a2_num_ptr, ?a2_den_ptr, ?b2_num_ptr, ?b2_den_ptr, ?c2_num_ptr, ?c2_den_ptr, ?n, ?m, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den) at 0
+action : right_erase(0);
+         right_add(rat_point_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, out), out_x_num, out_x_den, out_y_num, out_y_den, old_out_x_num_deg, old_out_x_den_deg, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_x_pre), tmp_x_pre_num, tmp_x_pre_den, old_tmp_x_pre_num_deg, old_tmp_x_pre_den_deg, 2 * n + 2 * m - 3, 4 * m - 3));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_y_pre), tmp_y_pre_num, tmp_y_pre_den, old_tmp_y_pre_num_deg, old_tmp_y_pre_den_deg, 2 * n + 2 * m - 3, 4 * m - 3));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_det), tmp_det_num, tmp_det_den, old_tmp_det_num_deg, old_tmp_det_den_deg, (2 * n - 1) + (2 * m - 1) - 1, (2 * m - 1) + (2 * m - 1) - 1));
+         right_add(IntArray::undef_full(sub_tmp1, 2 * n + 2 * m - 3));
+         right_add(IntArray::undef_full(sub_tmp2, 2 * n + 2 * m - 3));
+
+id : 34
+priority : core(4)
+right : line_intersection_xpre_frame_Z(?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?old_tmp_y_pre_num_deg, ?old_tmp_y_pre_den_deg, ?old_tmp_det_num_deg, ?old_tmp_det_den_deg, ?a1_num_ptr, ?a1_den_ptr, ?b1_num_ptr, ?b1_den_ptr, ?c1_num_ptr, ?c1_den_ptr, ?a2_num_ptr, ?a2_den_ptr, ?b2_num_ptr, ?b2_den_ptr, ?c2_num_ptr, ?c2_den_ptr, ?n, ?m, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den) at 0
+action : right_erase(0);
+         right_add(rat_point_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, out), out_x_num, out_x_den, out_y_num, out_y_den, old_out_x_num_deg, old_out_x_den_deg, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_y_pre), tmp_y_pre_num, tmp_y_pre_den, old_tmp_y_pre_num_deg, old_tmp_y_pre_den_deg, 2 * n + 2 * m - 3, 4 * m - 3));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_det), tmp_det_num, tmp_det_den, old_tmp_det_num_deg, old_tmp_det_den_deg, 2 * n + 2 * m - 3, 4 * m - 3));
+
+id : 35
+priority : core(4)
+left : line_intersection_xpre_frame_Z(?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?old_tmp_y_pre_num_deg, ?old_tmp_y_pre_den_deg, ?old_tmp_det_num_deg, ?old_tmp_det_den_deg, ?a1_num_ptr, ?a1_den_ptr, ?b1_num_ptr, ?b1_den_ptr, ?c1_num_ptr, ?c1_den_ptr, ?a2_num_ptr, ?a2_den_ptr, ?b2_num_ptr, ?b2_den_ptr, ?c2_num_ptr, ?c2_den_ptr, ?n, ?m, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den) at 0
+action : left_erase(0);
+         left_add(rat_point_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, out), out_x_num, out_x_den, out_y_num, out_y_den, old_out_x_num_deg, old_out_x_den_deg, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_y_pre), tmp_y_pre_num, tmp_y_pre_den, old_tmp_y_pre_num_deg, old_tmp_y_pre_den_deg, 2 * n + 2 * m - 3, 4 * m - 3));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_det), tmp_det_num, tmp_det_den, old_tmp_det_num_deg, old_tmp_det_den_deg, (2 * n - 1) + (2 * m - 1) - 1, (2 * m - 1) + (2 * m - 1) - 1));
+
+id : 36
+priority : core(4)
+left : line_intersection_xpre_frame_Z(?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?old_tmp_y_pre_num_deg, ?old_tmp_y_pre_den_deg, ?old_tmp_det_num_deg, ?old_tmp_det_den_deg, ?a1_num_ptr, ?a1_den_ptr, ?b1_num_ptr, ?b1_den_ptr, ?c1_num_ptr, ?c1_den_ptr, ?a2_num_ptr, ?a2_den_ptr, ?b2_num_ptr, ?b2_den_ptr, ?c2_num_ptr, ?c2_den_ptr, ?n, ?m, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den) at 1
+action : left_erase(1);
+         left_add(rat_point_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, out), out_x_num, out_x_den, out_y_num, out_y_den, old_out_x_num_deg, old_out_x_den_deg, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_y_pre), tmp_y_pre_num, tmp_y_pre_den, old_tmp_y_pre_num_deg, old_tmp_y_pre_den_deg, 2 * n + 2 * m - 3, 4 * m - 3));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_det), tmp_det_num, tmp_det_den, old_tmp_det_num_deg, old_tmp_det_den_deg, (2 * n - 1) + (2 * m - 1) - 1, (2 * m - 1) + (2 * m - 1) - 1));
+
+id : 37
+priority : core(4)
+left : line_intersection_xpre_frame_Z(?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?old_tmp_y_pre_num_deg, ?old_tmp_y_pre_den_deg, ?old_tmp_det_num_deg, ?old_tmp_det_den_deg, ?a1_num_ptr, ?a1_den_ptr, ?b1_num_ptr, ?b1_den_ptr, ?c1_num_ptr, ?c1_den_ptr, ?a2_num_ptr, ?a2_den_ptr, ?b2_num_ptr, ?b2_den_ptr, ?c2_num_ptr, ?c2_den_ptr, ?n, ?m, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den) at 2
+action : left_erase(2);
+         left_add(rat_point_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, out), out_x_num, out_x_den, out_y_num, out_y_den, old_out_x_num_deg, old_out_x_den_deg, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_y_pre), tmp_y_pre_num, tmp_y_pre_den, old_tmp_y_pre_num_deg, old_tmp_y_pre_den_deg, 2 * n + 2 * m - 3, 4 * m - 3));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_det), tmp_det_num, tmp_det_den, old_tmp_det_num_deg, old_tmp_det_den_deg, (2 * n - 1) + (2 * m - 1) - 1, (2 * m - 1) + (2 * m - 1) - 1));
+
+id : 54
+priority : core(4)
+right : line_intersection_xpre_rest_frame_Z(?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?old_tmp_y_pre_num_deg, ?old_tmp_y_pre_den_deg, ?old_tmp_det_num_deg, ?old_tmp_det_den_deg, ?a1_num_ptr, ?a1_den_ptr, ?b1_num_ptr, ?b1_den_ptr, ?c1_num_ptr, ?c1_den_ptr, ?a2_num_ptr, ?a2_den_ptr, ?b2_num_ptr, ?b2_den_ptr, ?c2_num_ptr, ?c2_den_ptr, ?n, ?m, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den) at 0
+action : right_erase(0);
+         right_add(rat_point_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, out), out_x_num, out_x_den, out_y_num, out_y_den, old_out_x_num_deg, old_out_x_den_deg, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_det), tmp_det_num, tmp_det_den, old_tmp_det_num_deg, old_tmp_det_den_deg, 2 * n + 2 * m - 3, 4 * m - 3));
+
+id : 55
+priority : core(4)
+left : line_intersection_xpre_rest_frame_Z(?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?old_tmp_y_pre_num_deg, ?old_tmp_y_pre_den_deg, ?old_tmp_det_num_deg, ?old_tmp_det_den_deg, ?a1_num_ptr, ?a1_den_ptr, ?b1_num_ptr, ?b1_den_ptr, ?c1_num_ptr, ?c1_den_ptr, ?a2_num_ptr, ?a2_den_ptr, ?b2_num_ptr, ?b2_den_ptr, ?c2_num_ptr, ?c2_den_ptr, ?n, ?m, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den) at 0
+action : left_erase(0);
+         left_add(rat_point_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, out), out_x_num, out_x_den, out_y_num, out_y_den, old_out_x_num_deg, old_out_x_den_deg, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_det), tmp_det_num, tmp_det_den, old_tmp_det_num_deg, old_tmp_det_den_deg, (2 * n - 1) + (2 * m - 1) - 1, (2 * m - 1) + (2 * m - 1) - 1));
+
+id : 56
+priority : core(4)
+left : line_intersection_xpre_rest_frame_Z(?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?old_tmp_y_pre_num_deg, ?old_tmp_y_pre_den_deg, ?old_tmp_det_num_deg, ?old_tmp_det_den_deg, ?a1_num_ptr, ?a1_den_ptr, ?b1_num_ptr, ?b1_den_ptr, ?c1_num_ptr, ?c1_den_ptr, ?a2_num_ptr, ?a2_den_ptr, ?b2_num_ptr, ?b2_den_ptr, ?c2_num_ptr, ?c2_den_ptr, ?n, ?m, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den) at 1
+action : left_erase(1);
+         left_add(rat_point_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, out), out_x_num, out_x_den, out_y_num, out_y_den, old_out_x_num_deg, old_out_x_den_deg, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_det), tmp_det_num, tmp_det_den, old_tmp_det_num_deg, old_tmp_det_den_deg, (2 * n - 1) + (2 * m - 1) - 1, (2 * m - 1) + (2 * m - 1) - 1));
+
+id : 57
+priority : core(4)
+left : line_intersection_xpre_rest_frame_Z(?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?old_tmp_y_pre_num_deg, ?old_tmp_y_pre_den_deg, ?old_tmp_det_num_deg, ?old_tmp_det_den_deg, ?a1_num_ptr, ?a1_den_ptr, ?b1_num_ptr, ?b1_den_ptr, ?c1_num_ptr, ?c1_den_ptr, ?a2_num_ptr, ?a2_den_ptr, ?b2_num_ptr, ?b2_den_ptr, ?c2_num_ptr, ?c2_den_ptr, ?n, ?m, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den) at 2
+action : left_erase(2);
+         left_add(rat_point_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, out), out_x_num, out_x_den, out_y_num, out_y_den, old_out_x_num_deg, old_out_x_den_deg, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_det), tmp_det_num, tmp_det_den, old_tmp_det_num_deg, old_tmp_det_den_deg, (2 * n - 1) + (2 * m - 1) - 1, (2 * m - 1) + (2 * m - 1) - 1));
+
+id : 38
+priority : core(4)
+right : line_intersection_ypre_frame_Z(?ws, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_x_pre_num, ?tmp_x_pre_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?old_tmp_det_num_deg, ?old_tmp_det_den_deg, ?n, ?m, ?x_num, ?x_den, ?y_num, ?y_den) at 0
+action : right_erase(0);
+         right_add(rat_point_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, out), out_x_num, out_x_den, out_y_num, out_y_den, old_out_x_num_deg, old_out_x_den_deg, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7));
+         right_add(rat_poly_store_Z(field_addr(ws, rat_line_intersection_workspace, tmp_x_pre), tmp_x_pre_num, tmp_x_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, x_num, x_den));
+         right_add(rat_poly_store_Z(field_addr(ws, rat_line_intersection_workspace, tmp_y_pre), tmp_y_pre_num, tmp_y_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, y_num, y_den));
+
+id : 39
+priority : core(4)
+left : line_intersection_ypre_frame_Z(?ws, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_x_pre_num, ?tmp_x_pre_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?old_tmp_det_num_deg, ?old_tmp_det_den_deg, ?n, ?m, ?x_num, ?x_den, ?y_num, ?y_den) at 0
+action : left_erase(0);
+         left_add(rat_point_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, out), out_x_num, out_x_den, out_y_num, out_y_den, old_out_x_num_deg, old_out_x_den_deg, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7));
+         left_add(rat_poly_store_Z(field_addr(ws, rat_line_intersection_workspace, tmp_x_pre), tmp_x_pre_num, tmp_x_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, x_num, x_den));
+         left_add(rat_poly_store_Z(field_addr(ws, rat_line_intersection_workspace, tmp_y_pre), tmp_y_pre_num, tmp_y_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, y_num, y_den));
+
+id : 40
+priority : core(4)
+left : line_intersection_ypre_frame_Z(?ws, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_x_pre_num, ?tmp_x_pre_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?old_tmp_det_num_deg, ?old_tmp_det_den_deg, ?n, ?m, ?x_num, ?x_den, ?y_num, ?y_den) at 1
+action : left_erase(1);
+         left_add(rat_point_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, out), out_x_num, out_x_den, out_y_num, out_y_den, old_out_x_num_deg, old_out_x_den_deg, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7));
+         left_add(rat_poly_store_Z(field_addr(ws, rat_line_intersection_workspace, tmp_x_pre), tmp_x_pre_num, tmp_x_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, x_num, x_den));
+         left_add(rat_poly_store_Z(field_addr(ws, rat_line_intersection_workspace, tmp_y_pre), tmp_y_pre_num, tmp_y_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, y_num, y_den));
+
+id : 41
+priority : core(4)
+left : line_intersection_ypre_frame_Z(?ws, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_x_pre_num, ?tmp_x_pre_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?old_tmp_det_num_deg, ?old_tmp_det_den_deg, ?n, ?m, ?x_num, ?x_den, ?y_num, ?y_den) at 2
+action : left_erase(2);
+         left_add(rat_point_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, out), out_x_num, out_x_den, out_y_num, out_y_den, old_out_x_num_deg, old_out_x_den_deg, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7));
+         left_add(rat_poly_store_Z(field_addr(ws, rat_line_intersection_workspace, tmp_x_pre), tmp_x_pre_num, tmp_x_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, x_num, x_den));
+         left_add(rat_poly_store_Z(field_addr(ws, rat_line_intersection_workspace, tmp_y_pre), tmp_y_pre_num, tmp_y_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, y_num, y_den));
+
+id : 42
+priority : core(4)
+right : line_intersection_before_xdiv_Z(?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_mul1_num, ?tmp_mul1_den, ?tmp_mul2_num, ?tmp_mul2_den, ?tmp_x_pre_num, ?tmp_x_pre_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den, ?n, ?m, ?x_pre_num, ?x_pre_den, ?y_pre_num, ?y_pre_den, ?det_num, ?det_den, ?la1_num, ?la1_den, ?lb1_num, ?lb1_den, ?lc1_num, ?lc1_den, ?la2_num, ?la2_den, ?lb2_num, ?lb2_den, ?lc2_num, ?lc2_den) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_undef_Z(field_addr(field_addr(ws, rat_line_intersection_workspace, out), rat_point, y), out_y_num, out_y_den, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_mul1), tmp_mul1_num, tmp_mul1_den, n + n - 1, m + m - 1, n + n - 1, m + m - 1));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_mul2), tmp_mul2_num, tmp_mul2_den, n + n - 1, m + m - 1, n + n - 1, m + m - 1));
+         right_add(IntArray::undef_full(sub_tmp1, 2 * n + 2 * m - 3));
+         right_add(IntArray::undef_full(sub_tmp2, 2 * n + 2 * m - 3));
+         right_add(rat_poly_store_Z(field_addr(ws, rat_line_intersection_workspace, tmp_y_pre), tmp_y_pre_num, tmp_y_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, y_pre_num, y_pre_den));
+         right_add(rat_line_store_Z(l1, a1_num, a1_den, b1_num, b1_den, c1_num, c1_den, n, m, la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den));
+         right_add(rat_line_store_Z(l2, a2_num, a2_den, b2_num, b2_den, c2_num, c2_den, n, m, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den));
+
+id : 43
+priority : core(4)
+left : line_intersection_before_xdiv_Z(?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_mul1_num, ?tmp_mul1_den, ?tmp_mul2_num, ?tmp_mul2_den, ?tmp_x_pre_num, ?tmp_x_pre_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den, ?n, ?m, ?x_pre_num, ?x_pre_den, ?y_pre_num, ?y_pre_den, ?det_num, ?det_den, ?la1_num, ?la1_den, ?lb1_num, ?lb1_den, ?lc1_num, ?lc1_den, ?la2_num, ?la2_den, ?lb2_num, ?lb2_den, ?lc2_num, ?lc2_den) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_undef_Z(field_addr(field_addr(ws, rat_line_intersection_workspace, out), rat_point, y), out_y_num, out_y_den, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_mul1), tmp_mul1_num, tmp_mul1_den, n + n - 1, m + m - 1, n + n - 1, m + m - 1));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_mul2), tmp_mul2_num, tmp_mul2_den, n + n - 1, m + m - 1, n + n - 1, m + m - 1));
+         left_add(IntArray::undef_full(sub_tmp1, 2 * n + 2 * m - 3));
+         left_add(IntArray::undef_full(sub_tmp2, 2 * n + 2 * m - 3));
+         left_add(rat_poly_store_Z(field_addr(ws, rat_line_intersection_workspace, tmp_y_pre), tmp_y_pre_num, tmp_y_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, y_pre_num, y_pre_den));
+         left_add(rat_line_store_Z(l1, a1_num, a1_den, b1_num, b1_den, c1_num, c1_den, n, m, la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den));
+         left_add(rat_line_store_Z(l2, a2_num, a2_den, b2_num, b2_den, c2_num, c2_den, n, m, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den));
+
+id : 44
+priority : core(4)
+right : line_intersection_before_ydiv_Z(?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_mul1_num, ?tmp_mul1_den, ?tmp_mul2_num, ?tmp_mul2_den, ?tmp_x_pre_num, ?tmp_x_pre_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_y_num_deg, ?old_out_y_den_deg, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den, ?n, ?m, ?y_pre_num, ?y_pre_den, ?det_num, ?det_den, ?x_num, ?x_den, ?la1_num, ?la1_den, ?lb1_num, ?lb1_den, ?lc1_num, ?lc1_den, ?la2_num, ?la2_den, ?lb2_num, ?lb2_den, ?lc2_num, ?lc2_den) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_Z(field_addr(field_addr(ws, rat_line_intersection_workspace, out), rat_point, x), out_x_num, out_x_den, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, x_num, x_den));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_x_pre), tmp_x_pre_num, tmp_x_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, 2 * n + 2 * m - 3, 4 * m - 3));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_mul1), tmp_mul1_num, tmp_mul1_den, n + n - 1, m + m - 1, n + n - 1, m + m - 1));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_mul2), tmp_mul2_num, tmp_mul2_den, n + n - 1, m + m - 1, n + n - 1, m + m - 1));
+         right_add(IntArray::undef_full(sub_tmp1, 2 * n + 2 * m - 3));
+         right_add(IntArray::undef_full(sub_tmp2, 2 * n + 2 * m - 3));
+         right_add(rat_line_store_Z(l1, a1_num, a1_den, b1_num, b1_den, c1_num, c1_den, n, m, la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den));
+         right_add(rat_line_store_Z(l2, a2_num, a2_den, b2_num, b2_den, c2_num, c2_den, n, m, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den));
+
+id : 45
+priority : core(4)
+left : line_intersection_before_ydiv_Z(?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_mul1_num, ?tmp_mul1_den, ?tmp_mul2_num, ?tmp_mul2_den, ?tmp_x_pre_num, ?tmp_x_pre_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_y_num_deg, ?old_out_y_den_deg, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den, ?n, ?m, ?y_pre_num, ?y_pre_den, ?det_num, ?det_den, ?x_num, ?x_den, ?la1_num, ?la1_den, ?lb1_num, ?lb1_den, ?lc1_num, ?lc1_den, ?la2_num, ?la2_den, ?lb2_num, ?lb2_den, ?lc2_num, ?lc2_den) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_Z(field_addr(field_addr(ws, rat_line_intersection_workspace, out), rat_point, x), out_x_num, out_x_den, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, x_num, x_den));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_x_pre), tmp_x_pre_num, tmp_x_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, 2 * n + 2 * m - 3, 4 * m - 3));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_mul1), tmp_mul1_num, tmp_mul1_den, n + n - 1, m + m - 1, n + n - 1, m + m - 1));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_mul2), tmp_mul2_num, tmp_mul2_den, n + n - 1, m + m - 1, n + n - 1, m + m - 1));
+         left_add(IntArray::undef_full(sub_tmp1, 2 * n + 2 * m - 3));
+         left_add(IntArray::undef_full(sub_tmp2, 2 * n + 2 * m - 3));
+         left_add(rat_line_store_Z(l1, a1_num, a1_den, b1_num, b1_den, c1_num, c1_den, n, m, la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den));
+         left_add(rat_line_store_Z(l2, a2_num, a2_den, b2_num, b2_den, c2_num, c2_den, n, m, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den));
+
+id : 46
+priority : core(4)
+right : poly_frac_sub_call_frame_Z(?out, ?tmp1, ?tmp2, ?a, ?b, ?out_num, ?out_den, ?a_num, ?a_den, ?b_num, ?b_den, ?old_out_num_deg, ?old_out_den_deg, ?n, ?m, ?la_num, ?la_den, ?lb_num, ?lb_den) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_undef_Z(out, out_num, out_den, old_out_num_deg, old_out_den_deg, n + m - 1, m + m - 1));
+         right_add(rat_poly_store_Z(a, a_num, a_den, n, m, la_num, la_den));
+         right_add(rat_poly_store_Z(b, b_num, b_den, n, m, lb_num, lb_den));
+         right_add(IntArray::undef_full(tmp1, n + m - 1));
+         right_add(IntArray::undef_full(tmp2, n + m - 1));
+
+id : 47
+priority : core(4)
+left : poly_frac_sub_call_frame_Z(?out, ?tmp1, ?tmp2, ?a, ?b, ?out_num, ?out_den, ?a_num, ?a_den, ?b_num, ?b_den, ?old_out_num_deg, ?old_out_den_deg, ?n, ?m, ?la_num, ?la_den, ?lb_num, ?lb_den) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_undef_Z(out, out_num, out_den, old_out_num_deg, old_out_den_deg, n + m - 1, m + m - 1));
+         left_add(rat_poly_store_Z(a, a_num, a_den, n, m, la_num, la_den));
+         left_add(rat_poly_store_Z(b, b_num, b_den, n, m, lb_num, lb_den));
+         left_add(IntArray::undef_full(tmp1, n + m - 1));
+         left_add(IntArray::undef_full(tmp2, n + m - 1));
+
+id : 146
+priority : core(4)
+right : poly_frac_mul_call_frame_Z(?out, ?a, ?b, ?out_num, ?out_den, ?a_num, ?a_den, ?b_num, ?b_den, ?old_out_num_deg, ?old_out_den_deg, ?n, ?m, ?la_num, ?la_den, ?lb_num, ?lb_den) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_undef_Z(out, out_num, out_den, old_out_num_deg, old_out_den_deg, n + n - 1, m + m - 1));
+         right_add(rat_poly_store_Z(a, a_num, a_den, n, m, la_num, la_den));
+         right_add(rat_poly_store_Z(b, b_num, b_den, n, m, lb_num, lb_den));
+
+id : 147
+priority : core(4)
+left : poly_frac_mul_call_frame_Z(?out, ?a, ?b, ?out_num, ?out_den, ?a_num, ?a_den, ?b_num, ?b_den, ?old_out_num_deg, ?old_out_den_deg, ?n, ?m, ?la_num, ?la_den, ?lb_num, ?lb_den) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_undef_Z(out, out_num, out_den, old_out_num_deg, old_out_den_deg, n + n - 1, m + m - 1));
+         left_add(rat_poly_store_Z(a, a_num, a_den, n, m, la_num, la_den));
+         left_add(rat_poly_store_Z(b, b_num, b_den, n, m, lb_num, lb_den));
+
+id : 48
+priority : core(4)
+right : poly_frac_div_call_frame_Z(?out, ?a, ?b, ?out_num, ?out_den, ?a_num, ?a_den, ?b_num, ?b_den, ?old_out_num_deg, ?old_out_den_deg, ?n, ?m, ?la_num, ?la_den, ?lb_num, ?lb_den) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_undef_Z(out, out_num, out_den, old_out_num_deg, old_out_den_deg, n + m - 1, m + n - 1));
+         right_add(rat_poly_store_Z(a, a_num, a_den, n, m, la_num, la_den));
+         right_add(rat_poly_store_Z(b, b_num, b_den, n, m, lb_num, lb_den));
+
+id : 49
+priority : core(4)
+left : poly_frac_div_call_frame_Z(?out, ?a, ?b, ?out_num, ?out_den, ?a_num, ?a_den, ?b_num, ?b_den, ?old_out_num_deg, ?old_out_den_deg, ?n, ?m, ?la_num, ?la_den, ?lb_num, ?lb_den) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_undef_Z(out, out_num, out_den, old_out_num_deg, old_out_den_deg, n + m - 1, m + n - 1));
+         left_add(rat_poly_store_Z(a, a_num, a_den, n, m, la_num, la_den));
+         left_add(rat_poly_store_Z(b, b_num, b_den, n, m, lb_num, lb_den));
+
+id : 50
+priority : core(4)
+right : line_intersection_xdiv_frame_Z(?out_x, ?tmp_x_pre, ?tmp_det, ?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_mul1_num, ?tmp_mul1_den, ?tmp_mul2_num, ?tmp_mul2_den, ?tmp_x_pre_num, ?tmp_x_pre_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den, ?n, ?m, ?x_pre_num, ?x_pre_den, ?y_pre_num, ?y_pre_den, ?det_num, ?det_den, ?la1_num, ?la1_den, ?lb1_num, ?lb1_den, ?lc1_num, ?lc1_den, ?la2_num, ?la2_den, ?lb2_num, ?lb2_den, ?lc2_num, ?lc2_den) at 0
+action : right_erase(0);
+         right_add(poly_frac_div_call_frame_Z(out_x, tmp_x_pre, tmp_det, out_x_num, out_x_den, tmp_x_pre_num, tmp_x_pre_den, tmp_det_num, tmp_det_den, old_out_x_num_deg, old_out_x_den_deg, 2 * n + 2 * m - 3, 4 * m - 3, x_pre_num, x_pre_den, det_num, det_den));
+         right_add(line_intersection_before_xdiv_Z(ws, l1, l2, out_x_num, out_x_den, out_y_num, out_y_den, tmp_mul1_num, tmp_mul1_den, tmp_mul2_num, tmp_mul2_den, tmp_x_pre_num, tmp_x_pre_den, tmp_y_pre_num, tmp_y_pre_den, tmp_det_num, tmp_det_den, sub_tmp1, sub_tmp2, old_out_x_num_deg, old_out_x_den_deg, old_out_y_num_deg, old_out_y_den_deg, a1_num, a1_den, b1_num, b1_den, c1_num, c1_den, a2_num, a2_den, b2_num, b2_den, c2_num, c2_den, n, m, x_pre_num, x_pre_den, y_pre_num, y_pre_den, det_num, det_den, la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den));
+
+id : 51
+priority : core(4)
+left : line_intersection_xdiv_frame_Z(?out_x, ?tmp_x_pre, ?tmp_det, ?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_mul1_num, ?tmp_mul1_den, ?tmp_mul2_num, ?tmp_mul2_den, ?tmp_x_pre_num, ?tmp_x_pre_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_x_num_deg, ?old_out_x_den_deg, ?old_out_y_num_deg, ?old_out_y_den_deg, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den, ?n, ?m, ?x_pre_num, ?x_pre_den, ?y_pre_num, ?y_pre_den, ?det_num, ?det_den, ?la1_num, ?la1_den, ?lb1_num, ?lb1_den, ?lc1_num, ?lc1_den, ?la2_num, ?la2_den, ?lb2_num, ?lb2_den, ?lc2_num, ?lc2_den) at 0
+action : left_erase(0);
+         left_add(poly_frac_div_call_frame_Z(out_x, tmp_x_pre, tmp_det, out_x_num, out_x_den, tmp_x_pre_num, tmp_x_pre_den, tmp_det_num, tmp_det_den, old_out_x_num_deg, old_out_x_den_deg, 2 * n + 2 * m - 3, 4 * m - 3, x_pre_num, x_pre_den, det_num, det_den));
+         left_add(line_intersection_before_xdiv_Z(ws, l1, l2, out_x_num, out_x_den, out_y_num, out_y_den, tmp_mul1_num, tmp_mul1_den, tmp_mul2_num, tmp_mul2_den, tmp_x_pre_num, tmp_x_pre_den, tmp_y_pre_num, tmp_y_pre_den, tmp_det_num, tmp_det_den, sub_tmp1, sub_tmp2, old_out_x_num_deg, old_out_x_den_deg, old_out_y_num_deg, old_out_y_den_deg, a1_num, a1_den, b1_num, b1_den, c1_num, c1_den, a2_num, a2_den, b2_num, b2_den, c2_num, c2_den, n, m, x_pre_num, x_pre_den, y_pre_num, y_pre_den, det_num, det_den, la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den));
+
+id : 52
+priority : core(4)
+right : line_intersection_ydiv_frame_Z(?out_y, ?tmp_y_pre, ?tmp_det, ?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_mul1_num, ?tmp_mul1_den, ?tmp_mul2_num, ?tmp_mul2_den, ?tmp_x_pre_num, ?tmp_x_pre_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_y_num_deg, ?old_out_y_den_deg, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den, ?n, ?m, ?y_pre_num, ?y_pre_den, ?det_num, ?det_den, ?x_num, ?x_den, ?la1_num, ?la1_den, ?lb1_num, ?lb1_den, ?lc1_num, ?lc1_den, ?la2_num, ?la2_den, ?lb2_num, ?lb2_den, ?lc2_num, ?lc2_den) at 0
+action : right_erase(0);
+         right_add(poly_frac_div_call_frame_Z(out_y, tmp_y_pre, tmp_det, out_y_num, out_y_den, tmp_y_pre_num, tmp_y_pre_den, tmp_det_num, tmp_det_den, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 2 * m - 3, 4 * m - 3, y_pre_num, y_pre_den, det_num, det_den));
+         right_add(line_intersection_before_ydiv_Z(ws, l1, l2, out_x_num, out_x_den, out_y_num, out_y_den, tmp_mul1_num, tmp_mul1_den, tmp_mul2_num, tmp_mul2_den, tmp_x_pre_num, tmp_x_pre_den, tmp_y_pre_num, tmp_y_pre_den, tmp_det_num, tmp_det_den, sub_tmp1, sub_tmp2, old_out_y_num_deg, old_out_y_den_deg, a1_num, a1_den, b1_num, b1_den, c1_num, c1_den, a2_num, a2_den, b2_num, b2_den, c2_num, c2_den, n, m, y_pre_num, y_pre_den, det_num, det_den, x_num, x_den, la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den));
+
+id : 53
+priority : core(4)
+left : line_intersection_ydiv_frame_Z(?out_y, ?tmp_y_pre, ?tmp_det, ?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_mul1_num, ?tmp_mul1_den, ?tmp_mul2_num, ?tmp_mul2_den, ?tmp_x_pre_num, ?tmp_x_pre_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?old_out_y_num_deg, ?old_out_y_den_deg, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den, ?n, ?m, ?y_pre_num, ?y_pre_den, ?det_num, ?det_den, ?x_num, ?x_den, ?la1_num, ?la1_den, ?lb1_num, ?lb1_den, ?lc1_num, ?lc1_den, ?la2_num, ?la2_den, ?lb2_num, ?lb2_den, ?lc2_num, ?lc2_den) at 0
+action : left_erase(0);
+         left_add(poly_frac_div_call_frame_Z(out_y, tmp_y_pre, tmp_det, out_y_num, out_y_den, tmp_y_pre_num, tmp_y_pre_den, tmp_det_num, tmp_det_den, old_out_y_num_deg, old_out_y_den_deg, 2 * n + 2 * m - 3, 4 * m - 3, y_pre_num, y_pre_den, det_num, det_den));
+         left_add(line_intersection_before_ydiv_Z(ws, l1, l2, out_x_num, out_x_den, out_y_num, out_y_den, tmp_mul1_num, tmp_mul1_den, tmp_mul2_num, tmp_mul2_den, tmp_x_pre_num, tmp_x_pre_den, tmp_y_pre_num, tmp_y_pre_den, tmp_det_num, tmp_det_den, sub_tmp1, sub_tmp2, old_out_y_num_deg, old_out_y_den_deg, a1_num, a1_den, b1_num, b1_den, c1_num, c1_den, a2_num, a2_den, b2_num, b2_den, c2_num, c2_den, n, m, y_pre_num, y_pre_den, det_num, det_den, x_num, x_den, la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den));
+
+id : 54
+priority : core(4)
+right : line_intersection_result_frame_Z(?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_mul1_num, ?tmp_mul1_den, ?tmp_mul2_num, ?tmp_mul2_den, ?tmp_x_pre_num, ?tmp_x_pre_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den, ?n, ?m, ?la1_num, ?la1_den, ?lb1_num, ?lb1_den, ?lc1_num, ?lc1_den, ?la2_num, ?la2_den, ?lb2_num, ?lb2_den, ?lc2_num, ?lc2_den) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_Z(field_addr(l2, rat_line, C), c2_num, c2_den, n, m, lc2_num, lc2_den));
+         right_add(rat_poly_store_Z(field_addr(l2, rat_line, B), b2_num, b2_den, n, m, lb2_num, lb2_den));
+         right_add(rat_poly_store_Z(field_addr(l2, rat_line, A), a2_num, a2_den, n, m, la2_num, la2_den));
+         right_add(rat_poly_store_Z(field_addr(l1, rat_line, C), c1_num, c1_den, n, m, lc1_num, lc1_den));
+         right_add(rat_poly_store_Z(field_addr(l1, rat_line, B), b1_num, b1_den, n, m, lb1_num, lb1_den));
+         right_add(rat_poly_store_Z(field_addr(l1, rat_line, A), a1_num, a1_den, n, m, la1_num, la1_den));
+         right_add(rat_poly_store_Z(field_addr(field_addr(ws, rat_line_intersection_workspace, out), rat_point, y), out_y_num, out_y_den, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, line_intersection_y_num_Z(la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den), line_intersection_y_den_Z(la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den)));
+         right_add(rat_poly_store_Z(field_addr(field_addr(ws, rat_line_intersection_workspace, out), rat_point, x), out_x_num, out_x_den, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, line_intersection_x_num_Z(la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den), line_intersection_x_den_Z(la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den)));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_mul1), tmp_mul1_num, tmp_mul1_den, 2 * n - 1, 2 * m - 1, 2 * n - 1, 2 * m - 1));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_mul2), tmp_mul2_num, tmp_mul2_den, 2 * n - 1, 2 * m - 1, 2 * n - 1, 2 * m - 1));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_x_pre), tmp_x_pre_num, tmp_x_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, 2 * n + 2 * m - 3, 4 * m - 3));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_y_pre), tmp_y_pre_num, tmp_y_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, 2 * n + 2 * m - 3, 4 * m - 3));
+         right_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_det), tmp_det_num, tmp_det_den, 2 * n + 2 * m - 3, 4 * m - 3, 2 * n + 2 * m - 3, 4 * m - 3));
+         right_add(IntArray::undef_full(sub_tmp1, 2 * n + 2 * m - 3));
+         right_add(IntArray::undef_full(sub_tmp2, 2 * n + 2 * m - 3));
+
+id : 55
+priority : core(4)
+left : line_intersection_result_frame_Z(?ws, ?l1, ?l2, ?out_x_num, ?out_x_den, ?out_y_num, ?out_y_den, ?tmp_mul1_num, ?tmp_mul1_den, ?tmp_mul2_num, ?tmp_mul2_den, ?tmp_x_pre_num, ?tmp_x_pre_den, ?tmp_y_pre_num, ?tmp_y_pre_den, ?tmp_det_num, ?tmp_det_den, ?sub_tmp1, ?sub_tmp2, ?a1_num, ?a1_den, ?b1_num, ?b1_den, ?c1_num, ?c1_den, ?a2_num, ?a2_den, ?b2_num, ?b2_den, ?c2_num, ?c2_den, ?n, ?m, ?la1_num, ?la1_den, ?lb1_num, ?lb1_den, ?lc1_num, ?lc1_den, ?la2_num, ?la2_den, ?lb2_num, ?lb2_den, ?lc2_num, ?lc2_den) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_Z(field_addr(l2, rat_line, C), c2_num, c2_den, n, m, lc2_num, lc2_den));
+         left_add(rat_poly_store_Z(field_addr(l2, rat_line, B), b2_num, b2_den, n, m, lb2_num, lb2_den));
+         left_add(rat_poly_store_Z(field_addr(l2, rat_line, A), a2_num, a2_den, n, m, la2_num, la2_den));
+         left_add(rat_poly_store_Z(field_addr(l1, rat_line, C), c1_num, c1_den, n, m, lc1_num, lc1_den));
+         left_add(rat_poly_store_Z(field_addr(l1, rat_line, B), b1_num, b1_den, n, m, lb1_num, lb1_den));
+         left_add(rat_poly_store_Z(field_addr(l1, rat_line, A), a1_num, a1_den, n, m, la1_num, la1_den));
+         left_add(rat_poly_store_Z(field_addr(field_addr(ws, rat_line_intersection_workspace, out), rat_point, y), out_y_num, out_y_den, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, line_intersection_y_num_Z(la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den), line_intersection_y_den_Z(la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den)));
+         left_add(rat_poly_store_Z(field_addr(field_addr(ws, rat_line_intersection_workspace, out), rat_point, x), out_x_num, out_x_den, 2 * n + 6 * m - 7, 2 * n + 6 * m - 7, line_intersection_x_num_Z(la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den), line_intersection_x_den_Z(la1_num, la1_den, lb1_num, lb1_den, lc1_num, lc1_den, la2_num, la2_den, lb2_num, lb2_den, lc2_num, lc2_den)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_mul1), tmp_mul1_num, tmp_mul1_den, 2 * n - 1, 2 * m - 1, 2 * n - 1, 2 * m - 1));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_mul2), tmp_mul2_num, tmp_mul2_den, 2 * n - 1, 2 * m - 1, 2 * n - 1, 2 * m - 1));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_x_pre), tmp_x_pre_num, tmp_x_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, 2 * n + 2 * m - 3, 4 * m - 3));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_y_pre), tmp_y_pre_num, tmp_y_pre_den, 2 * n + 2 * m - 3, 4 * m - 3, 2 * n + 2 * m - 3, 4 * m - 3));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_line_intersection_workspace, tmp_det), tmp_det_num, tmp_det_den, 2 * n + 2 * m - 3, 4 * m - 3, 2 * n + 2 * m - 3, 4 * m - 3));
+         left_add(IntArray::undef_full(sub_tmp1, 2 * n + 2 * m - 3));
+         left_add(IntArray::undef_full(sub_tmp2, 2 * n + 2 * m - 3));
+
+id : 200
+priority : core(4)
+left : rat_ellipse_param_workspace_undef_Z(?ws, ?n, ?m) at 0
+action : left_erase(0);
+         left_add(rat_poly_undef_exists_Z(field_addr(field_addr(ws, rat_ellipse_param_workspace, out), rat_point, x), ellipse_out_num_deg_Z(n, m), ellipse_out_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(field_addr(ws, rat_ellipse_param_workspace, out), rat_point, y), ellipse_out_num_deg_Z(n, m), ellipse_out_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, t2), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, one_plus_t2), ellipse_one_plus_t2_num_deg_Z(n, m), ellipse_one_plus_t2_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, one_minus_t2), ellipse_one_plus_t2_num_deg_Z(n, m), ellipse_one_plus_t2_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, alpha), rat_poly_div_general_num_deg_Z(rat_poly_sub_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_sub_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_div_general_den_deg_Z(rat_poly_sub_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_sub_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, beta), rat_poly_div_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(n, m, n, m), rat_poly_mul_general_den_deg_Z(n, m, n, m), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_div_general_den_deg_Z(rat_poly_mul_general_num_deg_Z(n, m, n, m), rat_poly_mul_general_den_deg_Z(n, m, n, m), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_alpha), ellipse_real_alpha_num_deg_Z(n, m), ellipse_real_alpha_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_beta), ellipse_imag_beta_num_deg_Z(n, m), ellipse_imag_beta_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_x), ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_x), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_y), ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_y), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, x_shift), ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, y_shift), ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_t2), n, m));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_one_plus_t2), rat_poly_general_num_deg_Z(n, rat_poly_square_general_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(m, rat_poly_square_general_den_deg_Z(n, m)), rat_ellipse_addsub_tmp_len_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_one_minus_t2), rat_poly_general_num_deg_Z(n, rat_poly_square_general_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(m, rat_poly_square_general_den_deg_Z(n, m)), rat_ellipse_addsub_tmp_len_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_alpha), rat_poly_general_num_deg_Z(rat_poly_sub_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_general_den_deg_Z(rat_poly_sub_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_beta), rat_poly_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(n, m, n, m), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_general_den_deg_Z(rat_poly_mul_general_den_deg_Z(n, m, n, m), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_alpha), rat_poly_general_num_deg_Z(ellipse_alpha_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_alpha_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_beta), rat_poly_general_num_deg_Z(ellipse_beta_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_beta_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_x), rat_poly_general_num_deg_Z(ellipse_real_alpha_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_real_alpha_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_x), rat_poly_general_num_deg_Z(ellipse_imag_beta_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_imag_beta_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_x_shift), rat_poly_general_num_deg_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)), rat_ellipse_addsub_tmp_len_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_out_x), rat_poly_general_num_deg_Z(n, ellipse_shift_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(m, ellipse_shift_den_deg_Z(n, m)), rat_ellipse_addsub_tmp_len_Z(n, m, ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_y), rat_poly_general_num_deg_Z(ellipse_real_alpha_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_real_alpha_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_y), rat_poly_general_num_deg_Z(ellipse_imag_beta_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_imag_beta_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_y_shift), rat_poly_general_num_deg_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_out_y), rat_poly_general_num_deg_Z(n, ellipse_shift_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(m, ellipse_shift_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(n, m, ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m))));
+
+id : 201
+priority : core(4)
+left : rat_ellipse_param_after_t2_workspace_Z(?ws, ?t_num, ?t_den, ?n, ?m) at 0
+action : left_erase(0);
+         left_add(rat_poly_undef_exists_Z(field_addr(field_addr(ws, rat_ellipse_param_workspace, out), rat_point, x), ellipse_out_num_deg_Z(n, m), ellipse_out_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(field_addr(ws, rat_ellipse_param_workspace, out), rat_point, y), ellipse_out_num_deg_Z(n, m), ellipse_out_den_deg_Z(n, m)));
+         left_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, t2), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), ellipse_t2_num_Z(t_num, n), ellipse_t2_den_Z(t_den, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, one_plus_t2), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, one_minus_t2), rat_poly_sub_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_sub_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, alpha), rat_poly_div_general_num_deg_Z(rat_poly_sub_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_sub_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_div_general_den_deg_Z(rat_poly_sub_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_sub_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, beta), rat_poly_div_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(n, m, n, m), rat_poly_mul_general_den_deg_Z(n, m, n, m), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_div_general_den_deg_Z(rat_poly_mul_general_num_deg_Z(n, m, n, m), rat_poly_mul_general_den_deg_Z(n, m, n, m), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_alpha), ellipse_real_alpha_num_deg_Z(n, m), ellipse_real_alpha_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_beta), ellipse_imag_beta_num_deg_Z(n, m), ellipse_imag_beta_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_x), ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_x), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_y), ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_y), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, x_shift), ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, y_shift), ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m)));
+         left_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_t2)));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_one_plus_t2), rat_poly_general_num_deg_Z(n, rat_poly_square_general_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(m, rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_one_minus_t2), rat_poly_general_num_deg_Z(n, rat_poly_square_general_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(m, rat_poly_square_general_den_deg_Z(n, m)), rat_poly_sub_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_alpha), rat_poly_general_num_deg_Z(rat_poly_sub_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_general_den_deg_Z(rat_poly_sub_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_beta), rat_poly_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(n, m, n, m), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_general_den_deg_Z(rat_poly_mul_general_den_deg_Z(n, m, n, m), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_alpha), rat_poly_general_num_deg_Z(ellipse_alpha_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_alpha_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_beta), rat_poly_general_num_deg_Z(ellipse_beta_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_beta_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_x), rat_poly_general_num_deg_Z(ellipse_real_alpha_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_real_alpha_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_x), rat_poly_general_num_deg_Z(ellipse_imag_beta_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_imag_beta_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_x_shift), rat_poly_general_num_deg_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)), rat_ellipse_addsub_tmp_len_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_out_x), rat_poly_general_num_deg_Z(n, ellipse_shift_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(m, ellipse_shift_den_deg_Z(n, m)), rat_ellipse_addsub_tmp_len_Z(n, m, ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_y), rat_poly_general_num_deg_Z(ellipse_real_alpha_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_real_alpha_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_y), rat_poly_general_num_deg_Z(ellipse_imag_beta_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_imag_beta_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_y_shift), rat_poly_general_num_deg_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_out_y), rat_poly_general_num_deg_Z(n, ellipse_shift_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(m, ellipse_shift_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(n, m, ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m))));
+
+id : 202
+priority : core(4)
+left : rat_ellipse_param_after_addsub_workspace_Z(?ws, ?one_num, ?one_den, ?t_num, ?t_den, ?n, ?m) at 0
+action : left_erase(0);
+         left_add(rat_poly_undef_exists_Z(field_addr(field_addr(ws, rat_ellipse_param_workspace, out), rat_point, x), ellipse_out_num_deg_Z(n, m), ellipse_out_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(field_addr(ws, rat_ellipse_param_workspace, out), rat_point, y), ellipse_out_num_deg_Z(n, m), ellipse_out_den_deg_Z(n, m)));
+         left_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, t2), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), ellipse_t2_num_Z(t_num, n), ellipse_t2_den_Z(t_den, m)));
+         left_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, one_plus_t2), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), ellipse_one_plus_t2_num_Z(one_num, one_den, t_num, t_den, n, m), ellipse_one_plus_t2_den_Z(one_den, t_den, n, m)));
+         left_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, one_minus_t2), rat_poly_sub_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_sub_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), ellipse_one_minus_t2_num_Z(one_num, one_den, t_num, t_den, n, m), ellipse_one_minus_t2_den_Z(one_den, t_den, n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, alpha), rat_poly_div_general_num_deg_Z(rat_poly_sub_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_sub_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_div_general_den_deg_Z(rat_poly_sub_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_sub_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, beta), rat_poly_div_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(n, m, n, m), rat_poly_mul_general_den_deg_Z(n, m, n, m), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_div_general_den_deg_Z(rat_poly_mul_general_num_deg_Z(n, m, n, m), rat_poly_mul_general_den_deg_Z(n, m, n, m), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_alpha), ellipse_real_alpha_num_deg_Z(n, m), ellipse_real_alpha_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_beta), ellipse_imag_beta_num_deg_Z(n, m), ellipse_imag_beta_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_x), ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_x), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_y), ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_y), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, x_shift), ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, y_shift), ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m)));
+         left_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_t2)));
+         left_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_one_plus_t2)));
+         left_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_one_minus_t2)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_alpha), rat_poly_general_num_deg_Z(rat_poly_sub_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_general_den_deg_Z(rat_poly_sub_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_beta), rat_poly_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(n, m, n, m), rat_poly_add_general_num_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_general_den_deg_Z(rat_poly_mul_general_den_deg_Z(n, m, n, m), rat_poly_add_general_den_deg_Z(n, m, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_alpha), rat_poly_general_num_deg_Z(ellipse_alpha_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_alpha_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_beta), rat_poly_general_num_deg_Z(ellipse_beta_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_beta_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_x), rat_poly_general_num_deg_Z(ellipse_real_alpha_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_real_alpha_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_x), rat_poly_general_num_deg_Z(ellipse_imag_beta_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_imag_beta_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_x_shift), rat_poly_general_num_deg_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)), rat_ellipse_addsub_tmp_len_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_out_x), rat_poly_general_num_deg_Z(n, ellipse_shift_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(m, ellipse_shift_den_deg_Z(n, m)), rat_ellipse_addsub_tmp_len_Z(n, m, ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_y), rat_poly_general_num_deg_Z(ellipse_real_alpha_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_real_alpha_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_y), rat_poly_general_num_deg_Z(ellipse_imag_beta_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_imag_beta_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_y_shift), rat_poly_general_num_deg_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_out_y), rat_poly_general_num_deg_Z(n, ellipse_shift_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(m, ellipse_shift_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(n, m, ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m))));
+
+id : 203
+priority : core(4)
+left : rat_ellipse_param_after_mul_two_t_tail_Z(?ws, ?n, ?m) at 0
+action : left_erase(0);
+         left_add(rat_poly_undef_exists_Z(field_addr(field_addr(ws, rat_ellipse_param_workspace, out), rat_point, x), ellipse_out_num_deg_Z(n, m), ellipse_out_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(field_addr(ws, rat_ellipse_param_workspace, out), rat_point, y), ellipse_out_num_deg_Z(n, m), ellipse_out_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_y), ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_y), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, x_shift), ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, y_shift), ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m)));
+         left_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_t2)));
+         left_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_one_plus_t2)));
+         left_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_one_minus_t2)));
+         left_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_two_t)));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_x_shift), rat_poly_general_num_deg_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)), rat_ellipse_addsub_tmp_len_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_out_x), rat_poly_general_num_deg_Z(n, ellipse_shift_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(m, ellipse_shift_den_deg_Z(n, m)), rat_ellipse_addsub_tmp_len_Z(n, m, ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_y), rat_poly_general_num_deg_Z(ellipse_real_alpha_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_real_alpha_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_y), rat_poly_general_num_deg_Z(ellipse_imag_beta_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_imag_beta_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_y_shift), rat_poly_general_num_deg_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_out_y), rat_poly_general_num_deg_Z(n, ellipse_shift_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(m, ellipse_shift_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(n, m, ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m))));
+
+id : 204
+priority : core(4)
+left : rat_ellipse_param_y_tail_Z(?ws, ?n, ?m) at 0
+action : left_erase(0);
+         left_add(rat_poly_undef_exists_Z(field_addr(field_addr(ws, rat_ellipse_param_workspace, out), rat_point, y), ellipse_out_num_deg_Z(n, m), ellipse_out_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_y), ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_y), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, y_shift), ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_y), rat_poly_general_num_deg_Z(ellipse_real_alpha_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_real_alpha_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_y), rat_poly_general_num_deg_Z(ellipse_imag_beta_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_imag_beta_den_deg_Z(n, m), m)));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_y_shift), rat_poly_general_num_deg_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_out_y), rat_poly_general_num_deg_Z(n, ellipse_shift_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(m, ellipse_shift_den_deg_Z(n, m)), rat_poly_add_general_num_deg_Z(n, m, ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m))));
+
+id : 204
+priority : core(4)
+left : rat_ellipse_param_call_frame_Z(?ws, ?e, ?t, ?one, ?two, ?center_x_num, ?center_x_den, ?center_y_num, ?center_y_den, ?one_num, ?one_den, ?two_num, ?two_den, ?t_num, ?t_den, ?real_num, ?real_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?n, ?m) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_value_exists_Z(field_addr(field_addr(e, rat_ellipse, center), rat_point, x), n, m, center_x_num, center_x_den));
+         left_add(rat_poly_store_value_exists_Z(field_addr(field_addr(e, rat_ellipse, center), rat_point, y), n, m, center_y_num, center_y_den));
+         left_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, real_scale), n, m, real_num, real_den));
+         left_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, imag_scale), n, m, imag_num, imag_den));
+         left_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, dir_x), n, m, dir_x_num, dir_x_den));
+         left_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, dir_y), n, m, dir_y_num, dir_y_den));
+         left_add(rat_poly_store_value_exists_Z(t, n, m, t_num, t_den));
+         left_add(rat_poly_store_value_exists_Z(one, n, m, one_num, one_den));
+         left_add(rat_poly_store_value_exists_Z(two, n, m, two_num, two_den));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, two_t), rat_poly_mul_general_num_deg_Z(n, m, n, m), rat_poly_mul_general_den_deg_Z(n, m, n, m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_two_t), rat_poly_general_num_deg_Z(n, n), rat_poly_general_den_deg_Z(m, m)));
+         left_add(rat_ellipse_param_workspace_undef_Z(ws, n, m));
+
+id : 2041
+priority : core(4)
+right : rat_ellipse_param_call_frame_Z(?ws, ?e, ?t, ?one, ?two, ?center_x_num, ?center_x_den, ?center_y_num, ?center_y_den, ?one_num, ?one_den, ?two_num, ?two_den, ?t_num, ?t_den, ?real_num, ?real_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?n, ?m) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_value_exists_Z(field_addr(field_addr(e, rat_ellipse, center), rat_point, x), n, m, center_x_num, center_x_den));
+         right_add(rat_poly_store_value_exists_Z(field_addr(field_addr(e, rat_ellipse, center), rat_point, y), n, m, center_y_num, center_y_den));
+         right_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, real_scale), n, m, real_num, real_den));
+         right_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, imag_scale), n, m, imag_num, imag_den));
+         right_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, dir_x), n, m, dir_x_num, dir_x_den));
+         right_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, dir_y), n, m, dir_y_num, dir_y_den));
+         right_add(rat_poly_store_value_exists_Z(t, n, m, t_num, t_den));
+         right_add(rat_poly_store_value_exists_Z(one, n, m, one_num, one_den));
+         right_add(rat_poly_store_value_exists_Z(two, n, m, two_num, two_den));
+         right_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, two_t), rat_poly_mul_general_num_deg_Z(n, m, n, m), rat_poly_mul_general_den_deg_Z(n, m, n, m)));
+         right_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_two_t), rat_poly_general_num_deg_Z(n, n), rat_poly_general_den_deg_Z(m, m)));
+         right_add(rat_ellipse_param_workspace_undef_Z(ws, n, m));
+
+id : 205
+priority : core(4)
+left : rat_ellipse_param_result_frame_Z(?ws, ?e, ?t, ?one, ?two, ?center_x_num, ?center_x_den, ?center_y_num, ?center_y_den, ?one_num, ?one_den, ?two_num, ?two_den, ?t_num, ?t_den, ?real_num, ?real_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?n, ?m) at 0
+action : left_erase(0);
+         left_add(rat_ellipse_param_workspace_result_Z(ws, center_x_num, center_x_den, center_y_num, center_y_den, one_num, one_den, two_num, two_den, t_num, t_den, real_num, real_den, imag_num, imag_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m));
+         left_add(rat_poly_store_value_exists_Z(field_addr(field_addr(e, rat_ellipse, center), rat_point, x), n, m, center_x_num, center_x_den));
+         left_add(rat_poly_store_value_exists_Z(field_addr(field_addr(e, rat_ellipse, center), rat_point, y), n, m, center_y_num, center_y_den));
+         left_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, real_scale), n, m, real_num, real_den));
+         left_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, imag_scale), n, m, imag_num, imag_den));
+         left_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, dir_x), n, m, dir_x_num, dir_x_den));
+         left_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, dir_y), n, m, dir_y_num, dir_y_den));
+         left_add(rat_poly_store_value_exists_Z(one, n, m, one_num, one_den));
+         left_add(rat_poly_store_value_exists_Z(two, n, m, two_num, two_den));
+         left_add(rat_poly_store_value_exists_Z(t, n, m, t_num, t_den));
+
+id : 206
+priority : core(4)
+right : rat_ellipse_param_result_frame_Z(?ws, ?e, ?t, ?one, ?two, ?center_x_num, ?center_x_den, ?center_y_num, ?center_y_den, ?one_num, ?one_den, ?two_num, ?two_den, ?t_num, ?t_den, ?real_num, ?real_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?n, ?m) at 0
+action : right_erase(0);
+         right_add(rat_ellipse_param_workspace_result_Z(ws, center_x_num, center_x_den, center_y_num, center_y_den, one_num, one_den, two_num, two_den, t_num, t_den, real_num, real_den, imag_num, imag_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m));
+         right_add(rat_poly_store_value_exists_Z(field_addr(field_addr(e, rat_ellipse, center), rat_point, x), n, m, center_x_num, center_x_den));
+         right_add(rat_poly_store_value_exists_Z(field_addr(field_addr(e, rat_ellipse, center), rat_point, y), n, m, center_y_num, center_y_den));
+         right_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, real_scale), n, m, real_num, real_den));
+         right_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, imag_scale), n, m, imag_num, imag_den));
+         right_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, dir_x), n, m, dir_x_num, dir_x_den));
+         right_add(rat_poly_store_value_exists_Z(field_addr(e, rat_ellipse, dir_y), n, m, dir_y_num, dir_y_den));
+         right_add(rat_poly_store_value_exists_Z(one, n, m, one_num, one_den));
+         right_add(rat_poly_store_value_exists_Z(two, n, m, two_num, two_den));
+         right_add(rat_poly_store_value_exists_Z(t, n, m, t_num, t_den));
+
+id : 207
+priority : core(4)
+left : rat_ellipse_param_workspace_result_Z(?ws, ?center_x_num, ?center_x_den, ?center_y_num, ?center_y_den, ?one_num, ?one_den, ?two_num, ?two_den, ?t_num, ?t_den, ?real_num, ?real_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?n, ?m) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_value_exists_Z(field_addr(field_addr(ws, rat_ellipse_param_workspace, out), rat_point, x), ellipse_out_num_deg_Z(n, m), ellipse_out_den_deg_Z(n, m), ellipse_out_x_num_Z(center_x_num, center_x_den, one_num, one_den, two_num, two_den, t_num, t_den, real_num, real_den, imag_num, imag_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_out_x_den_Z(center_x_den, one_den, two_den, t_den, one_num, t_num, real_den, imag_den, dir_x_den, dir_y_den, n, m)));
+         left_add(rat_poly_store_value_exists_Z(field_addr(field_addr(ws, rat_ellipse_param_workspace, out), rat_point, y), ellipse_out_num_deg_Z(n, m), ellipse_out_den_deg_Z(n, m), ellipse_out_y_num_Z(center_y_num, center_y_den, one_num, one_den, two_num, two_den, t_num, t_den, real_num, real_den, imag_num, imag_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_out_y_den_Z(center_y_den, one_den, two_den, t_den, one_num, t_num, real_den, imag_den, dir_x_den, dir_y_den, n, m)));
+         left_add(rat_poly_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, t2)));
+         left_add(rat_poly_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, one_plus_t2)));
+         left_add(rat_poly_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, one_minus_t2)));
+         left_add(rat_poly_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, two_t)));
+         left_add(rat_poly_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, alpha)));
+         left_add(rat_poly_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, beta)));
+         left_add(rat_poly_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_alpha)));
+         left_add(rat_poly_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_beta)));
+         left_add(rat_poly_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_x)));
+         left_add(rat_poly_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_x)));
+         left_add(rat_poly_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_y)));
+         left_add(rat_poly_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_y)));
+         left_add(rat_poly_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, x_shift)));
+         left_add(rat_poly_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, y_shift)));
+         left_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_t2)));
+         left_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_one_plus_t2)));
+         left_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_one_minus_t2)));
+         left_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_two_t)));
+         left_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_alpha)));
+         left_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_beta)));
+         left_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_alpha)));
+         left_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_beta)));
+         left_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_x)));
+         left_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_x)));
+         left_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_x_shift)));
+         left_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_out_x)));
+         left_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_y)));
+         left_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_y)));
+         left_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_y_shift)));
+         left_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_out_y)));
+
+id : 208
+priority : core(4)
+right : rat_ellipse_param_workspace_result_Z(?ws, ?center_x_num, ?center_x_den, ?center_y_num, ?center_y_den, ?one_num, ?one_den, ?two_num, ?two_den, ?t_num, ?t_den, ?real_num, ?real_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?n, ?m) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_value_exists_Z(field_addr(field_addr(ws, rat_ellipse_param_workspace, out), rat_point, x), ellipse_out_num_deg_Z(n, m), ellipse_out_den_deg_Z(n, m), ellipse_out_x_num_Z(center_x_num, center_x_den, one_num, one_den, two_num, two_den, t_num, t_den, real_num, real_den, imag_num, imag_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_out_x_den_Z(center_x_den, one_den, two_den, t_den, one_num, t_num, real_den, imag_den, dir_x_den, dir_y_den, n, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(field_addr(ws, rat_ellipse_param_workspace, out), rat_point, y), ellipse_out_num_deg_Z(n, m), ellipse_out_den_deg_Z(n, m), ellipse_out_y_num_Z(center_y_num, center_y_den, one_num, one_den, two_num, two_den, t_num, t_den, real_num, real_den, imag_num, imag_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_out_y_den_Z(center_y_den, one_den, two_den, t_den, one_num, t_num, real_den, imag_den, dir_x_den, dir_y_den, n, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, t2), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), ellipse_t2_num_Z(t_num, n), ellipse_t2_den_Z(t_den, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, one_plus_t2), ellipse_one_plus_t2_num_deg_Z(n, m), ellipse_one_plus_t2_den_deg_Z(n, m), ellipse_one_plus_t2_num_Z(one_num, one_den, t_num, t_den, n, m), ellipse_one_plus_t2_den_Z(one_den, t_den, n, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, one_minus_t2), ellipse_one_plus_t2_num_deg_Z(n, m), ellipse_one_plus_t2_den_deg_Z(n, m), ellipse_one_minus_t2_num_Z(one_num, one_den, t_num, t_den, n, m), ellipse_one_minus_t2_den_Z(one_den, t_den, n, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, two_t), ellipse_two_t_num_deg_Z(n), ellipse_two_t_den_deg_Z(m), ellipse_two_t_num_Z(two_num, t_num, n), ellipse_two_t_den_Z(two_den, t_den, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, alpha), ellipse_alpha_num_deg_Z(n, m), ellipse_alpha_den_deg_Z(n, m), ellipse_alpha_num_Z(one_num, one_den, t_num, t_den, n, m), ellipse_alpha_den_Z(one_den, t_den, one_num, t_num, n, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, beta), ellipse_beta_num_deg_Z(n, m), ellipse_beta_den_deg_Z(n, m), ellipse_beta_num_Z(two_num, two_den, t_num, t_den, one_num, one_den, n, m), ellipse_beta_den_Z(two_den, t_den, one_num, one_den, t_num, n, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_alpha), ellipse_real_alpha_num_deg_Z(n, m), ellipse_real_alpha_den_deg_Z(n, m), ellipse_real_alpha_num_Z(one_num, one_den, t_num, t_den, real_num, n, m), ellipse_real_alpha_den_Z(one_den, t_den, one_num, t_num, real_den, n, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_beta), ellipse_imag_beta_num_deg_Z(n, m), ellipse_imag_beta_den_deg_Z(n, m), ellipse_imag_beta_num_Z(two_num, two_den, t_num, t_den, one_num, one_den, imag_num, n, m), ellipse_imag_beta_den_Z(two_den, t_den, one_num, one_den, t_num, imag_den, n, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_x), ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m), ellipse_real_coord_num_Z(one_num, one_den, t_num, t_den, real_num, dir_x_num, n, m), ellipse_real_coord_den_Z(one_den, t_den, one_num, t_num, real_den, dir_x_den, n, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_x), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m), ellipse_imag_coord_num_Z(two_num, two_den, t_num, t_den, one_num, one_den, imag_num, dir_y_num, n, m), ellipse_imag_coord_den_Z(two_den, t_den, one_num, one_den, t_num, imag_den, dir_y_den, n, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, real_y), ellipse_real_coord_num_deg_Z(n, m), ellipse_real_coord_den_deg_Z(n, m), ellipse_real_coord_num_Z(one_num, one_den, t_num, t_den, real_num, dir_y_num, n, m), ellipse_real_coord_den_Z(one_den, t_den, one_num, t_num, real_den, dir_y_den, n, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, imag_y), ellipse_imag_coord_num_deg_Z(n, m), ellipse_imag_coord_den_deg_Z(n, m), ellipse_imag_coord_num_Z(two_num, two_den, t_num, t_den, one_num, one_den, imag_num, dir_x_num, n, m), ellipse_imag_coord_den_Z(two_den, t_den, one_num, one_den, t_num, imag_den, dir_x_den, n, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, x_shift), ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m), ellipse_x_shift_num_Z(one_num, one_den, two_num, two_den, t_num, t_den, real_num, real_den, imag_num, imag_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_x_shift_den_Z(one_den, two_den, t_den, one_num, t_num, real_den, imag_den, dir_x_den, dir_y_den, n, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_param_workspace, y_shift), ellipse_shift_num_deg_Z(n, m), ellipse_shift_den_deg_Z(n, m), ellipse_y_shift_num_Z(one_num, one_den, two_num, two_den, t_num, t_den, real_num, real_den, imag_num, imag_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_y_shift_den_Z(one_den, two_den, t_den, one_num, t_num, real_den, imag_den, dir_x_den, dir_y_den, n, m)));
+         right_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_t2)));
+         right_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_one_plus_t2)));
+         right_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_one_minus_t2)));
+         right_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_two_t)));
+         right_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_alpha)));
+         right_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_beta)));
+         right_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_alpha)));
+         right_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_beta)));
+         right_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_x)));
+         right_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_x)));
+         right_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_x_shift)));
+         right_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_out_x)));
+         right_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_real_y)));
+         right_add(rat_poly_binary_workspace_core_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_imag_y)));
+         right_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_y_shift)));
+         right_add(rat_poly_binary_workspace_tmp_store_exists_Z(field_addr(ws, rat_ellipse_param_workspace, op_out_y)));
+
+id : 5000
+priority : core(4)
+left : rat_ellipse_conic_raw_c_ready_Z(?real_num, ?real_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?n, ?m) at 0
+action : left_erase(0);
+         left_add(rat_poly_mul_general_call_ready_Z(rat_poly_mul_general_num_Z(imag_num, imag_num, n, n), rat_poly_mul_general_den_Z(imag_den, imag_den, m, m), rat_poly_mul_general_num_Z(dir_y_num, dir_y_num, n, n), rat_poly_mul_general_den_Z(dir_y_den, dir_y_den, m, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)));
+         left_add(rat_poly_mul_general_call_ready_Z(rat_poly_mul_general_num_Z(real_num, real_num, n, n), rat_poly_mul_general_den_Z(real_den, real_den, m, m), rat_poly_mul_general_num_Z(dir_x_num, dir_x_num, n, n), rat_poly_mul_general_den_Z(dir_x_den, dir_x_den, m, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)));
+         left_add(rat_poly_mul_general_call_ready_Z(rat_poly_mul_general_num_Z(imag_num, imag_num, n, n), rat_poly_mul_general_den_Z(imag_den, imag_den, m, m), dir_x_num, dir_x_den, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m));
+         left_add(rat_poly_add_general_call_ready_Z(rat_poly_mul_general_num_Z(rat_poly_mul_general_num_Z(imag_num, imag_num, n, n), rat_poly_mul_general_num_Z(dir_y_num, dir_y_num, n, n), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m)), rat_poly_mul_general_den_Z(rat_poly_mul_general_den_Z(imag_den, imag_den, m, m), rat_poly_mul_general_den_Z(dir_y_den, dir_y_den, m, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_num_Z(rat_poly_mul_general_num_Z(real_num, real_num, n, n), rat_poly_mul_general_num_Z(dir_x_num, dir_x_num, n, n), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m)), rat_poly_mul_general_den_Z(rat_poly_mul_general_den_Z(real_den, real_den, m, m), rat_poly_mul_general_den_Z(dir_x_den, dir_x_den, m, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+
+id : 5001
+priority : core(4)
+right : rat_ellipse_conic_raw_c_ready_Z(?real_num, ?real_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?n, ?m) at 0
+action : right_erase(0);
+         right_add(rat_poly_mul_general_call_ready_Z(rat_poly_mul_general_num_Z(imag_num, imag_num, n, n), rat_poly_mul_general_den_Z(imag_den, imag_den, m, m), rat_poly_mul_general_num_Z(dir_y_num, dir_y_num, n, n), rat_poly_mul_general_den_Z(dir_y_den, dir_y_den, m, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)));
+         right_add(rat_poly_mul_general_call_ready_Z(rat_poly_mul_general_num_Z(real_num, real_num, n, n), rat_poly_mul_general_den_Z(real_den, real_den, m, m), rat_poly_mul_general_num_Z(dir_x_num, dir_x_num, n, n), rat_poly_mul_general_den_Z(dir_x_den, dir_x_den, m, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)));
+         right_add(rat_poly_mul_general_call_ready_Z(rat_poly_mul_general_num_Z(imag_num, imag_num, n, n), rat_poly_mul_general_den_Z(imag_den, imag_den, m, m), dir_x_num, dir_x_den, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m));
+         right_add(rat_poly_add_general_call_ready_Z(rat_poly_mul_general_num_Z(rat_poly_mul_general_num_Z(imag_num, imag_num, n, n), rat_poly_mul_general_num_Z(dir_y_num, dir_y_num, n, n), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m)), rat_poly_mul_general_den_Z(rat_poly_mul_general_den_Z(imag_den, imag_den, m, m), rat_poly_mul_general_den_Z(dir_y_den, dir_y_den, m, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_num_Z(rat_poly_mul_general_num_Z(real_num, real_num, n, n), rat_poly_mul_general_num_Z(dir_x_num, dir_x_num, n, n), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m)), rat_poly_mul_general_den_Z(rat_poly_mul_general_den_Z(real_den, real_den, m, m), rat_poly_mul_general_den_Z(dir_x_den, dir_x_den, m, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+
+id : 5002
+priority : core(4)
+left : rat_ellipse_conic_raw_c_resources_Z(?ws, ?real_num, ?real_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?n, ?m) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, imag2), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_mul_general_num_Z(imag_num, imag_num, n, n), rat_poly_mul_general_den_Z(imag_den, imag_den, m, m)));
+         left_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, real2), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_mul_general_num_Z(real_num, real_num, n, n), rat_poly_mul_general_den_Z(real_den, real_den, m, m)));
+         left_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, dir_y2), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_mul_general_num_Z(dir_y_num, dir_y_num, n, n), rat_poly_mul_general_den_Z(dir_y_den, dir_y_den, m, m)));
+         left_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, dir_x2), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_mul_general_num_Z(dir_x_num, dir_x_num, n, n), rat_poly_mul_general_den_Z(dir_x_den, dir_x_den, m, m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_mul_raw_c1), rat_poly_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_mul_raw_c2), rat_poly_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_add_raw_c), rat_poly_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_general_den_deg_Z(rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_add_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_scaled_dir), rat_poly_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(rat_poly_square_general_den_deg_Z(n, m), m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_c_left), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_c_right), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, tmp1), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(field_addr(ws, rat_ellipse_conic_workspace, raw), rat_conic, C), rat_poly_add_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_add_general_den_deg_Z(rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+
+id : 5003
+priority : core(4)
+right : rat_ellipse_conic_raw_c_resources_Z(?ws, ?real_num, ?real_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?n, ?m) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, imag2), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_mul_general_num_Z(imag_num, imag_num, n, n), rat_poly_mul_general_den_Z(imag_den, imag_den, m, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, real2), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_mul_general_num_Z(real_num, real_num, n, n), rat_poly_mul_general_den_Z(real_den, real_den, m, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, dir_y2), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_mul_general_num_Z(dir_y_num, dir_y_num, n, n), rat_poly_mul_general_den_Z(dir_y_den, dir_y_den, m, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, dir_x2), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_mul_general_num_Z(dir_x_num, dir_x_num, n, n), rat_poly_mul_general_den_Z(dir_x_den, dir_x_den, m, m)));
+         right_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_mul_raw_c1), rat_poly_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+         right_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_mul_raw_c2), rat_poly_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+         right_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_add_raw_c), rat_poly_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_general_den_deg_Z(rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_add_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+         right_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_scaled_dir), rat_poly_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(rat_poly_square_general_den_deg_Z(n, m), m)));
+         right_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_c_left), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+         right_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_c_right), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))));
+         right_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, tmp1), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m)));
+         right_add(rat_poly_undef_exists_Z(field_addr(field_addr(ws, rat_ellipse_conic_workspace, raw), rat_conic, C), rat_poly_add_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m))), rat_poly_add_general_den_deg_Z(rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m)))));
+
+id : 5004
+priority : core(4)
+left : rat_ellipse_conic_raw_d_left_ready_Z(?cx_num, ?cx_den, ?cy_num, ?cy_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?n, ?m) at 0
+action : left_erase(0);
+         left_add(rat_poly_mul_general_call_ready_Z(rat_poly_mul_general_num_Z(rat_poly_mul_general_num_Z(imag_num, imag_num, n, n), dir_x_num, rat_poly_square_general_num_deg_Z(n, m), n), rat_poly_mul_general_den_Z(rat_poly_mul_general_den_Z(imag_den, imag_den, m, m), dir_x_den, rat_poly_square_general_den_deg_Z(n, m), m), ellipse_neg_center_dot_num_Z(cx_num, cx_den, cy_num, cy_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_neg_center_dot_den_Z(cx_den, cy_den, dir_x_den, dir_y_den, n, m), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), ellipse_center_dot_num_deg_Z(n, m), ellipse_center_dot_den_deg_Z(n, m)));
+
+id : 5005
+priority : core(4)
+right : rat_ellipse_conic_raw_d_left_ready_Z(?cx_num, ?cx_den, ?cy_num, ?cy_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?n, ?m) at 0
+action : right_erase(0);
+         right_add(rat_poly_mul_general_call_ready_Z(rat_poly_mul_general_num_Z(rat_poly_mul_general_num_Z(imag_num, imag_num, n, n), dir_x_num, rat_poly_square_general_num_deg_Z(n, m), n), rat_poly_mul_general_den_Z(rat_poly_mul_general_den_Z(imag_den, imag_den, m, m), dir_x_den, rat_poly_square_general_den_deg_Z(n, m), m), ellipse_neg_center_dot_num_Z(cx_num, cx_den, cy_num, cy_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_neg_center_dot_den_Z(cx_den, cy_den, dir_x_den, dir_y_den, n, m), rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), ellipse_center_dot_num_deg_Z(n, m), ellipse_center_dot_den_deg_Z(n, m)));
+
+id : 5006
+priority : core(4)
+left : rat_ellipse_conic_raw_d_left_resources_Z(?ws, ?cx_num, ?cx_den, ?cy_num, ?cy_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?n, ?m) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, neg_center_dot), ellipse_center_dot_num_deg_Z(n, m), ellipse_center_dot_den_deg_Z(n, m), ellipse_neg_center_dot_num_Z(cx_num, cx_den, cy_num, cy_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_neg_center_dot_den_Z(cx_den, cy_den, dir_x_den, dir_y_den, n, m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_linear_center), rat_poly_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), ellipse_center_dot_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), ellipse_center_dot_den_deg_Z(n, m))));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, tmp2), rat_poly_mul_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), ellipse_center_dot_num_deg_Z(n, m), ellipse_center_dot_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), ellipse_center_dot_num_deg_Z(n, m), ellipse_center_dot_den_deg_Z(n, m))));
+
+id : 5007
+priority : core(4)
+right : rat_ellipse_conic_raw_d_left_resources_Z(?ws, ?cx_num, ?cx_den, ?cy_num, ?cy_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?n, ?m) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, neg_center_dot), ellipse_center_dot_num_deg_Z(n, m), ellipse_center_dot_den_deg_Z(n, m), ellipse_neg_center_dot_num_Z(cx_num, cx_den, cy_num, cy_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_neg_center_dot_den_Z(cx_den, cy_den, dir_x_den, dir_y_den, n, m)));
+         right_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_linear_center), rat_poly_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), ellipse_center_dot_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), ellipse_center_dot_den_deg_Z(n, m))));
+         right_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, tmp2), rat_poly_mul_general_num_deg_Z(rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), ellipse_center_dot_num_deg_Z(n, m), ellipse_center_dot_den_deg_Z(n, m)), rat_poly_mul_general_den_deg_Z(rat_poly_mul_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), rat_poly_mul_general_den_deg_Z(rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m), ellipse_center_dot_num_deg_Z(n, m), ellipse_center_dot_den_deg_Z(n, m))));
+
+id : 5008
+priority : core(4)
+left : rat_ellipse_conic_raw_d_ready_Z(?cx_num, ?cx_den, ?cy_num, ?cy_den, ?real_num, ?real_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?two_num, ?two_den, ?n, ?m) at 0
+action : left_erase(0);
+         left_add(rat_poly_mul_general_call_ready_Z(rat_poly_mul_general_num_Z(imag_num, imag_num, n, n), rat_poly_mul_general_den_Z(imag_den, imag_den, m, m), dir_x_num, dir_x_den, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m));
+         left_add(rat_poly_mul_general_call_ready_Z(rat_poly_mul_general_num_Z(real_num, real_num, n, n), rat_poly_mul_general_den_Z(real_den, real_den, m, m), dir_y_num, dir_y_den, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m));
+         left_add(rat_poly_mul_general_call_ready_Z(ellipse_imag2_dir_x_num_Z(imag_num, dir_x_num, n, m), ellipse_imag2_dir_x_den_Z(imag_den, dir_x_den, n, m), ellipse_neg_center_dot_num_Z(cx_num, cx_den, cy_num, cy_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_neg_center_dot_den_Z(cx_den, cy_den, dir_x_den, dir_y_den, n, m), ellipse_imag2_dir_x_num_deg_Z(n, m), ellipse_imag2_dir_x_den_deg_Z(n, m), ellipse_center_dot_num_deg_Z(n, m), ellipse_center_dot_den_deg_Z(n, m)));
+         left_add(rat_poly_mul_general_call_ready_Z(ellipse_real2_dir_y_num_Z(real_num, dir_y_num, n, m), ellipse_real2_dir_y_den_Z(real_den, dir_y_den, n, m), ellipse_center_cross_num_Z(cx_num, cx_den, cy_num, cy_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_center_cross_den_Z(cx_den, cy_den, dir_x_den, dir_y_den, n, m), ellipse_real2_dir_y_num_deg_Z(n, m), ellipse_real2_dir_y_den_deg_Z(n, m), ellipse_center_cross_num_deg_Z(n, m), ellipse_center_cross_den_deg_Z(n, m)));
+         left_add(rat_poly_mul_general_call_ready_Z(ellipse_raw_d_left_core_num_Z(cx_num, cx_den, cy_num, cy_den, imag_num, imag_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_raw_d_left_core_den_Z(cx_den, cy_den, imag_den, dir_x_den, dir_y_den, n, m), two_num, two_den, ellipse_raw_d_core_num_deg_Z(n, m), ellipse_raw_d_core_den_deg_Z(n, m), n, m));
+         left_add(rat_poly_mul_general_call_ready_Z(ellipse_raw_d_right_core_num_Z(cx_num, cx_den, cy_num, cy_den, real_num, real_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_raw_d_right_core_den_Z(cx_den, cy_den, real_den, dir_x_den, dir_y_den, n, m), two_num, two_den, ellipse_raw_d_core_num_deg_Z(n, m), ellipse_raw_d_core_den_deg_Z(n, m), n, m));
+         left_add(rat_poly_sub_general_call_ready_Z(ellipse_raw_d_left_num_Z(cx_num, cx_den, cy_num, cy_den, imag_num, imag_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, two_num, n, m), ellipse_raw_d_left_den_Z(cx_den, cy_den, imag_den, dir_x_den, dir_y_den, two_den, n, m), ellipse_raw_d_right_num_Z(cx_num, cx_den, cy_num, cy_den, real_num, real_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, two_num, n, m), ellipse_raw_d_right_den_Z(cx_den, cy_den, real_den, dir_x_den, dir_y_den, two_den, n, m), ellipse_raw_d_term_num_deg_Z(n, m), ellipse_raw_d_term_den_deg_Z(n, m), ellipse_raw_d_term_num_deg_Z(n, m), ellipse_raw_d_term_den_deg_Z(n, m)));
+
+id : 5009
+priority : core(4)
+right : rat_ellipse_conic_raw_d_ready_Z(?cx_num, ?cx_den, ?cy_num, ?cy_den, ?real_num, ?real_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?two_num, ?two_den, ?n, ?m) at 0
+action : right_erase(0);
+         right_add(rat_poly_mul_general_call_ready_Z(rat_poly_mul_general_num_Z(imag_num, imag_num, n, n), rat_poly_mul_general_den_Z(imag_den, imag_den, m, m), dir_x_num, dir_x_den, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m));
+         right_add(rat_poly_mul_general_call_ready_Z(rat_poly_mul_general_num_Z(real_num, real_num, n, n), rat_poly_mul_general_den_Z(real_den, real_den, m, m), dir_y_num, dir_y_den, rat_poly_square_general_num_deg_Z(n, m), rat_poly_square_general_den_deg_Z(n, m), n, m));
+         right_add(rat_poly_mul_general_call_ready_Z(ellipse_imag2_dir_x_num_Z(imag_num, dir_x_num, n, m), ellipse_imag2_dir_x_den_Z(imag_den, dir_x_den, n, m), ellipse_neg_center_dot_num_Z(cx_num, cx_den, cy_num, cy_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_neg_center_dot_den_Z(cx_den, cy_den, dir_x_den, dir_y_den, n, m), ellipse_imag2_dir_x_num_deg_Z(n, m), ellipse_imag2_dir_x_den_deg_Z(n, m), ellipse_center_dot_num_deg_Z(n, m), ellipse_center_dot_den_deg_Z(n, m)));
+         right_add(rat_poly_mul_general_call_ready_Z(ellipse_real2_dir_y_num_Z(real_num, dir_y_num, n, m), ellipse_real2_dir_y_den_Z(real_den, dir_y_den, n, m), ellipse_center_cross_num_Z(cx_num, cx_den, cy_num, cy_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_center_cross_den_Z(cx_den, cy_den, dir_x_den, dir_y_den, n, m), ellipse_real2_dir_y_num_deg_Z(n, m), ellipse_real2_dir_y_den_deg_Z(n, m), ellipse_center_cross_num_deg_Z(n, m), ellipse_center_cross_den_deg_Z(n, m)));
+         right_add(rat_poly_mul_general_call_ready_Z(ellipse_raw_d_left_core_num_Z(cx_num, cx_den, cy_num, cy_den, imag_num, imag_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_raw_d_left_core_den_Z(cx_den, cy_den, imag_den, dir_x_den, dir_y_den, n, m), two_num, two_den, ellipse_raw_d_core_num_deg_Z(n, m), ellipse_raw_d_core_den_deg_Z(n, m), n, m));
+         right_add(rat_poly_mul_general_call_ready_Z(ellipse_raw_d_right_core_num_Z(cx_num, cx_den, cy_num, cy_den, real_num, real_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_raw_d_right_core_den_Z(cx_den, cy_den, real_den, dir_x_den, dir_y_den, n, m), two_num, two_den, ellipse_raw_d_core_num_deg_Z(n, m), ellipse_raw_d_core_den_deg_Z(n, m), n, m));
+         right_add(rat_poly_sub_general_call_ready_Z(ellipse_raw_d_left_num_Z(cx_num, cx_den, cy_num, cy_den, imag_num, imag_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, two_num, n, m), ellipse_raw_d_left_den_Z(cx_den, cy_den, imag_den, dir_x_den, dir_y_den, two_den, n, m), ellipse_raw_d_right_num_Z(cx_num, cx_den, cy_num, cy_den, real_num, real_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, two_num, n, m), ellipse_raw_d_right_den_Z(cx_den, cy_den, real_den, dir_x_den, dir_y_den, two_den, n, m), ellipse_raw_d_term_num_deg_Z(n, m), ellipse_raw_d_term_den_deg_Z(n, m), ellipse_raw_d_term_num_deg_Z(n, m), ellipse_raw_d_term_den_deg_Z(n, m)));
+
+id : 5010
+priority : core(4)
+left : rat_ellipse_conic_raw_d_resources_Z(?ws, ?cx_num, ?cx_den, ?cy_num, ?cy_den, ?real_num, ?real_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?two_num, ?two_den, ?n, ?m) at 0
+action : left_erase(0);
+         left_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, neg_center_dot), ellipse_center_dot_num_deg_Z(n, m), ellipse_center_dot_den_deg_Z(n, m), ellipse_neg_center_dot_num_Z(cx_num, cx_den, cy_num, cy_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_neg_center_dot_den_Z(cx_den, cy_den, dir_x_den, dir_y_den, n, m)));
+         left_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, center_cross), ellipse_center_cross_num_deg_Z(n, m), ellipse_center_cross_den_deg_Z(n, m), ellipse_center_cross_num_Z(cx_num, cx_den, cy_num, cy_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_center_cross_den_Z(cx_den, cy_den, dir_x_den, dir_y_den, n, m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_d_left_seed), rat_poly_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(rat_poly_square_general_den_deg_Z(n, m), m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_d_left_seed), ellipse_imag2_dir_x_num_deg_Z(n, m), ellipse_imag2_dir_x_den_deg_Z(n, m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_d_left_core), rat_poly_general_num_deg_Z(ellipse_imag2_dir_x_num_deg_Z(n, m), ellipse_center_dot_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(ellipse_imag2_dir_x_den_deg_Z(n, m), ellipse_center_dot_den_deg_Z(n, m))));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_d_left_core), ellipse_raw_d_core_num_deg_Z(n, m), ellipse_raw_d_core_den_deg_Z(n, m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_d_left_two), rat_poly_general_num_deg_Z(ellipse_raw_d_core_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_raw_d_core_den_deg_Z(n, m), m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_d_left), ellipse_raw_d_term_num_deg_Z(n, m), ellipse_raw_d_term_den_deg_Z(n, m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_d_right_seed), rat_poly_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(rat_poly_square_general_den_deg_Z(n, m), m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_d_right_seed), ellipse_real2_dir_y_num_deg_Z(n, m), ellipse_real2_dir_y_den_deg_Z(n, m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_d_right_core), rat_poly_general_num_deg_Z(ellipse_real2_dir_y_num_deg_Z(n, m), ellipse_center_cross_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(ellipse_real2_dir_y_den_deg_Z(n, m), ellipse_center_cross_den_deg_Z(n, m))));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_d_right_core), ellipse_raw_d_core_num_deg_Z(n, m), ellipse_raw_d_core_den_deg_Z(n, m)));
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_d_right_two), rat_poly_general_num_deg_Z(ellipse_raw_d_core_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_raw_d_core_den_deg_Z(n, m), m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_d_right), ellipse_raw_d_term_num_deg_Z(n, m), ellipse_raw_d_term_den_deg_Z(n, m)));
+         left_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_raw_d), rat_poly_general_num_deg_Z(ellipse_raw_d_term_num_deg_Z(n, m), ellipse_raw_d_term_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(ellipse_raw_d_term_den_deg_Z(n, m), ellipse_raw_d_term_den_deg_Z(n, m)), ellipse_raw_d_num_deg_Z(n, m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(field_addr(ws, rat_ellipse_conic_workspace, raw), rat_conic, D), ellipse_raw_d_num_deg_Z(n, m), ellipse_raw_d_den_deg_Z(n, m)));
+
+id : 5011
+priority : core(4)
+right : rat_ellipse_conic_raw_d_resources_Z(?ws, ?cx_num, ?cx_den, ?cy_num, ?cy_den, ?real_num, ?real_den, ?imag_num, ?imag_den, ?dir_x_num, ?dir_x_den, ?dir_y_num, ?dir_y_den, ?two_num, ?two_den, ?n, ?m) at 0
+action : right_erase(0);
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, neg_center_dot), ellipse_center_dot_num_deg_Z(n, m), ellipse_center_dot_den_deg_Z(n, m), ellipse_neg_center_dot_num_Z(cx_num, cx_den, cy_num, cy_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_neg_center_dot_den_Z(cx_den, cy_den, dir_x_den, dir_y_den, n, m)));
+         right_add(rat_poly_store_value_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, center_cross), ellipse_center_cross_num_deg_Z(n, m), ellipse_center_cross_den_deg_Z(n, m), ellipse_center_cross_num_Z(cx_num, cx_den, cy_num, cy_den, dir_x_num, dir_x_den, dir_y_num, dir_y_den, n, m), ellipse_center_cross_den_Z(cx_den, cy_den, dir_x_den, dir_y_den, n, m)));
+         right_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_d_left_seed), rat_poly_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(rat_poly_square_general_den_deg_Z(n, m), m)));
+         right_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_d_left_seed), ellipse_imag2_dir_x_num_deg_Z(n, m), ellipse_imag2_dir_x_den_deg_Z(n, m)));
+         right_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_d_left_core), rat_poly_general_num_deg_Z(ellipse_imag2_dir_x_num_deg_Z(n, m), ellipse_center_dot_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(ellipse_imag2_dir_x_den_deg_Z(n, m), ellipse_center_dot_den_deg_Z(n, m))));
+         right_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_d_left_core), ellipse_raw_d_core_num_deg_Z(n, m), ellipse_raw_d_core_den_deg_Z(n, m)));
+         right_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_d_left_two), rat_poly_general_num_deg_Z(ellipse_raw_d_core_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_raw_d_core_den_deg_Z(n, m), m)));
+         right_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_d_left), ellipse_raw_d_term_num_deg_Z(n, m), ellipse_raw_d_term_den_deg_Z(n, m)));
+         right_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_d_right_seed), rat_poly_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(rat_poly_square_general_den_deg_Z(n, m), m)));
+         right_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_d_right_seed), ellipse_real2_dir_y_num_deg_Z(n, m), ellipse_real2_dir_y_den_deg_Z(n, m)));
+         right_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_d_right_core), rat_poly_general_num_deg_Z(ellipse_real2_dir_y_num_deg_Z(n, m), ellipse_center_cross_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(ellipse_real2_dir_y_den_deg_Z(n, m), ellipse_center_cross_den_deg_Z(n, m))));
+         right_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_d_right_core), ellipse_raw_d_core_num_deg_Z(n, m), ellipse_raw_d_core_den_deg_Z(n, m)));
+         right_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_d_right_two), rat_poly_general_num_deg_Z(ellipse_raw_d_core_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(ellipse_raw_d_core_den_deg_Z(n, m), m)));
+         right_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_d_right), ellipse_raw_d_term_num_deg_Z(n, m), ellipse_raw_d_term_den_deg_Z(n, m)));
+         right_add(rat_poly_binary_workspace_tmp_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_raw_d), rat_poly_general_num_deg_Z(ellipse_raw_d_term_num_deg_Z(n, m), ellipse_raw_d_term_num_deg_Z(n, m)), rat_poly_general_den_deg_Z(ellipse_raw_d_term_den_deg_Z(n, m), ellipse_raw_d_term_den_deg_Z(n, m)), ellipse_raw_d_num_deg_Z(n, m)));
+         right_add(rat_poly_undef_exists_Z(field_addr(field_addr(ws, rat_ellipse_conic_workspace, raw), rat_conic, D), ellipse_raw_d_num_deg_Z(n, m), ellipse_raw_d_den_deg_Z(n, m)));
+
+id : 5012
+priority : core(4)
+left : rat_ellipse_conic_raw_d_seed_resources_Z(?ws, ?n, ?m) at 0
+action : left_erase(0);
+         left_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_d_left_seed), rat_poly_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(rat_poly_square_general_den_deg_Z(n, m), m)));
+         left_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_d_left_seed), ellipse_imag2_dir_x_num_deg_Z(n, m), ellipse_imag2_dir_x_den_deg_Z(n, m)));
+
+id : 5013
+priority : core(4)
+right : rat_ellipse_conic_raw_d_seed_resources_Z(?ws, ?n, ?m) at 0
+action : right_erase(0);
+         right_add(rat_poly_binary_workspace_core_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, op_d_left_seed), rat_poly_general_num_deg_Z(rat_poly_square_general_num_deg_Z(n, m), n), rat_poly_general_den_deg_Z(rat_poly_square_general_den_deg_Z(n, m), m)));
+         right_add(rat_poly_undef_exists_Z(field_addr(ws, rat_ellipse_conic_workspace, raw_d_left_seed), ellipse_imag2_dir_x_num_deg_Z(n, m), ellipse_imag2_dir_x_den_deg_Z(n, m)));

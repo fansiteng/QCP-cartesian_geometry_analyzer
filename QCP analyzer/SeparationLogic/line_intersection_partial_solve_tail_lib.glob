@@ -1,0 +1,73 @@
+DIGEST 22d149f293c67fe42e30109f0ffe4e7a
+FSimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_intersection_partial_solve_tail_lib
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:96 Coq.Strings.String <> <> lib
+R114:130 Coq.Strings.Ascii <> <> lib
+R148:161 Coq.Lists.List <> <> lib
+R179:205 Coq.Classes.RelationClasses <> <> lib
+R223:243 Coq.Classes.Morphisms <> <> lib
+R261:279 Coq.micromega.Psatz <> <> lib
+R297:319 Coq.Sorting.Permutation <> <> lib
+R349:356 AUXLib.int_auto <> <> lib
+R358:363 AUXLib.Axioms <> <> lib
+R365:367 AUXLib.Feq <> <> lib
+R369:374 AUXLib.Idents <> <> lib
+R376:382 AUXLib.ListLib <> <> lib
+R384:387 AUXLib.VMap <> <> lib
+R405:423 SetsClass.SetsClass <> <> lib
+R433:444 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R478:480 SimpleC.SL.Mem <> <> lib
+R482:496 SimpleC.SL.SeparationLogic <> <> lib
+R572:583 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_geo_goal <> <> lib
+R659:676 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_geo_proof_auto <> <> lib
+R694:731 Logic.LogicGenerator.demo932.Interface <> <> lib
+R749:794 Logic.SeparationLogic.ProofTheory.DerivedRules <> <> lib
+R812:860 Logic.SeparationLogic.ProofTheory.SeparationLogic <> <> lib
+R878:928 Logic.PropositionalLogic.ProofTheory.Intuitionistic <> <> lib
+R938:950 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+R968:1019 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> <> lib
+R1037:1104 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.angle_frame_lib <> <> lib
+R1122:1201 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_intersection_frame_lib <> <> lib
+R1401:1427 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> line_intersection_dims_ok_Z def
+R1401:1427 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> line_intersection_dims_ok_Z def
+R1495:1522 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> line_intersection_input_wf_Z def
+R1495:1522 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> line_intersection_input_wf_Z def
+R1615:1646 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> line_intersection_all_int_safe_Z def
+R1615:1646 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> line_intersection_all_int_safe_Z def
+R1739:1759 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> line_x_pre_int_safe_Z def
+R1739:1759 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> line_x_pre_int_safe_Z def
+R1833:1853 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> line_y_pre_int_safe_Z def
+R1833:1853 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> line_y_pre_int_safe_Z def
+R1927:1945 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> line_det_int_safe_Z def
+R1927:1945 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> line_det_int_safe_Z def
+R2017:2029 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_line_wf_Z def
+R2017:2029 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_line_wf_Z def
+R2096:2099 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R2096:2099 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R2068:2080 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_line_wf_Z def
+R1984:2002 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> line_det_int_safe_Z def
+R1892:1912 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> line_y_pre_int_safe_Z def
+R1798:1818 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> line_x_pre_int_safe_Z def
+R1693:1724 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> line_intersection_all_int_safe_Z def
+R1573:1600 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> line_intersection_input_wf_Z def
+R1454:1480 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> line_intersection_dims_ok_Z def
+R2247:2264 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_pair_wf_Z def
+R2247:2264 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_pair_wf_Z def
+R2294:2311 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_pair_wf_Z def
+R2439:2441 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2439:2441 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2567:2599 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_line_store_Z def
+R2714:2718 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'|--'_x not
+R2720:2723 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R2714:2718 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'|--'_x not
+R2720:2723 SimpleC.SL.CommonAssertion DerivedPredSig ::sac_scope:x_'&&'_x not
+R2741:2763 SimpleC.SL.SeparationLogic naive_C_Rules _derivable1_andp_intros thm
+prf 2779:2822 <> line_intersection_partial_solve_wit_8_helper
+R2828:2869 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_geo_goal <> line_intersection_impl_partial_solve_wit_8 def
+prf 3057:3100 <> line_intersection_partial_solve_wit_9_helper
+R3106:3147 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_geo_goal <> line_intersection_impl_partial_solve_wit_9 def
+prf 3342:3386 <> line_intersection_partial_solve_wit_10_helper
+R3392:3434 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_geo_goal <> line_intersection_impl_partial_solve_wit_10 def
+prf 3609:3653 <> line_intersection_partial_solve_wit_11_helper
+R3659:3701 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_geo_goal <> line_intersection_impl_partial_solve_wit_11 def

@@ -1,0 +1,182 @@
+DIGEST a2db8177d50e04f3b4b740474c006a30
+FSimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib
+R15:31 Coq.ZArith.ZArith <> <> lib
+R61:68 AUXLib.int_auto <> <> lib
+R70:76 AUXLib.ListLib <> <> lib
+R110:115 SimpleC.SL.IntLib <> <> lib
+R176:194 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_geometry <> <> lib
+def 236:261 <> poly_frac_add_call_ready_Z
+R296:299 Coq.Init.Datatypes <> list ind
+R301:301 Coq.Numbers.BinNums <> Z ind
+binder 266:271 <> la_num:1
+binder 273:278 <> la_den:2
+binder 280:285 <> lb_num:3
+binder 287:292 <> lb_den:4
+R311:311 Coq.Numbers.BinNums <> Z ind
+binder 305:305 <> n:5
+binder 307:307 <> m:6
+R332:337 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R327:330 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R331:331 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> n:5 var
+R344:349 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R339:342 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R343:343 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:6 var
+R369:374 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R359:361 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R355:357 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R351:353 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R350:350 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> n:5 var
+R354:354 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:6 var
+R362:368 SimpleC.SL.IntLib <> :::'INT_MAX' not
+R394:399 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R384:386 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R380:382 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R376:378 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R375:375 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:6 var
+R379:379 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:6 var
+R387:393 SimpleC.SL.IntLib <> :::'INT_MAX' not
+R450:455 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R400:417 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_pair_wf_Z def
+R419:424 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_num:1 var
+R426:431 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_den:2 var
+R433:438 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_num:3 var
+R440:445 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_den:4 var
+R447:447 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> n:5 var
+R449:449 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:6 var
+R456:479 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_frac_add_int_safe_Z def
+R481:486 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_num:1 var
+R488:493 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_den:2 var
+R495:500 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_num:3 var
+R502:507 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_den:4 var
+def 522:547 <> poly_frac_mul_call_ready_Z
+R582:585 Coq.Init.Datatypes <> list ind
+R587:587 Coq.Numbers.BinNums <> Z ind
+binder 552:557 <> la_num:7
+binder 559:564 <> la_den:8
+binder 566:571 <> lb_num:9
+binder 573:578 <> lb_den:10
+R597:597 Coq.Numbers.BinNums <> Z ind
+binder 591:591 <> n:11
+binder 593:593 <> m:12
+R618:623 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R613:616 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R617:617 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> n:11 var
+R630:635 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R625:628 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R629:629 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:12 var
+R655:660 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R645:647 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R641:643 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R637:639 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R636:636 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> n:11 var
+R640:640 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> n:11 var
+R648:654 SimpleC.SL.IntLib <> :::'INT_MAX' not
+R680:685 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R670:672 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R666:668 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R662:664 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R661:661 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:12 var
+R665:665 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:12 var
+R673:679 SimpleC.SL.IntLib <> :::'INT_MAX' not
+R736:741 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R686:703 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_pair_wf_Z def
+R705:710 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_num:7 var
+R712:717 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_den:8 var
+R719:724 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_num:9 var
+R726:731 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_den:10 var
+R733:733 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> n:11 var
+R735:735 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:12 var
+R742:765 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_frac_mul_int_safe_Z def
+R767:772 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_num:7 var
+R774:779 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_den:8 var
+R781:786 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_num:9 var
+R788:793 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_den:10 var
+def 808:833 <> poly_frac_sub_call_ready_Z
+R868:871 Coq.Init.Datatypes <> list ind
+R873:873 Coq.Numbers.BinNums <> Z ind
+binder 838:843 <> la_num:13
+binder 845:850 <> la_den:14
+binder 852:857 <> lb_num:15
+binder 859:864 <> lb_den:16
+R883:883 Coq.Numbers.BinNums <> Z ind
+binder 877:877 <> n:17
+binder 879:879 <> m:18
+R904:909 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R899:902 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R903:903 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> n:17 var
+R916:921 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R911:914 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R915:915 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:18 var
+R941:946 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R931:933 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R927:929 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R923:925 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R922:922 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> n:17 var
+R926:926 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:18 var
+R934:940 SimpleC.SL.IntLib <> :::'INT_MAX' not
+R966:971 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R956:958 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R952:954 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R948:950 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R947:947 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:18 var
+R951:951 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:18 var
+R959:965 SimpleC.SL.IntLib <> :::'INT_MAX' not
+R1022:1027 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R972:989 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_pair_wf_Z def
+R991:996 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_num:13 var
+R998:1003 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_den:14 var
+R1005:1010 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_num:15 var
+R1012:1017 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_den:16 var
+R1019:1019 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> n:17 var
+R1021:1021 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:18 var
+R1028:1051 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_frac_sub_int_safe_Z def
+R1053:1058 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_num:13 var
+R1060:1065 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_den:14 var
+R1067:1072 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_num:15 var
+R1074:1079 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_den:16 var
+def 1094:1119 <> poly_frac_div_call_ready_Z
+R1154:1157 Coq.Init.Datatypes <> list ind
+R1159:1159 Coq.Numbers.BinNums <> Z ind
+binder 1124:1129 <> la_num:19
+binder 1131:1136 <> la_den:20
+binder 1138:1143 <> lb_num:21
+binder 1145:1150 <> lb_den:22
+R1169:1169 Coq.Numbers.BinNums <> Z ind
+binder 1163:1163 <> n:23
+binder 1165:1165 <> m:24
+R1190:1195 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R1185:1188 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1189:1189 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> n:23 var
+R1202:1207 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R1197:1200 Coq.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1201:1201 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:24 var
+R1227:1232 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R1217:1219 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1213:1215 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1209:1211 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1208:1208 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> n:23 var
+R1212:1212 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:24 var
+R1220:1226 SimpleC.SL.IntLib <> :::'INT_MAX' not
+R1252:1257 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R1242:1244 Coq.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1238:1240 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1234:1236 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1233:1233 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:24 var
+R1237:1237 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> n:23 var
+R1245:1251 SimpleC.SL.IntLib <> :::'INT_MAX' not
+R1308:1313 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R1258:1275 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_model <> rat_poly_pair_wf_Z def
+R1277:1282 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_num:19 var
+R1284:1289 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_den:20 var
+R1291:1296 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_num:21 var
+R1298:1303 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_den:22 var
+R1305:1305 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> n:23 var
+R1307:1307 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> m:24 var
+R1335:1340 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R1314:1327 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_nonzero_Z def
+R1329:1334 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_num:21 var
+R1341:1364 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_frac_div_int_safe_Z def
+R1366:1371 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_num:19 var
+R1373:1378 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> la_den:20 var
+R1380:1385 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_num:21 var
+R1387:1392 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> lb_den:22 var

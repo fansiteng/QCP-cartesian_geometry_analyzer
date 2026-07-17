@@ -1,0 +1,139 @@
+DIGEST d36dcf5756fd0ca8d4964b96f7c199d3
+FSimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_proof_auto
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:96 Coq.Strings.String <> <> lib
+R114:130 Coq.Strings.Ascii <> <> lib
+R148:161 Coq.Lists.List <> <> lib
+R179:205 Coq.Classes.RelationClasses <> <> lib
+R223:243 Coq.Classes.Morphisms <> <> lib
+R261:279 Coq.micromega.Psatz <> <> lib
+R297:319 Coq.Sorting.Permutation <> <> lib
+R349:356 AUXLib.int_auto <> <> lib
+R358:363 AUXLib.Axioms <> <> lib
+R365:367 AUXLib.Feq <> <> lib
+R369:374 AUXLib.Idents <> <> lib
+R376:382 AUXLib.ListLib <> <> lib
+R384:387 AUXLib.VMap <> <> lib
+R405:423 SetsClass.SetsClass <> <> lib
+R433:444 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R478:480 SimpleC.SL.Mem <> <> lib
+R482:496 SimpleC.SL.SeparationLogic <> <> lib
+R572:584 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> <> lib
+R602:639 Logic.LogicGenerator.demo932.Interface <> <> lib
+R752:764 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+R782:833 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> <> lib
+prf 865:898 <> proof_of_poly_is_zero_safety_wit_1
+R902:926 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_is_zero_safety_wit_1 def
+prf 954:987 <> proof_of_poly_is_zero_safety_wit_2
+R991:1015 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_is_zero_safety_wit_2 def
+prf 1043:1076 <> proof_of_poly_is_zero_safety_wit_3
+R1080:1104 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_is_zero_safety_wit_3 def
+prf 1132:1165 <> proof_of_poly_is_zero_safety_wit_4
+R1169:1193 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_is_zero_safety_wit_4 def
+prf 1221:1254 <> proof_of_poly_is_zero_safety_wit_5
+R1258:1282 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_is_zero_safety_wit_5 def
+prf 1310:1343 <> proof_of_poly_is_zero_safety_wit_6
+R1347:1371 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_is_zero_safety_wit_6 def
+prf 1399:1434 <> proof_of_poly_is_zero_entail_wit_2_2
+R1438:1464 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_is_zero_entail_wit_2_2 def
+prf 1492:1532 <> proof_of_poly_is_zero_partial_solve_wit_1
+R1536:1567 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_is_zero_partial_solve_wit_1 def
+prf 1595:1629 <> proof_of_poly_frac_add_safety_wit_1
+R1633:1658 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_add_safety_wit_1 def
+prf 1686:1720 <> proof_of_poly_frac_add_safety_wit_2
+R1724:1749 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_add_safety_wit_2 def
+prf 1777:1811 <> proof_of_poly_frac_add_safety_wit_3
+R1815:1840 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_add_safety_wit_3 def
+prf 1868:1902 <> proof_of_poly_frac_add_safety_wit_4
+R1906:1931 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_add_safety_wit_4 def
+prf 1959:1993 <> proof_of_poly_frac_add_safety_wit_5
+R1997:2022 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_add_safety_wit_5 def
+prf 2050:2084 <> proof_of_poly_frac_add_safety_wit_6
+R2088:2113 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_add_safety_wit_6 def
+prf 2141:2175 <> proof_of_poly_frac_add_safety_wit_7
+R2179:2204 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_add_safety_wit_7 def
+prf 2232:2266 <> proof_of_poly_frac_add_safety_wit_8
+R2270:2295 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_add_safety_wit_8 def
+prf 2323:2357 <> proof_of_poly_frac_add_safety_wit_9
+R2361:2386 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_add_safety_wit_9 def
+prf 2414:2455 <> proof_of_poly_frac_add_partial_solve_wit_1
+R2459:2491 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_add_partial_solve_wit_1 def
+prf 2519:2560 <> proof_of_poly_frac_add_partial_solve_wit_2
+R2564:2596 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_add_partial_solve_wit_2 def
+prf 2624:2665 <> proof_of_poly_frac_add_partial_solve_wit_3
+R2669:2701 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_add_partial_solve_wit_3 def
+prf 2729:2770 <> proof_of_poly_frac_add_partial_solve_wit_4
+R2774:2806 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_add_partial_solve_wit_4 def
+prf 2834:2868 <> proof_of_poly_frac_sub_safety_wit_1
+R2872:2897 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_sub_safety_wit_1 def
+prf 2925:2959 <> proof_of_poly_frac_sub_safety_wit_2
+R2963:2988 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_sub_safety_wit_2 def
+prf 3016:3050 <> proof_of_poly_frac_sub_safety_wit_3
+R3054:3079 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_sub_safety_wit_3 def
+prf 3107:3141 <> proof_of_poly_frac_sub_safety_wit_4
+R3145:3170 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_sub_safety_wit_4 def
+prf 3198:3232 <> proof_of_poly_frac_sub_safety_wit_5
+R3236:3261 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_sub_safety_wit_5 def
+prf 3289:3323 <> proof_of_poly_frac_sub_safety_wit_6
+R3327:3352 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_sub_safety_wit_6 def
+prf 3380:3414 <> proof_of_poly_frac_sub_safety_wit_7
+R3418:3443 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_sub_safety_wit_7 def
+prf 3471:3505 <> proof_of_poly_frac_sub_safety_wit_8
+R3509:3534 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_sub_safety_wit_8 def
+prf 3562:3596 <> proof_of_poly_frac_sub_safety_wit_9
+R3600:3625 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_sub_safety_wit_9 def
+prf 3653:3694 <> proof_of_poly_frac_sub_partial_solve_wit_1
+R3698:3730 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_sub_partial_solve_wit_1 def
+prf 3758:3799 <> proof_of_poly_frac_sub_partial_solve_wit_2
+R3803:3835 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_sub_partial_solve_wit_2 def
+prf 3863:3904 <> proof_of_poly_frac_sub_partial_solve_wit_3
+R3908:3940 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_sub_partial_solve_wit_3 def
+prf 3968:4009 <> proof_of_poly_frac_sub_partial_solve_wit_4
+R4013:4045 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_sub_partial_solve_wit_4 def
+prf 4073:4107 <> proof_of_poly_frac_mul_safety_wit_1
+R4111:4136 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_mul_safety_wit_1 def
+prf 4164:4198 <> proof_of_poly_frac_mul_safety_wit_2
+R4202:4227 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_mul_safety_wit_2 def
+prf 4255:4289 <> proof_of_poly_frac_mul_safety_wit_3
+R4293:4318 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_mul_safety_wit_3 def
+prf 4346:4380 <> proof_of_poly_frac_mul_safety_wit_4
+R4384:4409 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_mul_safety_wit_4 def
+prf 4437:4471 <> proof_of_poly_frac_mul_safety_wit_5
+R4475:4500 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_mul_safety_wit_5 def
+prf 4528:4562 <> proof_of_poly_frac_mul_safety_wit_6
+R4566:4591 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_mul_safety_wit_6 def
+prf 4619:4660 <> proof_of_poly_frac_mul_partial_solve_wit_1
+R4664:4696 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_mul_partial_solve_wit_1 def
+prf 4724:4765 <> proof_of_poly_frac_mul_partial_solve_wit_2
+R4769:4801 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_mul_partial_solve_wit_2 def
+prf 4829:4863 <> proof_of_poly_frac_div_safety_wit_1
+R4867:4892 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_div_safety_wit_1 def
+prf 4920:4954 <> proof_of_poly_frac_div_safety_wit_2
+R4958:4983 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_div_safety_wit_2 def
+prf 5011:5045 <> proof_of_poly_frac_div_safety_wit_3
+R5049:5074 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_div_safety_wit_3 def
+prf 5102:5136 <> proof_of_poly_frac_div_safety_wit_4
+R5140:5165 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_div_safety_wit_4 def
+prf 5193:5227 <> proof_of_poly_frac_div_safety_wit_5
+R5231:5256 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_div_safety_wit_5 def
+prf 5284:5318 <> proof_of_poly_frac_div_safety_wit_6
+R5322:5347 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_div_safety_wit_6 def
+prf 5375:5416 <> proof_of_poly_frac_div_partial_solve_wit_1
+R5420:5452 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_div_partial_solve_wit_1 def
+prf 5480:5521 <> proof_of_poly_frac_div_partial_solve_wit_2
+R5525:5557 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_frac_div_partial_solve_wit_2 def
+prf 5585:5622 <> proof_of_rat_poly_is_zero_return_wit_1
+R5626:5654 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> rat_poly_is_zero_return_wit_1 def
+prf 5682:5719 <> proof_of_rat_poly_is_zero_return_wit_2
+R5723:5751 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> rat_poly_is_zero_return_wit_2 def
+prf 5779:5828 <> proof_of_rat_poly_is_zero_partial_solve_wit_1_pure
+R5832:5872 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> rat_poly_is_zero_partial_solve_wit_1_pure def
+prf 5900:5944 <> proof_of_rat_poly_is_zero_partial_solve_wit_1
+R5948:5983 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> rat_poly_is_zero_partial_solve_wit_1 def
+prf 6011:6046 <> proof_of_rat_poly_equal_return_wit_1
+R6050:6076 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> rat_poly_equal_return_wit_1 def
+prf 6104:6146 <> proof_of_rat_poly_equal_partial_solve_wit_1
+R6150:6183 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> rat_poly_equal_partial_solve_wit_1 def
+prf 6211:6253 <> proof_of_rat_poly_equal_partial_solve_wit_2
+R6257:6290 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> rat_poly_equal_partial_solve_wit_2 def

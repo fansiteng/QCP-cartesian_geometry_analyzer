@@ -1,0 +1,63 @@
+DIGEST 0ce9c09162200d91ff3354330032a594
+FSimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_proof_auto
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:96 Coq.Strings.String <> <> lib
+R114:130 Coq.Strings.Ascii <> <> lib
+R148:161 Coq.Lists.List <> <> lib
+R179:205 Coq.Classes.RelationClasses <> <> lib
+R223:243 Coq.Classes.Morphisms <> <> lib
+R261:279 Coq.micromega.Psatz <> <> lib
+R297:319 Coq.Sorting.Permutation <> <> lib
+R349:356 AUXLib.int_auto <> <> lib
+R358:363 AUXLib.Axioms <> <> lib
+R365:367 AUXLib.Feq <> <> lib
+R369:374 AUXLib.Idents <> <> lib
+R376:382 AUXLib.ListLib <> <> lib
+R384:387 AUXLib.VMap <> <> lib
+R405:423 SetsClass.SetsClass <> <> lib
+R433:444 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R478:480 SimpleC.SL.Mem <> <> lib
+R482:496 SimpleC.SL.SeparationLogic <> <> lib
+R572:598 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> <> lib
+R616:653 Logic.LogicGenerator.demo932.Interface <> <> lib
+R766:778 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+R796:866 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_lib <> <> lib
+R884:935 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> <> lib
+R953:1021 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> <> lib
+prf 1053:1091 <> proof_of_rat_poly_pad_pair_entail_wit_3
+R1095:1124 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_pad_pair_entail_wit_3 def
+prf 1152:1190 <> proof_of_rat_poly_pad_pair_return_wit_1
+R1194:1223 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_pad_pair_return_wit_1 def
+prf 1251:1301 <> proof_of_rat_poly_pad_pair_partial_solve_wit_1_pure
+R1305:1346 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_pad_pair_partial_solve_wit_1_pure def
+prf 1374:1419 <> proof_of_rat_poly_pad_pair_partial_solve_wit_1
+R1423:1459 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_pad_pair_partial_solve_wit_1 def
+prf 1487:1537 <> proof_of_rat_poly_pad_pair_partial_solve_wit_2_pure
+R1541:1582 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_pad_pair_partial_solve_wit_2_pure def
+prf 1610:1655 <> proof_of_rat_poly_pad_pair_partial_solve_wit_2
+R1659:1695 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_pad_pair_partial_solve_wit_2 def
+prf 1723:1773 <> proof_of_rat_poly_pad_pair_partial_solve_wit_3_pure
+R1777:1818 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_pad_pair_partial_solve_wit_3_pure def
+prf 1846:1891 <> proof_of_rat_poly_pad_pair_partial_solve_wit_3
+R1895:1931 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_pad_pair_partial_solve_wit_3 def
+prf 1959:2009 <> proof_of_rat_poly_pad_pair_partial_solve_wit_4_pure
+R2013:2054 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_pad_pair_partial_solve_wit_4_pure def
+prf 2082:2127 <> proof_of_rat_poly_pad_pair_partial_solve_wit_4
+R2131:2167 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_pad_pair_partial_solve_wit_4 def
+prf 2195:2243 <> proof_of_rat_poly_add_general_partial_solve_wit_1
+R2247:2286 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_add_general_partial_solve_wit_1 def
+prf 2314:2362 <> proof_of_rat_poly_add_general_partial_solve_wit_2
+R2366:2405 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_add_general_partial_solve_wit_2 def
+prf 2433:2481 <> proof_of_rat_poly_sub_general_partial_solve_wit_1
+R2485:2524 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_sub_general_partial_solve_wit_1 def
+prf 2552:2600 <> proof_of_rat_poly_sub_general_partial_solve_wit_2
+R2604:2643 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_sub_general_partial_solve_wit_2 def
+prf 2671:2719 <> proof_of_rat_poly_mul_general_partial_solve_wit_1
+R2723:2762 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_mul_general_partial_solve_wit_1 def
+prf 2790:2838 <> proof_of_rat_poly_mul_general_partial_solve_wit_2
+R2842:2881 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_mul_general_partial_solve_wit_2 def
+prf 2909:2957 <> proof_of_rat_poly_div_general_partial_solve_wit_1
+R2961:3000 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_div_general_partial_solve_wit_1 def
+prf 3028:3076 <> proof_of_rat_poly_div_general_partial_solve_wit_2
+R3080:3119 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_general_goal <> rat_poly_div_general_partial_solve_wit_2 def

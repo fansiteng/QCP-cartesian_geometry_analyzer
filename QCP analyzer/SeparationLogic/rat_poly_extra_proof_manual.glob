@@ -1,0 +1,174 @@
+DIGEST e0ef5140aa6085dec7a8d72b33e96a5b
+FSimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_proof_manual
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:96 Coq.Strings.String <> <> lib
+R114:130 Coq.Strings.Ascii <> <> lib
+R148:161 Coq.Lists.List <> <> lib
+R179:205 Coq.Classes.RelationClasses <> <> lib
+R223:243 Coq.Classes.Morphisms <> <> lib
+R261:279 Coq.micromega.Psatz <> <> lib
+R297:319 Coq.Sorting.Permutation <> <> lib
+R349:356 AUXLib.int_auto <> <> lib
+R358:363 AUXLib.Axioms <> <> lib
+R365:367 AUXLib.Feq <> <> lib
+R369:374 AUXLib.Idents <> <> lib
+R376:382 AUXLib.ListLib <> <> lib
+R384:387 AUXLib.VMap <> <> lib
+R405:423 SetsClass.SetsClass <> <> lib
+R433:444 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R478:480 SimpleC.SL.Mem <> <> lib
+R482:496 SimpleC.SL.SeparationLogic <> <> lib
+R572:590 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> <> lib
+R666:690 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_proof_auto <> <> lib
+R708:745 Logic.LogicGenerator.demo932.Interface <> <> lib
+R858:870 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+R888:958 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_lib <> <> lib
+R976:1027 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> <> lib
+R1045:1113 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> <> lib
+prf 1145:1203 <> proof_of_rat_poly_general_max_int_return_wit_1_split_goal_1
+R1207:1256 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_general_max_int_return_wit_1_split_goal_1 def
+prf 1280:1325 <> proof_of_rat_poly_general_max_int_return_wit_1
+R1329:1365 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_general_max_int_return_wit_1 def
+prf 1393:1451 <> proof_of_rat_poly_general_max_int_return_wit_2_split_goal_1
+R1455:1504 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_general_max_int_return_wit_2_split_goal_1 def
+prf 1528:1573 <> proof_of_rat_poly_general_max_int_return_wit_2
+R1577:1613 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_general_max_int_return_wit_2 def
+prf 1641:1698 <> proof_of_rat_poly_pad_pair_entail_wit_1_split_goal_spatial
+R1702:1750 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_pad_pair_entail_wit_1_split_goal_spatial def
+prf 1774:1812 <> proof_of_rat_poly_pad_pair_entail_wit_1
+R1816:1845 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_pad_pair_entail_wit_1 def
+prf 1873:1924 <> proof_of_rat_poly_pad_pair_entail_wit_2_split_goal_1
+R1928:1970 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_pad_pair_entail_wit_2_split_goal_1 def
+prf 1994:2045 <> proof_of_rat_poly_pad_pair_entail_wit_2_split_goal_2
+R2049:2091 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_pad_pair_entail_wit_2_split_goal_2 def
+prf 2115:2166 <> proof_of_rat_poly_pad_pair_entail_wit_2_split_goal_3
+R2170:2212 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_pad_pair_entail_wit_2_split_goal_3 def
+prf 2236:2287 <> proof_of_rat_poly_pad_pair_entail_wit_2_split_goal_4
+R2291:2333 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_pad_pair_entail_wit_2_split_goal_4 def
+prf 2357:2414 <> proof_of_rat_poly_pad_pair_entail_wit_2_split_goal_spatial
+R2418:2466 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_pad_pair_entail_wit_2_split_goal_spatial def
+prf 2490:2528 <> proof_of_rat_poly_pad_pair_entail_wit_2
+R2532:2561 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_pad_pair_entail_wit_2 def
+prf 2589:2640 <> proof_of_rat_poly_pad_pair_entail_wit_4_split_goal_1
+R2644:2686 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_pad_pair_entail_wit_4_split_goal_1 def
+prf 2710:2767 <> proof_of_rat_poly_pad_pair_entail_wit_4_split_goal_spatial
+R2771:2819 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_pad_pair_entail_wit_4_split_goal_spatial def
+prf 2843:2881 <> proof_of_rat_poly_pad_pair_entail_wit_4
+R2885:2914 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_pad_pair_entail_wit_4 def
+prf 2942:2996 <> proof_of_rat_poly_add_general_return_wit_1_split_goal_1
+R3000:3045 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_add_general_return_wit_1_split_goal_1 def
+prf 3069:3129 <> proof_of_rat_poly_add_general_return_wit_1_split_goal_spatial
+R3133:3184 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_add_general_return_wit_1_split_goal_spatial def
+prf 3208:3249 <> proof_of_rat_poly_add_general_return_wit_1
+R3253:3285 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_add_general_return_wit_1 def
+prf 3313:3379 <> proof_of_rat_poly_add_general_partial_solve_wit_1_pure_split_goal_1
+R3383:3440 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_add_general_partial_solve_wit_1_pure_split_goal_1 def
+prf 3464:3517 <> proof_of_rat_poly_add_general_partial_solve_wit_1_pure
+R3521:3565 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_add_general_partial_solve_wit_1_pure def
+prf 3593:3659 <> proof_of_rat_poly_add_general_partial_solve_wit_2_pure_split_goal_1
+R3663:3720 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_add_general_partial_solve_wit_2_pure_split_goal_1 def
+prf 3744:3797 <> proof_of_rat_poly_add_general_partial_solve_wit_2_pure
+R3801:3845 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_add_general_partial_solve_wit_2_pure def
+prf 3873:3927 <> proof_of_rat_poly_sub_general_return_wit_1_split_goal_1
+R3931:3976 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_sub_general_return_wit_1_split_goal_1 def
+prf 4000:4060 <> proof_of_rat_poly_sub_general_return_wit_1_split_goal_spatial
+R4064:4115 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_sub_general_return_wit_1_split_goal_spatial def
+prf 4139:4180 <> proof_of_rat_poly_sub_general_return_wit_1
+R4184:4216 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_sub_general_return_wit_1 def
+prf 4244:4310 <> proof_of_rat_poly_sub_general_partial_solve_wit_1_pure_split_goal_1
+R4314:4371 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_sub_general_partial_solve_wit_1_pure_split_goal_1 def
+prf 4395:4448 <> proof_of_rat_poly_sub_general_partial_solve_wit_1_pure
+R4452:4496 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_sub_general_partial_solve_wit_1_pure def
+prf 4524:4590 <> proof_of_rat_poly_sub_general_partial_solve_wit_2_pure_split_goal_1
+R4594:4651 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_sub_general_partial_solve_wit_2_pure_split_goal_1 def
+prf 4675:4728 <> proof_of_rat_poly_sub_general_partial_solve_wit_2_pure
+R4732:4776 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_sub_general_partial_solve_wit_2_pure def
+prf 4804:4858 <> proof_of_rat_poly_mul_general_return_wit_1_split_goal_1
+R4862:4907 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_mul_general_return_wit_1_split_goal_1 def
+prf 4931:4991 <> proof_of_rat_poly_mul_general_return_wit_1_split_goal_spatial
+R4995:5046 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_mul_general_return_wit_1_split_goal_spatial def
+prf 5070:5111 <> proof_of_rat_poly_mul_general_return_wit_1
+R5115:5147 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_mul_general_return_wit_1 def
+prf 5175:5241 <> proof_of_rat_poly_mul_general_partial_solve_wit_1_pure_split_goal_1
+R5245:5302 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_mul_general_partial_solve_wit_1_pure_split_goal_1 def
+prf 5326:5379 <> proof_of_rat_poly_mul_general_partial_solve_wit_1_pure
+R5383:5427 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_mul_general_partial_solve_wit_1_pure def
+prf 5455:5521 <> proof_of_rat_poly_mul_general_partial_solve_wit_2_pure_split_goal_1
+R5525:5582 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_mul_general_partial_solve_wit_2_pure_split_goal_1 def
+prf 5606:5659 <> proof_of_rat_poly_mul_general_partial_solve_wit_2_pure
+R5663:5707 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_mul_general_partial_solve_wit_2_pure def
+prf 5735:5792 <> proof_of_rat_poly_square_general_entail_wit_1_split_goal_1
+R5796:5844 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_square_general_entail_wit_1_split_goal_1 def
+prf 5868:5931 <> proof_of_rat_poly_square_general_entail_wit_1_split_goal_spatial
+R5935:5989 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_square_general_entail_wit_1_split_goal_spatial def
+prf 6013:6057 <> proof_of_rat_poly_square_general_entail_wit_1
+R6061:6096 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_square_general_entail_wit_1 def
+prf 6124:6181 <> proof_of_rat_poly_square_general_return_wit_1_split_goal_1
+R6185:6233 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_square_general_return_wit_1_split_goal_1 def
+prf 6257:6320 <> proof_of_rat_poly_square_general_return_wit_1_split_goal_spatial
+R6324:6378 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_square_general_return_wit_1_split_goal_spatial def
+prf 6402:6446 <> proof_of_rat_poly_square_general_return_wit_1
+R6450:6485 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_square_general_return_wit_1 def
+prf 6513:6567 <> proof_of_rat_poly_div_general_return_wit_1_split_goal_1
+R6571:6616 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_div_general_return_wit_1_split_goal_1 def
+prf 6640:6700 <> proof_of_rat_poly_div_general_return_wit_1_split_goal_spatial
+R6704:6755 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_div_general_return_wit_1_split_goal_spatial def
+prf 6779:6820 <> proof_of_rat_poly_div_general_return_wit_1
+R6824:6856 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_div_general_return_wit_1 def
+prf 6884:6950 <> proof_of_rat_poly_div_general_partial_solve_wit_1_pure_split_goal_1
+R6954:7011 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_div_general_partial_solve_wit_1_pure_split_goal_1 def
+prf 7035:7088 <> proof_of_rat_poly_div_general_partial_solve_wit_1_pure
+R7092:7136 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_div_general_partial_solve_wit_1_pure def
+prf 7164:7230 <> proof_of_rat_poly_div_general_partial_solve_wit_2_pure_split_goal_1
+R7234:7291 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_div_general_partial_solve_wit_2_pure_split_goal_1 def
+prf 7315:7368 <> proof_of_rat_poly_div_general_partial_solve_wit_2_pure
+R7372:7416 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_div_general_partial_solve_wit_2_pure def
+prf 7444:7491 <> proof_of_poly_neg_copy_safety_wit_2_split_goal_1
+R7495:7533 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_neg_copy_safety_wit_2_split_goal_1 def
+prf 7557:7591 <> proof_of_poly_neg_copy_safety_wit_2
+R7595:7620 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_neg_copy_safety_wit_2 def
+prf 7648:7695 <> proof_of_poly_neg_copy_entail_wit_1_split_goal_1
+R7699:7737 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_neg_copy_entail_wit_1_split_goal_1 def
+prf 7761:7795 <> proof_of_poly_neg_copy_entail_wit_1
+R7799:7824 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_neg_copy_entail_wit_1 def
+prf 7852:7899 <> proof_of_poly_neg_copy_entail_wit_2_split_goal_1
+R7903:7941 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_neg_copy_entail_wit_2_split_goal_1 def
+prf 7965:7999 <> proof_of_poly_neg_copy_entail_wit_2
+R8003:8028 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_neg_copy_entail_wit_2 def
+prf 8056:8109 <> proof_of_poly_neg_copy_return_wit_1_split_goal_spatial
+R8113:8157 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_neg_copy_return_wit_1_split_goal_spatial def
+prf 8181:8215 <> proof_of_poly_neg_copy_return_wit_1
+R8219:8244 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_neg_copy_return_wit_1 def
+prf 8272:8319 <> proof_of_poly_pad_copy_entail_wit_1_split_goal_1
+R8323:8361 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_pad_copy_entail_wit_1_split_goal_1 def
+prf 8385:8419 <> proof_of_poly_pad_copy_entail_wit_1
+R8423:8448 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_pad_copy_entail_wit_1 def
+prf 8476:8523 <> proof_of_poly_pad_copy_entail_wit_2_split_goal_1
+R8527:8565 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_pad_copy_entail_wit_2_split_goal_1 def
+prf 8589:8623 <> proof_of_poly_pad_copy_entail_wit_2
+R8627:8652 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_pad_copy_entail_wit_2 def
+prf 8680:8727 <> proof_of_poly_pad_copy_entail_wit_3_split_goal_1
+R8731:8769 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_pad_copy_entail_wit_3_split_goal_1 def
+prf 8793:8846 <> proof_of_poly_pad_copy_entail_wit_3_split_goal_spatial
+R8850:8894 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_pad_copy_entail_wit_3_split_goal_spatial def
+prf 8918:8952 <> proof_of_poly_pad_copy_entail_wit_3
+R8956:8981 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_pad_copy_entail_wit_3 def
+prf 9009:9056 <> proof_of_poly_pad_copy_entail_wit_4_split_goal_1
+R9060:9098 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_pad_copy_entail_wit_4_split_goal_1 def
+prf 9122:9156 <> proof_of_poly_pad_copy_entail_wit_4
+R9160:9185 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_pad_copy_entail_wit_4 def
+prf 9213:9266 <> proof_of_poly_pad_copy_return_wit_1_split_goal_spatial
+R9270:9314 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_pad_copy_return_wit_1_split_goal_spatial def
+prf 9338:9372 <> proof_of_poly_pad_copy_return_wit_1
+R9376:9401 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> poly_pad_copy_return_wit_1 def
+prf 9429:9475 <> proof_of_rat_poly_neg_return_wit_1_split_goal_1
+R9479:9516 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_neg_return_wit_1_split_goal_1 def
+prf 9540:9586 <> proof_of_rat_poly_neg_return_wit_1_split_goal_2
+R9590:9627 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_neg_return_wit_1_split_goal_2 def
+prf 9651:9684 <> proof_of_rat_poly_neg_return_wit_1
+R9688:9712 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_neg_return_wit_1 def
+prf 9740:9786 <> proof_of_rat_poly_pad_return_wit_1_split_goal_1
+R9790:9827 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_pad_return_wit_1_split_goal_1 def
+prf 9851:9884 <> proof_of_rat_poly_pad_return_wit_1
+R9888:9912 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_goal <> rat_poly_pad_return_wit_1 def

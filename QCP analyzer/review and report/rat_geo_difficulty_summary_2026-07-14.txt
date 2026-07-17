@@ -1,0 +1,132 @@
+rat_geo / line_intersection 验证困难总结
+日期：2026-07-14
+
+用途：答辩时可以直接解释为什么这一段耗时，以及最后怎么解决。
+
+1. 一开始接口太重，导致证明目标也很重。
+
+最早的 line_intersection 接口把很多临时 rat_poly、数组临时变量都作为参数传进去。这样 C 函数签名长，annotation 也长，证明里每一步都要处理一大堆资源。
+
+后来改成 workspace struct，把临时对象集中放在 workspace 里，并让函数返回 struct rat_point。这个方向是对的，因为它减少了 C 调用侧负担，也让资源分组更自然。
+
+2. 最大的实际 bug 是 frame 谓词封装边界错了。
+
+`line_intersection_init_frame_Z` 里面一开始把 `sub_tmp1` / `sub_tmp2` 的指针 store 也封装进去了。
+
+但是生成出来的 VC 里，这两个指针 store 已经单独出现在目标中。也就是说同一个指针资源在“封装谓词里”和“外层 VC 里”出现了两次。
+
+分离逻辑里资源不能随便复制，所以这会导致空间证明很难收掉，特别是 `wit3` 这类目标会留下无法匹配的 frame residual。
+
+最后的修正是：init frame 只封装数组内容，不封装这两个指针 store。指针 store 保持在生成 VC 的外层。这样资源层次才对齐。
+
+3. 有些目标看起来有存在量词，但选中分支以后其实不需要 Exists。
+
+`wit4` 到 `wit9` 一开始误加过 `Exists ws_sub_tmp1_2 ws_sub_tmp2_2`。原因是从大目标里能看到 `EX ...`，但那个 `EX` 属于另一个分支。
+
+这些 witness 实际上走的是 `right` 分支，选中分支后不需要引入存在变量。
+
+真正需要 `Exists ws_sub_tmp1_2 ws_sub_tmp2_2` 的是 `wit2`、`wit3`、`wit10`、`wit11`、`wit12`。
+
+经验是：不能只 grep 大目标里有没有 `EX`，必须先确认当前 proof 选择的是哪个 disjunct。
+
+4. `pre_process` 和 `entailer!` 在这类大目标上非常慢。
+
+这些 tactic 会把封装谓词展开成大量 ghost 变量、地址等式、纯条件和空间资源。目标越大，展开越失控。
+
+这也是为什么之前一个小 witness 可能卡很久，甚至超过 90 秒或 180 秒。
+
+最后采用的策略是少用大自动化，尽量用更轻的写法：
+
+- `intros`
+- `destruct ... as [...]`
+- `split_andp_right`
+- `sepcon_assoc_change`
+- `cancel`
+- 针对性 `Exists`
+
+这样虽然脚本更手工，但更可控，失败时也更容易定位。
+
+5. `proof_auto` 和 `proof_manual` 的职责边界必须分清。
+
+生成文件 `rat_geo_proof_auto.v` 已经提供了 `proof_of_line_intersection_impl_return_wit_1` 这个 label。
+
+如果 manual 里也写同名 lemma，`rat_geo_goal_check.v` 会报错：同一个 label 被声明两次。
+
+最后处理方式是：manual 只保留 entail witness 1 到 12；return witness 留给生成的 proof_auto。
+
+这不是数学问题，是 QCP 生成文件和手写文件之间的命名边界问题。
+
+6. Coq 编译顺序不能乱。
+
+改了 `line_intersection_frame_lib.v` 以后，旧的 `rat_geo_goal.vo` 会引用旧 lib 的 hash。
+
+如果直接编译 `rat_geo_proof_manual.v`，会出现：
+
+Compiled library ... rat_geo_goal makes inconsistent assumptions over library ... line_intersection_frame_lib
+
+正确顺序是：
+
+line_intersection_frame_lib.v
+rat_geo_goal.v
+rat_geo_proof_auto.v
+rat_geo_proof_manual.v
+rat_geo_goal_check.v
+
+这些文件不能并行编译。并行编译会让 proof_auto 先加载旧 goal，继续制造 inconsistent assumptions。
+
+7. Windows PowerShell 处理 Coq Unicode 文件要小心。
+
+Coq 文件里有 `->ₛ`、`.ₛ` 这类 Unicode notation。
+
+如果用 `Set-Content` 或某些默认编码写临时文件，可能把这些字符写坏，出现看起来很奇怪的语法错误。
+
+以后应该使用：
+
+- `apply_patch` 修改正式文件
+- `Copy-Item` 做字节级复制
+- 避免用 PowerShell 重新输出包含 Unicode notation 的 Coq 源码
+
+8. `.c` 文件不要频繁改。
+
+每改一次 `.c` annotation，就可能需要重新 symexec，刷新 goal/proof_auto/proof_manual，再重新证明。
+
+这段后期很多问题其实是 proof/lib 层面的封装问题，不一定需要改 C。
+
+所以最后的策略是：除非发现 C 函数或 annotation 语义确实错了，否则优先在 formal lib 和 manual proof 层修正。
+
+9. `rat_angle_store_Z` 一类封装谓词暴露出另一个设计问题。
+
+之前 angle 相关证明中，封装谓词经过 `pre_process` 后会自动展开成大量底层字段、ghost 变量和地址等式。
+
+这说明封装谓词如果设计得不好，并不能真正降低证明复杂度；它只是把复杂度藏起来，自动化一展开就又爆出来。
+
+合理的封装应该满足两个要求：
+
+- 上层证明大多数时候不需要展开到底层字段。
+- 必要展开时，资源边界和生成 VC 的外层资源不能重复。
+
+这次 `line_intersection_init_frame_Z` 的问题就是一个具体例子。
+
+10. forbidden lemma 也会影响收尾。
+
+`line_intersection_frame_lib.v` 里曾经有一个 helper lemma 直接用了 `logic_equiv_sepcon_comm`。
+
+这个 lemma 在 final-check 的 forbidden list 里，不能留在正式 helper lib 中。
+
+最后改成结构化重排和 `cancel`，重新编译通过，并且 forbidden lemma 扫描无命中。
+
+11. 当前结果怎么表述比较准确。
+
+可以说：
+
+line_intersection 的手写 entail witness 已经完成，`rat_geo_goal_check.v` 编译通过。`rat_geo_proof_manual.v` 和 `line_intersection_frame_lib.v` 中没有 `Admitted`、`Abort`、额外 `Axiom` 或 forbidden lemma。
+
+不要说：
+
+整个 cartesian_geometry_analyzer 已全部完成。
+
+原因是 angle 部分是另一个功能段，`rat_geo_proof_auto.v` 中也仍有工具生成的 `Proof. Admitted.`，虽然这些不是手写 manual 的遗留证明。
+
+12. 总结一句话。
+
+这段真正困难的地方不是“交点公式不会证”，而是 C workspace、生成 VC、封装谓词、分离逻辑资源边界和 Coq 编译依赖之间必须完全对齐。只要资源封装边界错一点，证明就会变得非常慢，甚至看起来不可证。

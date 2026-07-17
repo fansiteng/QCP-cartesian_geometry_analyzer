@@ -1,0 +1,15 @@
+DIGEST 4ed6b375fb97e6d80e5f99b182bc9372
+FSimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.angle_goal_check
+R73:82 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.angle_goal <> <> lib
+R84:99 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.angle_proof_auto <> <> lib
+R101:118 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.angle_proof_manual <> <> lib
+R146:155 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.angle_goal VC_Correct <> mod
+mod 129:142 <> VC_Correctness
+R168:191 SimpleC.EE.QCP_demos_LLM.int_array_strategy_proof <> <> modtype
+R204:228 SimpleC.EE.QCP_demos_LLM.uint_array_strategy_proof <> <> modtype
+R241:271 SimpleC.EE.QCP_demos_LLM.undef_uint_array_strategy_proof <> <> modtype
+R284:309 SimpleC.EE.QCP_demos_LLM.array_shape_strategy_proof <> <> modtype
+R322:343 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_geo_strategy_proof <> <> modtype
+R356:371 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.angle_proof_auto <> <> modtype
+R384:401 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.angle_proof_manual <> <> modtype
+R408:421 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.angle_goal_check VC_Correctness <> mod

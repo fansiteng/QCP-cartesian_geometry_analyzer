@@ -1,0 +1,5 @@
+From SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer Require Import rat_geo_strategy_goal rat_geo_strategy_proof.
+
+Module rat_geo_Strategy_Correctness : rat_geo_Strategy_Correct.
+  Include rat_geo_strategy_proof.
+End rat_geo_Strategy_Correctness.

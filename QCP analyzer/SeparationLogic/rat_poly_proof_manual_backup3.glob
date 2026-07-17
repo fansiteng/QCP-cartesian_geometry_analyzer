@@ -1,0 +1,32 @@
+DIGEST f92d75b4e618b36d706e4ff4b5156e82
+FSimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_proof_manual_backup3
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:96 Coq.Strings.String <> <> lib
+R114:130 Coq.Strings.Ascii <> <> lib
+R148:161 Coq.Lists.List <> <> lib
+R179:205 Coq.Classes.RelationClasses <> <> lib
+R223:243 Coq.Classes.Morphisms <> <> lib
+R261:279 Coq.micromega.Psatz <> <> lib
+R297:319 Coq.Sorting.Permutation <> <> lib
+R349:356 AUXLib.int_auto <> <> lib
+R358:363 AUXLib.Axioms <> <> lib
+R365:367 AUXLib.Feq <> <> lib
+R369:374 AUXLib.Idents <> <> lib
+R376:382 AUXLib.ListLib <> <> lib
+R384:387 AUXLib.VMap <> <> lib
+R405:423 SetsClass.SetsClass <> <> lib
+R433:444 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R478:480 SimpleC.SL.Mem <> <> lib
+R482:496 SimpleC.SL.SeparationLogic <> <> lib
+R572:584 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> <> lib
+R660:678 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_proof_auto <> <> lib
+R696:733 Logic.LogicGenerator.demo932.Interface <> <> lib
+R846:858 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+R876:927 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> <> lib
+prf 959:1005 <> proof_of_poly_is_zero_entail_wit_1_split_goal_1
+R1009:1046 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_is_zero_entail_wit_1_split_goal_1 def
+prf 1083:1116 <> proof_of_poly_is_zero_entail_wit_1
+R1120:1144 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_is_zero_entail_wit_1 def
+prf 1190:1238 <> proof_of_poly_is_zero_entail_wit_2_1_split_goal_1
+R1242:1281 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_goal <> poly_is_zero_entail_wit_2_1_split_goal_1 def

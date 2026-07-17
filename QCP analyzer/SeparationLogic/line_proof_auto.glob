@@ -1,0 +1,314 @@
+DIGEST e1b8fd882d3e065ecd96e89b0888aa9f
+FSimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_proof_auto
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:96 Coq.Strings.String <> <> lib
+R114:130 Coq.Strings.Ascii <> <> lib
+R148:161 Coq.Lists.List <> <> lib
+R179:205 Coq.Classes.RelationClasses <> <> lib
+R223:243 Coq.Classes.Morphisms <> <> lib
+R261:279 Coq.micromega.Psatz <> <> lib
+R297:319 Coq.Sorting.Permutation <> <> lib
+R349:356 AUXLib.int_auto <> <> lib
+R358:363 AUXLib.Axioms <> <> lib
+R365:367 AUXLib.Feq <> <> lib
+R369:374 AUXLib.Idents <> <> lib
+R376:382 AUXLib.ListLib <> <> lib
+R384:387 AUXLib.VMap <> <> lib
+R405:423 SetsClass.SetsClass <> <> lib
+R433:444 SetsClass.SetsClass_AxiomFree SetsNotation <> mod
+R478:480 SimpleC.SL.Mem <> <> lib
+R482:496 SimpleC.SL.SeparationLogic <> <> lib
+R572:580 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> <> lib
+R598:635 Logic.LogicGenerator.demo932.Interface <> <> lib
+R748:760 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+R778:829 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> <> lib
+R847:914 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.angle_frame_lib <> <> lib
+R932:1011 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_intersection_frame_lib <> <> lib
+R1029:1095 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_frame_lib <> <> lib
+R1113:1182 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.ellipse_frame_lib <> <> lib
+R1200:1251 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> <> lib
+R1269:1337 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_ops_lib <> <> lib
+R1355:1425 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_extra_lib <> <> lib
+prf 1457:1503 <> proof_of_rat_line_from_points_impl_return_wit_1
+R1507:1544 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_from_points_impl_return_wit_1 def
+prf 1572:1630 <> proof_of_rat_line_from_points_impl_partial_solve_wit_1_pure
+R1634:1683 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_from_points_impl_partial_solve_wit_1_pure def
+prf 1711:1764 <> proof_of_rat_line_from_points_impl_partial_solve_wit_1
+R1768:1812 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_from_points_impl_partial_solve_wit_1 def
+prf 1840:1898 <> proof_of_rat_line_from_points_impl_partial_solve_wit_2_pure
+R1902:1951 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_from_points_impl_partial_solve_wit_2_pure def
+prf 1979:2032 <> proof_of_rat_line_from_points_impl_partial_solve_wit_2
+R2036:2080 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_from_points_impl_partial_solve_wit_2 def
+prf 2108:2166 <> proof_of_rat_line_from_points_impl_partial_solve_wit_3_pure
+R2170:2219 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_from_points_impl_partial_solve_wit_3_pure def
+prf 2247:2300 <> proof_of_rat_line_from_points_impl_partial_solve_wit_3
+R2304:2348 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_from_points_impl_partial_solve_wit_3 def
+prf 2376:2434 <> proof_of_rat_line_from_points_impl_partial_solve_wit_4_pure
+R2438:2487 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_from_points_impl_partial_solve_wit_4_pure def
+prf 2515:2568 <> proof_of_rat_line_from_points_impl_partial_solve_wit_4
+R2572:2616 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_from_points_impl_partial_solve_wit_4 def
+prf 2644:2702 <> proof_of_rat_line_from_points_impl_partial_solve_wit_5_pure
+R2706:2755 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_from_points_impl_partial_solve_wit_5_pure def
+prf 2783:2836 <> proof_of_rat_line_from_points_impl_partial_solve_wit_5
+R2840:2884 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_from_points_impl_partial_solve_wit_5 def
+prf 2912:2968 <> proof_of_rat_line_normalize_nonvertical_impl_return_wit_1
+R2972:3019 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_nonvertical_impl_return_wit_1 def
+prf 3047:3115 <> proof_of_rat_line_normalize_nonvertical_impl_partial_solve_wit_1_pure
+R3119:3178 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_nonvertical_impl_partial_solve_wit_1_pure def
+prf 3206:3269 <> proof_of_rat_line_normalize_nonvertical_impl_partial_solve_wit_1
+R3273:3327 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_nonvertical_impl_partial_solve_wit_1 def
+prf 3355:3423 <> proof_of_rat_line_normalize_nonvertical_impl_partial_solve_wit_2_pure
+R3427:3486 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_nonvertical_impl_partial_solve_wit_2_pure def
+prf 3514:3577 <> proof_of_rat_line_normalize_nonvertical_impl_partial_solve_wit_2
+R3581:3635 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_nonvertical_impl_partial_solve_wit_2 def
+prf 3663:3731 <> proof_of_rat_line_normalize_nonvertical_impl_partial_solve_wit_3_pure
+R3735:3794 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_nonvertical_impl_partial_solve_wit_3_pure def
+prf 3822:3885 <> proof_of_rat_line_normalize_nonvertical_impl_partial_solve_wit_3
+R3889:3943 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_nonvertical_impl_partial_solve_wit_3 def
+prf 3971:4039 <> proof_of_rat_line_normalize_nonvertical_impl_partial_solve_wit_4_pure
+R4043:4102 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_nonvertical_impl_partial_solve_wit_4_pure def
+prf 4130:4193 <> proof_of_rat_line_normalize_nonvertical_impl_partial_solve_wit_4
+R4197:4251 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_nonvertical_impl_partial_solve_wit_4 def
+prf 4279:4347 <> proof_of_rat_line_normalize_nonvertical_impl_partial_solve_wit_5_pure
+R4351:4410 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_nonvertical_impl_partial_solve_wit_5_pure def
+prf 4438:4501 <> proof_of_rat_line_normalize_nonvertical_impl_partial_solve_wit_5
+R4505:4559 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_nonvertical_impl_partial_solve_wit_5 def
+prf 4587:4655 <> proof_of_rat_line_normalize_nonvertical_impl_partial_solve_wit_6_pure
+R4659:4718 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_nonvertical_impl_partial_solve_wit_6_pure def
+prf 4746:4809 <> proof_of_rat_line_normalize_nonvertical_impl_partial_solve_wit_6
+R4813:4867 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_nonvertical_impl_partial_solve_wit_6 def
+prf 4895:4963 <> proof_of_rat_line_normalize_nonvertical_impl_partial_solve_wit_7_pure
+R4967:5026 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_nonvertical_impl_partial_solve_wit_7_pure def
+prf 5054:5117 <> proof_of_rat_line_normalize_nonvertical_impl_partial_solve_wit_7
+R5121:5175 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_nonvertical_impl_partial_solve_wit_7 def
+prf 5203:5256 <> proof_of_rat_line_normalize_vertical_impl_return_wit_1
+R5260:5304 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_vertical_impl_return_wit_1 def
+prf 5332:5397 <> proof_of_rat_line_normalize_vertical_impl_partial_solve_wit_1_pure
+R5401:5457 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_vertical_impl_partial_solve_wit_1_pure def
+prf 5485:5545 <> proof_of_rat_line_normalize_vertical_impl_partial_solve_wit_1
+R5549:5600 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_vertical_impl_partial_solve_wit_1 def
+prf 5628:5693 <> proof_of_rat_line_normalize_vertical_impl_partial_solve_wit_2_pure
+R5697:5753 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_vertical_impl_partial_solve_wit_2_pure def
+prf 5781:5841 <> proof_of_rat_line_normalize_vertical_impl_partial_solve_wit_2
+R5845:5896 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_vertical_impl_partial_solve_wit_2 def
+prf 5924:5989 <> proof_of_rat_line_normalize_vertical_impl_partial_solve_wit_3_pure
+R5993:6049 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_vertical_impl_partial_solve_wit_3_pure def
+prf 6077:6137 <> proof_of_rat_line_normalize_vertical_impl_partial_solve_wit_3
+R6141:6192 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_vertical_impl_partial_solve_wit_3 def
+prf 6220:6285 <> proof_of_rat_line_normalize_vertical_impl_partial_solve_wit_4_pure
+R6289:6345 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_vertical_impl_partial_solve_wit_4_pure def
+prf 6373:6433 <> proof_of_rat_line_normalize_vertical_impl_partial_solve_wit_4
+R6437:6488 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_vertical_impl_partial_solve_wit_4 def
+prf 6516:6581 <> proof_of_rat_line_normalize_vertical_impl_partial_solve_wit_5_pure
+R6585:6641 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_vertical_impl_partial_solve_wit_5_pure def
+prf 6669:6729 <> proof_of_rat_line_normalize_vertical_impl_partial_solve_wit_5
+R6733:6784 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_vertical_impl_partial_solve_wit_5 def
+prf 6812:6877 <> proof_of_rat_line_normalize_vertical_impl_partial_solve_wit_6_pure
+R6881:6937 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_vertical_impl_partial_solve_wit_6_pure def
+prf 6965:7025 <> proof_of_rat_line_normalize_vertical_impl_partial_solve_wit_6
+R7029:7080 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_vertical_impl_partial_solve_wit_6 def
+prf 7108:7173 <> proof_of_rat_line_normalize_vertical_impl_partial_solve_wit_7_pure
+R7177:7233 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_vertical_impl_partial_solve_wit_7_pure def
+prf 7261:7321 <> proof_of_rat_line_normalize_vertical_impl_partial_solve_wit_7
+R7325:7376 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_normalize_vertical_impl_partial_solve_wit_7 def
+prf 7404:7447 <> proof_of_line_rat_poly_pad_pair_return_wit_1
+R7451:7485 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_pad_pair_return_wit_1 def
+prf 7513:7568 <> proof_of_line_rat_poly_pad_pair_partial_solve_wit_1_pure
+R7572:7618 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_pad_pair_partial_solve_wit_1_pure def
+prf 7646:7696 <> proof_of_line_rat_poly_pad_pair_partial_solve_wit_1
+R7700:7741 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_pad_pair_partial_solve_wit_1 def
+prf 7769:7824 <> proof_of_line_rat_poly_pad_pair_partial_solve_wit_2_pure
+R7828:7874 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_pad_pair_partial_solve_wit_2_pure def
+prf 7902:7952 <> proof_of_line_rat_poly_pad_pair_partial_solve_wit_2
+R7956:7997 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_pad_pair_partial_solve_wit_2 def
+prf 8025:8080 <> proof_of_line_rat_poly_pad_pair_partial_solve_wit_3_pure
+R8084:8130 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_pad_pair_partial_solve_wit_3_pure def
+prf 8158:8208 <> proof_of_line_rat_poly_pad_pair_partial_solve_wit_3
+R8212:8253 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_pad_pair_partial_solve_wit_3 def
+prf 8281:8336 <> proof_of_line_rat_poly_pad_pair_partial_solve_wit_4_pure
+R8340:8386 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_pad_pair_partial_solve_wit_4_pure def
+prf 8414:8464 <> proof_of_line_rat_poly_pad_pair_partial_solve_wit_4
+R8468:8509 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_pad_pair_partial_solve_wit_4 def
+prf 8537:8583 <> proof_of_line_rat_poly_add_general_return_wit_1
+R8587:8624 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_add_general_return_wit_1 def
+prf 8652:8710 <> proof_of_line_rat_poly_add_general_partial_solve_wit_1_pure
+R8714:8763 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_add_general_partial_solve_wit_1_pure def
+prf 8791:8844 <> proof_of_line_rat_poly_add_general_partial_solve_wit_1
+R8848:8892 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_add_general_partial_solve_wit_1 def
+prf 8920:8978 <> proof_of_line_rat_poly_add_general_partial_solve_wit_2_pure
+R8982:9031 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_add_general_partial_solve_wit_2_pure def
+prf 9059:9112 <> proof_of_line_rat_poly_add_general_partial_solve_wit_2
+R9116:9160 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_add_general_partial_solve_wit_2 def
+prf 9188:9234 <> proof_of_line_rat_poly_sub_general_return_wit_1
+R9238:9275 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_sub_general_return_wit_1 def
+prf 9303:9361 <> proof_of_line_rat_poly_sub_general_partial_solve_wit_1_pure
+R9365:9414 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_sub_general_partial_solve_wit_1_pure def
+prf 9442:9495 <> proof_of_line_rat_poly_sub_general_partial_solve_wit_1
+R9499:9543 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_sub_general_partial_solve_wit_1 def
+prf 9571:9629 <> proof_of_line_rat_poly_sub_general_partial_solve_wit_2_pure
+R9633:9682 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_sub_general_partial_solve_wit_2_pure def
+prf 9710:9763 <> proof_of_line_rat_poly_sub_general_partial_solve_wit_2
+R9767:9811 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_sub_general_partial_solve_wit_2 def
+prf 9839:9885 <> proof_of_line_rat_poly_mul_general_return_wit_1
+R9889:9926 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_mul_general_return_wit_1 def
+prf 9954:10012 <> proof_of_line_rat_poly_mul_general_partial_solve_wit_1_pure
+R10016:10065 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_mul_general_partial_solve_wit_1_pure def
+prf 10093:10146 <> proof_of_line_rat_poly_mul_general_partial_solve_wit_1
+R10150:10194 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_mul_general_partial_solve_wit_1 def
+prf 10222:10280 <> proof_of_line_rat_poly_mul_general_partial_solve_wit_2_pure
+R10284:10333 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_mul_general_partial_solve_wit_2_pure def
+prf 10361:10414 <> proof_of_line_rat_poly_mul_general_partial_solve_wit_2
+R10418:10462 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> line_rat_poly_mul_general_partial_solve_wit_2 def
+prf 10490:10547 <> proof_of_rat_line_through_point_parallel_impl_return_wit_1
+R10551:10599 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_parallel_impl_return_wit_1 def
+prf 10627:10696 <> proof_of_rat_line_through_point_parallel_impl_partial_solve_wit_1_pure
+R10700:10760 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_parallel_impl_partial_solve_wit_1_pure def
+prf 10788:10852 <> proof_of_rat_line_through_point_parallel_impl_partial_solve_wit_1
+R10856:10911 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_parallel_impl_partial_solve_wit_1 def
+prf 10939:11008 <> proof_of_rat_line_through_point_parallel_impl_partial_solve_wit_2_pure
+R11012:11072 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_parallel_impl_partial_solve_wit_2_pure def
+prf 11100:11164 <> proof_of_rat_line_through_point_parallel_impl_partial_solve_wit_2
+R11168:11223 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_parallel_impl_partial_solve_wit_2 def
+prf 11251:11320 <> proof_of_rat_line_through_point_parallel_impl_partial_solve_wit_3_pure
+R11324:11384 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_parallel_impl_partial_solve_wit_3_pure def
+prf 11412:11476 <> proof_of_rat_line_through_point_parallel_impl_partial_solve_wit_3
+R11480:11535 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_parallel_impl_partial_solve_wit_3 def
+prf 11563:11632 <> proof_of_rat_line_through_point_parallel_impl_partial_solve_wit_4_pure
+R11636:11696 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_parallel_impl_partial_solve_wit_4_pure def
+prf 11724:11788 <> proof_of_rat_line_through_point_parallel_impl_partial_solve_wit_4
+R11792:11847 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_parallel_impl_partial_solve_wit_4 def
+prf 11875:11944 <> proof_of_rat_line_through_point_parallel_impl_partial_solve_wit_5_pure
+R11948:12008 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_parallel_impl_partial_solve_wit_5_pure def
+prf 12036:12100 <> proof_of_rat_line_through_point_parallel_impl_partial_solve_wit_5
+R12104:12159 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_parallel_impl_partial_solve_wit_5 def
+prf 12187:12256 <> proof_of_rat_line_through_point_parallel_impl_partial_solve_wit_6_pure
+R12260:12320 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_parallel_impl_partial_solve_wit_6_pure def
+prf 12348:12412 <> proof_of_rat_line_through_point_parallel_impl_partial_solve_wit_6
+R12416:12471 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_parallel_impl_partial_solve_wit_6 def
+prf 12499:12561 <> proof_of_rat_line_through_point_perpendicular_impl_return_wit_1
+R12565:12618 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_perpendicular_impl_return_wit_1 def
+prf 12646:12720 <> proof_of_rat_line_through_point_perpendicular_impl_partial_solve_wit_1_pure
+R12724:12789 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_perpendicular_impl_partial_solve_wit_1_pure def
+prf 12817:12886 <> proof_of_rat_line_through_point_perpendicular_impl_partial_solve_wit_1
+R12890:12950 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_perpendicular_impl_partial_solve_wit_1 def
+prf 12978:13052 <> proof_of_rat_line_through_point_perpendicular_impl_partial_solve_wit_2_pure
+R13056:13121 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_perpendicular_impl_partial_solve_wit_2_pure def
+prf 13149:13218 <> proof_of_rat_line_through_point_perpendicular_impl_partial_solve_wit_2
+R13222:13282 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_perpendicular_impl_partial_solve_wit_2 def
+prf 13310:13384 <> proof_of_rat_line_through_point_perpendicular_impl_partial_solve_wit_3_pure
+R13388:13453 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_perpendicular_impl_partial_solve_wit_3_pure def
+prf 13481:13550 <> proof_of_rat_line_through_point_perpendicular_impl_partial_solve_wit_3
+R13554:13614 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_perpendicular_impl_partial_solve_wit_3 def
+prf 13642:13716 <> proof_of_rat_line_through_point_perpendicular_impl_partial_solve_wit_4_pure
+R13720:13785 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_perpendicular_impl_partial_solve_wit_4_pure def
+prf 13813:13882 <> proof_of_rat_line_through_point_perpendicular_impl_partial_solve_wit_4
+R13886:13946 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_perpendicular_impl_partial_solve_wit_4 def
+prf 13974:14048 <> proof_of_rat_line_through_point_perpendicular_impl_partial_solve_wit_5_pure
+R14052:14117 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_perpendicular_impl_partial_solve_wit_5_pure def
+prf 14145:14214 <> proof_of_rat_line_through_point_perpendicular_impl_partial_solve_wit_5
+R14218:14278 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_perpendicular_impl_partial_solve_wit_5 def
+prf 14306:14380 <> proof_of_rat_line_through_point_perpendicular_impl_partial_solve_wit_6_pure
+R14384:14449 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_perpendicular_impl_partial_solve_wit_6_pure def
+prf 14477:14546 <> proof_of_rat_line_through_point_perpendicular_impl_partial_solve_wit_6
+R14550:14610 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_perpendicular_impl_partial_solve_wit_6 def
+prf 14638:14712 <> proof_of_rat_line_through_point_perpendicular_impl_partial_solve_wit_7_pure
+R14716:14781 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_perpendicular_impl_partial_solve_wit_7_pure def
+prf 14809:14878 <> proof_of_rat_line_through_point_perpendicular_impl_partial_solve_wit_7
+R14882:14942 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_perpendicular_impl_partial_solve_wit_7 def
+prf 14970:15034 <> proof_of_rat_line_through_point_angle_positive_impl_safety_wit_13
+R15038:15093 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_safety_wit_13 def
+prf 15121:15185 <> proof_of_rat_line_through_point_angle_positive_impl_safety_wit_14
+R15189:15244 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_safety_wit_14 def
+prf 15272:15336 <> proof_of_rat_line_through_point_angle_positive_impl_safety_wit_15
+R15340:15395 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_safety_wit_15 def
+prf 15423:15487 <> proof_of_rat_line_through_point_angle_positive_impl_safety_wit_16
+R15491:15546 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_safety_wit_16 def
+prf 15574:15638 <> proof_of_rat_line_through_point_angle_positive_impl_safety_wit_17
+R15642:15697 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_safety_wit_17 def
+prf 15725:15789 <> proof_of_rat_line_through_point_angle_positive_impl_safety_wit_18
+R15793:15848 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_safety_wit_18 def
+prf 15876:15940 <> proof_of_rat_line_through_point_angle_positive_impl_safety_wit_31
+R15944:15999 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_safety_wit_31 def
+prf 16027:16091 <> proof_of_rat_line_through_point_angle_positive_impl_safety_wit_32
+R16095:16150 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_safety_wit_32 def
+prf 16178:16242 <> proof_of_rat_line_through_point_angle_positive_impl_safety_wit_33
+R16246:16301 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_safety_wit_33 def
+prf 16329:16393 <> proof_of_rat_line_through_point_angle_positive_impl_safety_wit_34
+R16397:16452 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_safety_wit_34 def
+prf 16480:16544 <> proof_of_rat_line_through_point_angle_positive_impl_safety_wit_35
+R16548:16603 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_safety_wit_35 def
+prf 16631:16695 <> proof_of_rat_line_through_point_angle_positive_impl_safety_wit_36
+R16699:16754 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_safety_wit_36 def
+prf 16782:16852 <> proof_of_rat_line_through_point_angle_positive_impl_partial_solve_wit_1
+R16856:16917 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_partial_solve_wit_1 def
+prf 16945:17015 <> proof_of_rat_line_through_point_angle_positive_impl_partial_solve_wit_2
+R17019:17080 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_partial_solve_wit_2 def
+prf 17108:17178 <> proof_of_rat_line_through_point_angle_positive_impl_partial_solve_wit_3
+R17182:17243 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_partial_solve_wit_3 def
+prf 17271:17341 <> proof_of_rat_line_through_point_angle_positive_impl_partial_solve_wit_4
+R17345:17406 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_partial_solve_wit_4 def
+prf 17434:17504 <> proof_of_rat_line_through_point_angle_positive_impl_partial_solve_wit_5
+R17508:17569 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_partial_solve_wit_5 def
+prf 17597:17667 <> proof_of_rat_line_through_point_angle_positive_impl_partial_solve_wit_6
+R17671:17732 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_partial_solve_wit_6 def
+prf 17760:17830 <> proof_of_rat_line_through_point_angle_positive_impl_partial_solve_wit_7
+R17834:17895 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_partial_solve_wit_7 def
+prf 17923:17993 <> proof_of_rat_line_through_point_angle_positive_impl_partial_solve_wit_8
+R17997:18058 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_partial_solve_wit_8 def
+prf 18086:18156 <> proof_of_rat_line_through_point_angle_positive_impl_partial_solve_wit_9
+R18160:18221 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_partial_solve_wit_9 def
+prf 18249:18320 <> proof_of_rat_line_through_point_angle_positive_impl_partial_solve_wit_10
+R18324:18386 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_partial_solve_wit_10 def
+prf 18414:18485 <> proof_of_rat_line_through_point_angle_positive_impl_partial_solve_wit_11
+R18489:18551 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_partial_solve_wit_11 def
+prf 18579:18650 <> proof_of_rat_line_through_point_angle_positive_impl_partial_solve_wit_12
+R18654:18716 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_positive_impl_partial_solve_wit_12 def
+prf 18744:18808 <> proof_of_rat_line_through_point_angle_negative_impl_safety_wit_13
+R18812:18867 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_safety_wit_13 def
+prf 18895:18959 <> proof_of_rat_line_through_point_angle_negative_impl_safety_wit_14
+R18963:19018 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_safety_wit_14 def
+prf 19046:19110 <> proof_of_rat_line_through_point_angle_negative_impl_safety_wit_15
+R19114:19169 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_safety_wit_15 def
+prf 19197:19261 <> proof_of_rat_line_through_point_angle_negative_impl_safety_wit_16
+R19265:19320 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_safety_wit_16 def
+prf 19348:19412 <> proof_of_rat_line_through_point_angle_negative_impl_safety_wit_17
+R19416:19471 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_safety_wit_17 def
+prf 19499:19563 <> proof_of_rat_line_through_point_angle_negative_impl_safety_wit_18
+R19567:19622 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_safety_wit_18 def
+prf 19650:19714 <> proof_of_rat_line_through_point_angle_negative_impl_safety_wit_31
+R19718:19773 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_safety_wit_31 def
+prf 19801:19865 <> proof_of_rat_line_through_point_angle_negative_impl_safety_wit_32
+R19869:19924 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_safety_wit_32 def
+prf 19952:20016 <> proof_of_rat_line_through_point_angle_negative_impl_safety_wit_33
+R20020:20075 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_safety_wit_33 def
+prf 20103:20167 <> proof_of_rat_line_through_point_angle_negative_impl_safety_wit_34
+R20171:20226 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_safety_wit_34 def
+prf 20254:20318 <> proof_of_rat_line_through_point_angle_negative_impl_safety_wit_35
+R20322:20377 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_safety_wit_35 def
+prf 20405:20469 <> proof_of_rat_line_through_point_angle_negative_impl_safety_wit_36
+R20473:20528 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_safety_wit_36 def
+prf 20556:20626 <> proof_of_rat_line_through_point_angle_negative_impl_partial_solve_wit_1
+R20630:20691 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_partial_solve_wit_1 def
+prf 20719:20789 <> proof_of_rat_line_through_point_angle_negative_impl_partial_solve_wit_2
+R20793:20854 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_partial_solve_wit_2 def
+prf 20882:20952 <> proof_of_rat_line_through_point_angle_negative_impl_partial_solve_wit_3
+R20956:21017 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_partial_solve_wit_3 def
+prf 21045:21115 <> proof_of_rat_line_through_point_angle_negative_impl_partial_solve_wit_4
+R21119:21180 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_partial_solve_wit_4 def
+prf 21208:21278 <> proof_of_rat_line_through_point_angle_negative_impl_partial_solve_wit_5
+R21282:21343 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_partial_solve_wit_5 def
+prf 21371:21441 <> proof_of_rat_line_through_point_angle_negative_impl_partial_solve_wit_6
+R21445:21506 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_partial_solve_wit_6 def
+prf 21534:21604 <> proof_of_rat_line_through_point_angle_negative_impl_partial_solve_wit_7
+R21608:21669 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_partial_solve_wit_7 def
+prf 21697:21767 <> proof_of_rat_line_through_point_angle_negative_impl_partial_solve_wit_8
+R21771:21832 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_partial_solve_wit_8 def
+prf 21860:21930 <> proof_of_rat_line_through_point_angle_negative_impl_partial_solve_wit_9
+R21934:21995 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_partial_solve_wit_9 def
+prf 22023:22094 <> proof_of_rat_line_through_point_angle_negative_impl_partial_solve_wit_10
+R22098:22160 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_partial_solve_wit_10 def
+prf 22188:22259 <> proof_of_rat_line_through_point_angle_negative_impl_partial_solve_wit_11
+R22263:22325 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_partial_solve_wit_11 def
+prf 22353:22424 <> proof_of_rat_line_through_point_angle_negative_impl_partial_solve_wit_12
+R22428:22490 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.line_goal <> rat_line_through_point_angle_negative_impl_partial_solve_wit_12 def
