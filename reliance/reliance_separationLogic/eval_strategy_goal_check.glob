@@ -1,8 +1,0 @@
-DIGEST 123b9b1f72eaeebed0945d91e425208c
-FSimpleC.EE.QCP_demos_LLM.eval_strategy_goal_check
-R45:62 SimpleC.EE.QCP_demos_LLM.eval_strategy_goal <> <> lib
-R64:82 SimpleC.EE.QCP_demos_LLM.eval_strategy_proof <> <> lib
-R121:141 SimpleC.EE.QCP_demos_LLM.eval_strategy_goal eval_Strategy_Correct <> mod
-mod 93:117 <> eval_Strategy_Correctness
-R154:172 SimpleC.EE.QCP_demos_LLM.eval_strategy_proof <> <> modtype
-R179:203 SimpleC.EE.QCP_demos_LLM.eval_strategy_goal_check eval_Strategy_Correctness <> mod

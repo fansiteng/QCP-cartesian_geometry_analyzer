@@ -1,0 +1,21 @@
+# Coq / Rocq build artifacts
+*.vo
+*.voc
+*.vok
+*.vos
+*.glob
+*.aux
+*.lia.cache
+*.nia.cache
+
+# Generated make metadata
+.Makefile.coq.d
+Makefile.coq.conf
+
+# Temporary scratch files
+.tmp/
+**/.tmp/
+
+# Local rebuild logs
+make-rebuild*.log
+make-rebuild*.pid

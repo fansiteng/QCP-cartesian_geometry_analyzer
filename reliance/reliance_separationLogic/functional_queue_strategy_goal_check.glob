@@ -1,8 +1,0 @@
-DIGEST 2ccae2a30bd748ae6843227bddefd0c5
-FSimpleC.EE.QCP_demos_LLM.functional_queue_strategy_goal_check
-R45:74 SimpleC.EE.QCP_demos_LLM.functional_queue_strategy_goal <> <> lib
-R76:106 SimpleC.EE.QCP_demos_LLM.functional_queue_strategy_proof <> <> lib
-R157:189 SimpleC.EE.QCP_demos_LLM.functional_queue_strategy_goal functional_queue_Strategy_Correct <> mod
-mod 117:153 <> functional_queue_Strategy_Correctness
-R202:232 SimpleC.EE.QCP_demos_LLM.functional_queue_strategy_proof <> <> modtype
-R239:275 SimpleC.EE.QCP_demos_LLM.functional_queue_strategy_goal_check functional_queue_Strategy_Correctness <> mod

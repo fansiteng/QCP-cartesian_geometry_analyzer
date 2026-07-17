@@ -1,8 +1,0 @@
-DIGEST c77865261fbcef0027962ba8a99ec1e4
-FSimpleC.EE.QCP_demos_LLM.avl_strategy_goal_check
-R45:61 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal <> <> lib
-R63:80 SimpleC.EE.QCP_demos_LLM.avl_strategy_proof <> <> lib
-R118:137 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal avl_Strategy_Correct <> mod
-mod 91:114 <> avl_Strategy_Correctness
-R150:167 SimpleC.EE.QCP_demos_LLM.avl_strategy_proof <> <> modtype
-R174:197 SimpleC.EE.QCP_demos_LLM.avl_strategy_goal_check avl_Strategy_Correctness <> mod

@@ -1,8 +1,0 @@
-DIGEST 1cf59d5ac2734a032d548221c8305970
-FSimpleC.EE.QCP_demos_LLM.bst_fp_strategy_goal_check
-R45:64 SimpleC.EE.QCP_demos_LLM.bst_fp_strategy_goal <> <> lib
-R66:86 SimpleC.EE.QCP_demos_LLM.bst_fp_strategy_proof <> <> lib
-R127:149 SimpleC.EE.QCP_demos_LLM.bst_fp_strategy_goal bst_fp_Strategy_Correct <> mod
-mod 97:123 <> bst_fp_Strategy_Correctness
-R162:182 SimpleC.EE.QCP_demos_LLM.bst_fp_strategy_proof <> <> modtype
-R189:215 SimpleC.EE.QCP_demos_LLM.bst_fp_strategy_goal_check bst_fp_Strategy_Correctness <> mod

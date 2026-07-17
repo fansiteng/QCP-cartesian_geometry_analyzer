@@ -1,8 +1,0 @@
-DIGEST a0276db4a0e8eed2e99b57e6ca18ae03
-FSimpleC.EE.QCP_demos_LLM.ptr_array2_strategy_goal_check
-R45:68 SimpleC.EE.QCP_demos_LLM.ptr_array2_strategy_goal <> <> lib
-R70:94 SimpleC.EE.QCP_demos_LLM.ptr_array2_strategy_proof <> <> lib
-R139:165 SimpleC.EE.QCP_demos_LLM.ptr_array2_strategy_goal ptr_array2_Strategy_Correct <> mod
-mod 105:135 <> ptr_array2_Strategy_Correctness
-R178:202 SimpleC.EE.QCP_demos_LLM.ptr_array2_strategy_proof <> <> modtype
-R209:239 SimpleC.EE.QCP_demos_LLM.ptr_array2_strategy_goal_check ptr_array2_Strategy_Correctness <> mod

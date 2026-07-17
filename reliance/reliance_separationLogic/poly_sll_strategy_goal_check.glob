@@ -1,8 +1,0 @@
-DIGEST a34b7d9a0d3907864880297a252f3cff
-FSimpleC.EE.QCP_demos_LLM.poly_sll_strategy_goal_check
-R45:66 SimpleC.EE.QCP_demos_LLM.poly_sll_strategy_goal <> <> lib
-R68:90 SimpleC.EE.QCP_demos_LLM.poly_sll_strategy_proof <> <> lib
-R133:157 SimpleC.EE.QCP_demos_LLM.poly_sll_strategy_goal poly_sll_Strategy_Correct <> mod
-mod 101:129 <> poly_sll_Strategy_Correctness
-R170:192 SimpleC.EE.QCP_demos_LLM.poly_sll_strategy_proof <> <> modtype
-R199:227 SimpleC.EE.QCP_demos_LLM.poly_sll_strategy_goal_check poly_sll_Strategy_Correctness <> mod

@@ -1,8 +1,0 @@
-DIGEST 117c5a7d480b6dd534a3024f309cd3b6
-FSimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suite_strategy_goal_check
-R73:96 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suite_strategy_goal <> <> lib
-R98:122 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suite_strategy_proof <> <> lib
-R157:173 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suite_strategy_goal _Strategy_Correct <> mod
-mod 133:153 <> _Strategy_Correctness
-R186:210 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suite_strategy_proof <> <> modtype
-R217:237 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suite_strategy_goal_check _Strategy_Correctness <> mod

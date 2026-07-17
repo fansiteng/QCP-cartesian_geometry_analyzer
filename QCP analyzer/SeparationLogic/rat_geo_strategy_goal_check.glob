@@ -1,8 +1,0 @@
-DIGEST 8b4d6f17b24ae3e9149920ddfe72c232
-FSimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_geo_strategy_goal_check
-R73:93 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_geo_strategy_goal <> <> lib
-R95:116 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_geo_strategy_proof <> <> lib
-R158:181 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_geo_strategy_goal rat_geo_Strategy_Correct <> mod
-mod 127:154 <> rat_geo_Strategy_Correctness
-R194:215 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_geo_strategy_proof <> <> modtype
-R222:249 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_geo_strategy_goal_check rat_geo_Strategy_Correctness <> mod
