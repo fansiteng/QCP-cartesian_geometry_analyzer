@@ -62,8 +62,35 @@ Ltac subst_line_intersection_aliases :=
       first [ is_var x; subst x | is_var y; subst y ]
   end.
 
+Ltac normalize_line_intersection_degrees :=
+  repeat match goal with
+  | |- context [?n + ?n - 1] =>
+      replace (n + n - 1) with (2 * n - 1) by lia
+  | |- context [2 * ?n - 1 + (2 * ?m - 1) - 1] =>
+      replace (2 * n - 1 + (2 * m - 1) - 1) with (2 * n + 2 * m - 3) by lia
+  | |- context [2 * ?m - 1 + (2 * ?m - 1) - 1] =>
+      replace (2 * m - 1 + (2 * m - 1) - 1) with (4 * m - 3) by lia
+  | |- context [2 * (2 * ?m - 1) - 1] =>
+      replace (2 * (2 * m - 1) - 1) with (4 * m - 3) by lia
+  | |- context [2 * ?n + 2 * ?m - 3 + (4 * ?m - 3) - 1] =>
+      replace (2 * n + 2 * m - 3 + (4 * m - 3) - 1) with (2 * n + 6 * m - 7) by lia
+  | |- context [4 * ?m - 3 + (2 * ?n + 2 * ?m - 3) - 1] =>
+      replace (4 * m - 3 + (2 * n + 2 * m - 3) - 1) with (2 * n + 6 * m - 7) by lia
+  end.
 Ltac solve_line_intersection_store_goal :=
+  unfold line_intersection_init_frame_Z,
+    line_intersection_xpre_frame_Z,
+    line_intersection_xpre_rest_frame_Z,
+    line_intersection_ypre_frame_Z,
+    line_intersection_xdiv_frame_Z,
+    line_intersection_ydiv_frame_Z,
+    line_intersection_before_xdiv_Z,
+    line_intersection_before_ydiv_Z,
+    line_intersection_result_frame_Z;
+  unfold poly_frac_sub_call_frame_Z,
+    poly_frac_div_call_frame_Z;
   unfold poly_arith_model.rat_line_store_Z;
+  normalize_line_intersection_degrees;
   sepcon_assoc_change;
   repeat cancel.
 
@@ -80,7 +107,7 @@ Proof.
   intros _.
   red.
   intros.
-  subst tmp_mul2 l1_B l2_A.
+  subst_line_intersection_aliases.
   split_pure_spatial.
   - solve_line_intersection_store_goal.
   - entailer!; try assumption; try lia.
@@ -93,7 +120,7 @@ Proof.
   intros _.
   red.
   intros.
-  subst tmp_det sub_tmp1 sub_tmp2.
+  subst_line_intersection_aliases.
   split_pure_spatial.
   - solve_line_intersection_store_goal.
   - entailer!; try assumption; try lia.
@@ -106,7 +133,7 @@ Proof.
   intros _.
   red.
   intros.
-  subst out_x.
+  subst_line_intersection_aliases.
   split_pure_spatial.
   - solve_line_intersection_store_goal.
   - entailer!; try assumption; try lia.
@@ -119,7 +146,7 @@ Proof.
   intros _.
   red.
   intros.
-  subst out_y.
+  subst_line_intersection_aliases.
   split_pure_spatial.
   - solve_line_intersection_store_goal.
   - entailer!; try assumption; try lia.

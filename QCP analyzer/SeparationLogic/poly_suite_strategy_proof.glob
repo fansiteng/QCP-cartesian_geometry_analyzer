@@ -1,0 +1,10 @@
+DIGEST 4195b7343a63a9dd4e048cd386ee52bf
+FSimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suite_strategy_proof
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:92 Coq.Lists.List <> <> lib
+R110:127 Coq.Strings.String <> <> lib
+R145:163 Coq.micromega.Psatz <> <> lib
+R197:211 SimpleC.SL.SeparationLogic <> <> lib
+R287:310 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suite_strategy_goal <> <> lib
+R320:332 SimpleC.SL.SeparationLogic naive_C_Rules <> mod

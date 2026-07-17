@@ -1,0 +1,18 @@
+﻿{
+  "security.workspace.trust.untrustedFiles": "open",
+  "files.autoSave": "afterDelay",
+
+  "qide.lspBinPath": "D:/QualifiedCProgramming-main/QualifiedCProgramming-main/win-binary/lsp.exe",
+  "qide.lspArg": [
+    "--user-assertion",
+    "--input-file", "${file}",
+    "-I", "${workspaceFolder}/reliance/reliance-主程序",
+    "-I", "${workspaceFolder}/QCP analyzer/cartesian_geometry_analyzer-主程序"
+  ],
+  "qide.lspTrace": "verbose",
+  "qide.trace": true,
+
+  "coqtop.binPath": "D:/Coq-Platform~8.20~2025.01/bin",
+  "vscoq.path": "D:/Coq-Platform~8.20~2025.01/bin/vscoqtop.exe",
+  "vscoq.args": []
+}

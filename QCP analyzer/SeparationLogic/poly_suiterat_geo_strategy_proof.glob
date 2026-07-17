@@ -1,0 +1,36 @@
+DIGEST 776c843afd3b4d050f2689215851c448
+FSimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_proof
+R15:31 Coq.ZArith.ZArith <> <> lib
+R49:61 Coq.Bool.Bool <> <> lib
+R79:92 Coq.Lists.List <> <> lib
+R110:127 Coq.Strings.String <> <> lib
+R145:163 Coq.micromega.Psatz <> <> lib
+R197:211 SimpleC.SL.SeparationLogic <> <> lib
+R287:317 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal <> <> lib
+R327:339 SimpleC.SL.SeparationLogic naive_C_Rules <> mod
+prf 422:450 <> rat_geo_strategy3_correctness
+R454:470 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal <> rat_geo_strategy3 def
+prf 513:541 <> rat_geo_strategy4_correctness
+R545:561 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal <> rat_geo_strategy4 def
+prf 604:632 <> rat_geo_strategy7_correctness
+R636:652 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal <> rat_geo_strategy7 def
+prf 695:723 <> rat_geo_strategy8_correctness
+R727:743 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal <> rat_geo_strategy8 def
+prf 786:815 <> rat_geo_strategy11_correctness
+R819:836 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal <> rat_geo_strategy11 def
+prf 879:908 <> rat_geo_strategy12_correctness
+R912:929 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal <> rat_geo_strategy12 def
+prf 972:1001 <> rat_geo_strategy13_correctness
+R1005:1022 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal <> rat_geo_strategy13 def
+prf 1065:1093 <> rat_geo_strategy1_correctness
+R1097:1113 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal <> rat_geo_strategy1 def
+prf 1156:1184 <> rat_geo_strategy2_correctness
+R1188:1204 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal <> rat_geo_strategy2 def
+prf 1247:1275 <> rat_geo_strategy5_correctness
+R1279:1295 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal <> rat_geo_strategy5 def
+prf 1338:1366 <> rat_geo_strategy6_correctness
+R1370:1386 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal <> rat_geo_strategy6 def
+prf 1429:1457 <> rat_geo_strategy9_correctness
+R1461:1477 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal <> rat_geo_strategy9 def
+prf 1520:1549 <> rat_geo_strategy10_correctness
+R1553:1570 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal <> rat_geo_strategy10 def

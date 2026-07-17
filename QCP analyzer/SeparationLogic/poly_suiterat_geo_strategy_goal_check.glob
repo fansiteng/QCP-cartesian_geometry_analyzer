@@ -1,0 +1,8 @@
+DIGEST 006832a68c6e4fbb1077059af3be9a4f
+FSimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal_check
+R73:103 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal <> <> lib
+R105:136 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_proof <> <> lib
+R178:201 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal rat_geo_Strategy_Correct <> mod
+mod 147:174 <> rat_geo_Strategy_Correctness
+R214:245 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_proof <> <> modtype
+R252:279 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_suiterat_geo_strategy_goal_check rat_geo_Strategy_Correctness <> mod

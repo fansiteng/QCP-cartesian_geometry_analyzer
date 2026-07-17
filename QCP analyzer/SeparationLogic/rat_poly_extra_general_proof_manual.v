@@ -137,7 +137,20 @@ Proof.
   unfold rat_poly_pad_pair_entail_wit_4.
   left; intros.
   apply _derivable1_andp_intros.
-  - rat_poly_extra_solve_pure.
+  - apply derivable1s_coq_prop_r.
+    subst.
+    unfold rat_poly_pad_pair_spec_R.
+    destruct PreH1 as [_ [_ Hpad_sem]].
+    split; [reflexivity |].
+    split; [reflexivity |].
+    split; [reflexivity |].
+    split; [reflexivity |].
+    intro x.
+    specialize (Hpad_sem x).
+    destruct Hpad_sem as [Hrhs_num Hrhs_den].
+    split; [apply poly_eval_R_poly_pad_Z |].
+    split; [apply poly_eval_R_poly_pad_Z |].
+    split; [exact Hrhs_num | exact Hrhs_den].
   - subst.
     rat_poly_extra_unfold_store.
     rat_poly_extra_unfold.

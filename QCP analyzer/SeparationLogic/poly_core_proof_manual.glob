@@ -156,8 +156,8 @@ R3818:3827 Coq.ZArith.BinInt Z sub_diag thm
 R3818:3827 Coq.ZArith.BinInt Z sub_diag thm
 prf 3878:3920 <> proof_of_poly_add_return_wit_1_split_goal_1
 R3924:3957 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_add_return_wit_1_split_goal_1 def
-R4003:4027 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z_spec_R_correct thm
-R4003:4027 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z_spec_R_correct thm
+R4003:4027 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z_spec_R_correct thm
+R4003:4027 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z_spec_R_correct thm
 prf 4049:4097 <> proof_of_poly_add_return_wit_1_split_goal_spatial
 R4101:4140 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_add_return_wit_1_split_goal_spatial def
 R4181:4183 Coq.Init.Logic <> ::type_scope:x_'='_x not
@@ -167,18 +167,18 @@ R4216:4222 Coq.ZArith.Zcomplements <> Zlength def
 R4226:4228 Coq.Init.Logic <> ::type_scope:x_'='_x not
 R4216:4222 Coq.ZArith.Zcomplements <> Zlength def
 R4273:4275 Coq.Init.Logic <> ::type_scope:x_'='_x not
-R4276:4285 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z def
+R4276:4285 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z def
 R4273:4275 Coq.Init.Logic <> ::type_scope:x_'='_x not
-R4276:4285 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z def
+R4276:4285 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z def
 R4310:4314 Coq.Init.Logic <> proj2 thm
 R4317:4327 ListLib.General.Length <> list_eq_ext thm
 R4310:4314 Coq.Init.Logic <> proj2 thm
 R4317:4327 ListLib.General.Length <> list_eq_ext thm
-R4363:4380 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z_Zlength thm
-R4363:4380 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z_Zlength thm
-R4363:4380 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z_Zlength thm
-R4504:4518 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z_Znth thm
-R4504:4518 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z_Znth thm
+R4363:4380 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z_Zlength thm
+R4363:4380 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z_Zlength thm
+R4363:4380 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z_Zlength thm
+R4504:4518 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z_Znth thm
+R4504:4518 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z_Znth thm
 R4543:4562 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_to_full thm
 R4573:4579 Coq.ZArith.Zcomplements <> Zlength def
 R4543:4562 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_to_full thm
@@ -205,18 +205,18 @@ R4963:4986 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray undef_seg_empty thm
 R4963:4986 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray undef_seg_empty thm
 R4963:4986 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray undef_seg_empty thm
 R5022:5024 Coq.Init.Logic <> ::type_scope:x_'='_x not
-R5025:5034 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z def
+R5025:5034 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z def
 R5022:5024 Coq.Init.Logic <> ::type_scope:x_'='_x not
-R5025:5034 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z def
+R5025:5034 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z def
 R5063:5067 Coq.Init.Logic <> proj2 thm
 R5070:5080 ListLib.General.Length <> list_eq_ext thm
 R5063:5067 Coq.Init.Logic <> proj2 thm
 R5070:5080 ListLib.General.Length <> list_eq_ext thm
-R5120:5137 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z_Zlength thm
-R5120:5137 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z_Zlength thm
-R5120:5137 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z_Zlength thm
-R5273:5287 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z_Znth thm
-R5273:5287 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z_Znth thm
+R5120:5137 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z_Zlength thm
+R5120:5137 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z_Zlength thm
+R5120:5137 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z_Zlength thm
+R5273:5287 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z_Znth thm
+R5273:5287 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z_Znth thm
 R5316:5335 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_to_full thm
 R5316:5335 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_to_full thm
 R5374:5376 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
@@ -231,8 +231,8 @@ R5485:5497 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full def
 R5485:5497 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full def
 R5528:5540 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full def
 R5528:5540 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full def
-R5603:5627 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z_spec_R_correct thm
-R5603:5627 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_add_Z_spec_R_correct thm
+R5603:5627 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z_spec_R_correct thm
+R5603:5627 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_add_Z_spec_R_correct thm
 prf 5651:5693 <> proof_of_poly_sub_safety_wit_2_split_goal_1
 R5697:5730 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_sub_safety_wit_2_split_goal_1 def
 prf 5832:5874 <> proof_of_poly_sub_safety_wit_2_split_goal_2
@@ -365,8 +365,8 @@ R8508:8517 Coq.ZArith.BinInt Z sub_diag thm
 R8508:8517 Coq.ZArith.BinInt Z sub_diag thm
 prf 8568:8610 <> proof_of_poly_sub_return_wit_1_split_goal_1
 R8614:8647 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_sub_return_wit_1_split_goal_1 def
-R8693:8717 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z_spec_R_correct thm
-R8693:8717 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z_spec_R_correct thm
+R8693:8717 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z_spec_R_correct thm
+R8693:8717 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z_spec_R_correct thm
 prf 8739:8787 <> proof_of_poly_sub_return_wit_1_split_goal_spatial
 R8791:8830 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_sub_return_wit_1_split_goal_spatial def
 R8871:8873 Coq.Init.Logic <> ::type_scope:x_'='_x not
@@ -376,18 +376,18 @@ R8906:8912 Coq.ZArith.Zcomplements <> Zlength def
 R8916:8918 Coq.Init.Logic <> ::type_scope:x_'='_x not
 R8906:8912 Coq.ZArith.Zcomplements <> Zlength def
 R8963:8965 Coq.Init.Logic <> ::type_scope:x_'='_x not
-R8966:8975 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z def
+R8966:8975 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z def
 R8963:8965 Coq.Init.Logic <> ::type_scope:x_'='_x not
-R8966:8975 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z def
+R8966:8975 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z def
 R9000:9004 Coq.Init.Logic <> proj2 thm
 R9007:9017 ListLib.General.Length <> list_eq_ext thm
 R9000:9004 Coq.Init.Logic <> proj2 thm
 R9007:9017 ListLib.General.Length <> list_eq_ext thm
-R9053:9070 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z_Zlength thm
-R9053:9070 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z_Zlength thm
-R9053:9070 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z_Zlength thm
-R9194:9208 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z_Znth thm
-R9194:9208 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z_Znth thm
+R9053:9070 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z_Zlength thm
+R9053:9070 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z_Zlength thm
+R9053:9070 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z_Zlength thm
+R9194:9208 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z_Znth thm
+R9194:9208 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z_Znth thm
 R9233:9252 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_to_full thm
 R9263:9269 Coq.ZArith.Zcomplements <> Zlength def
 R9233:9252 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_to_full thm
@@ -414,18 +414,18 @@ R9653:9676 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray undef_seg_empty thm
 R9653:9676 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray undef_seg_empty thm
 R9653:9676 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray undef_seg_empty thm
 R9712:9714 Coq.Init.Logic <> ::type_scope:x_'='_x not
-R9715:9724 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z def
+R9715:9724 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z def
 R9712:9714 Coq.Init.Logic <> ::type_scope:x_'='_x not
-R9715:9724 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z def
+R9715:9724 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z def
 R9753:9757 Coq.Init.Logic <> proj2 thm
 R9760:9770 ListLib.General.Length <> list_eq_ext thm
 R9753:9757 Coq.Init.Logic <> proj2 thm
 R9760:9770 ListLib.General.Length <> list_eq_ext thm
-R9810:9827 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z_Zlength thm
-R9810:9827 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z_Zlength thm
-R9810:9827 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z_Zlength thm
-R9963:9977 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z_Znth thm
-R9963:9977 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z_Znth thm
+R9810:9827 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z_Zlength thm
+R9810:9827 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z_Zlength thm
+R9810:9827 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z_Zlength thm
+R9963:9977 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z_Znth thm
+R9963:9977 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z_Znth thm
 R10006:10025 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_to_full thm
 R10006:10025 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_to_full thm
 R10064:10066 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
@@ -440,8 +440,8 @@ R10175:10187 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full def
 R10175:10187 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full def
 R10218:10230 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full def
 R10218:10230 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full def
-R10293:10317 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z_spec_R_correct thm
-R10293:10317 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_sub_Z_spec_R_correct thm
+R10293:10317 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z_spec_R_correct thm
+R10293:10317 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_sub_Z_spec_R_correct thm
 prf 10341:10384 <> proof_of_poly_mul_safety_wit_10_split_goal_1
 R10388:10422 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_mul_safety_wit_10_split_goal_1 def
 prf 10527:10570 <> proof_of_poly_mul_safety_wit_10_split_goal_2
@@ -471,13 +471,13 @@ R11852:11855 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
 R11844:11846 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
 prf 11886:11928 <> proof_of_poly_mul_entail_wit_2_split_goal_1
 R11932:11965 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_mul_entail_wit_2_split_goal_1 def
-R12030:12039 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> zeros_snoc thm
-R12030:12039 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> zeros_snoc thm
+R12030:12039 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> zeros_snoc thm
+R12030:12039 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> zeros_snoc thm
 prf 12061:12090 <> proof_of_poly_mul_entail_wit_2
 R12094:12114 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_mul_entail_wit_2 def
-R12160:12169 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> zeros_snoc thm
-R12160:12169 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> zeros_snoc thm
-R12160:12169 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> zeros_snoc thm
+R12160:12169 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> zeros_snoc thm
+R12160:12169 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> zeros_snoc thm
+R12160:12169 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> zeros_snoc thm
 prf 12204:12246 <> proof_of_poly_mul_entail_wit_3_split_goal_1
 R12250:12283 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_mul_entail_wit_3_split_goal_1 def
 prf 12320:12368 <> proof_of_poly_mul_entail_wit_3_split_goal_spatial
@@ -508,10 +508,10 @@ R12555:12561 Coq.ZArith.Zcomplements <> Zlength def
 R12567:12567 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
 R12581:12584 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
 R12573:12575 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
-R12611:12623 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> zeros_Zlength thm
-R12611:12623 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> zeros_Zlength thm
-R12611:12623 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> zeros_Zlength thm
-R12611:12623 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> zeros_Zlength thm
+R12611:12623 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> zeros_Zlength thm
+R12611:12623 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> zeros_Zlength thm
+R12611:12623 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> zeros_Zlength thm
+R12611:12623 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> zeros_Zlength thm
 R12675:12694 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_to_full thm
 R12705:12711 Coq.ZArith.Zcomplements <> Zlength def
 R12675:12694 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_to_full thm
@@ -532,12 +532,12 @@ R12786:12792 Coq.ZArith.Zcomplements <> Zlength def
 R12807:12807 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
 R12821:12824 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
 R12813:12815 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
-R12881:12900 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_prefix_zero thm
-R12881:12900 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_prefix_zero thm
-R12881:12900 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_prefix_zero thm
-R12927:12947 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_result_len_exact thm
-R12927:12947 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_result_len_exact thm
-R12927:12947 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_result_len_exact thm
+R12881:12900 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_prefix_zero thm
+R12881:12900 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_prefix_zero thm
+R12881:12900 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_prefix_zero thm
+R12927:12947 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_result_len_exact thm
+R12927:12947 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_result_len_exact thm
+R12927:12947 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_result_len_exact thm
 prf 13003:13032 <> proof_of_poly_mul_entail_wit_3
 R13036:13056 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_mul_entail_wit_3 def
 R13105:13107 Coq.Init.Logic <> ::type_scope:x_'='_x not
@@ -578,10 +578,10 @@ R13274:13280 Coq.ZArith.Zcomplements <> Zlength def
 R13286:13286 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
 R13300:13303 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
 R13292:13294 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
-R13330:13342 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> zeros_Zlength thm
-R13330:13342 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> zeros_Zlength thm
-R13330:13342 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> zeros_Zlength thm
-R13330:13342 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> zeros_Zlength thm
+R13330:13342 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> zeros_Zlength thm
+R13330:13342 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> zeros_Zlength thm
+R13330:13342 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> zeros_Zlength thm
+R13330:13342 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> zeros_Zlength thm
 R13394:13413 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_to_full thm
 R13424:13430 Coq.ZArith.Zcomplements <> Zlength def
 R13394:13413 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray seg_to_full thm
@@ -602,56 +602,56 @@ R13505:13511 Coq.ZArith.Zcomplements <> Zlength def
 R13526:13526 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
 R13540:13543 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
 R13532:13534 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
-R13600:13619 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_prefix_zero thm
-R13600:13619 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_prefix_zero thm
-R13600:13619 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_prefix_zero thm
-R13646:13666 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_result_len_exact thm
-R13646:13666 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_result_len_exact thm
-R13646:13666 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_result_len_exact thm
+R13600:13619 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_prefix_zero thm
+R13600:13619 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_prefix_zero thm
+R13600:13619 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_prefix_zero thm
+R13646:13666 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_result_len_exact thm
+R13646:13666 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_result_len_exact thm
+R13646:13666 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_result_len_exact thm
 prf 13725:13767 <> proof_of_poly_mul_entail_wit_4_split_goal_1
 R13771:13804 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_mul_entail_wit_4_split_goal_1 def
 prf 13841:13883 <> proof_of_poly_mul_entail_wit_4_split_goal_2
 R13887:13920 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_mul_entail_wit_4_split_goal_2 def
 prf 13957:13986 <> proof_of_poly_mul_entail_wit_4
 R13990:14010 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_mul_entail_wit_4 def
-R14054:14078 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_cell_prefix_zero thm
-R14054:14078 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_cell_prefix_zero thm
-R14054:14078 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_cell_prefix_zero thm
+R14054:14078 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_cell_prefix_zero thm
+R14054:14078 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_cell_prefix_zero thm
+R14054:14078 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_cell_prefix_zero thm
 prf 14122:14164 <> proof_of_poly_mul_entail_wit_5_split_goal_1
 R14168:14201 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_mul_entail_wit_5_split_goal_1 def
-R14266:14290 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_cell_prefix_step thm
-R14266:14290 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_cell_prefix_step thm
+R14266:14290 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_cell_prefix_step thm
+R14266:14290 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_cell_prefix_step thm
 prf 14310:14339 <> proof_of_poly_mul_entail_wit_5
 R14343:14363 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_mul_entail_wit_5 def
-R14410:14434 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_cell_prefix_step thm
-R14410:14434 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_cell_prefix_step thm
-R14410:14434 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_cell_prefix_step thm
+R14410:14434 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_cell_prefix_step thm
+R14410:14434 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_cell_prefix_step thm
+R14410:14434 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_cell_prefix_step thm
 prf 14480:14522 <> proof_of_poly_mul_entail_wit_6_split_goal_1
 R14526:14559 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_mul_entail_wit_6_split_goal_1 def
 prf 14596:14625 <> proof_of_poly_mul_entail_wit_6
 R14629:14649 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_mul_entail_wit_6 def
 R14698:14700 Coq.Init.Logic <> ::type_scope:x_'='_x not
 R14698:14700 Coq.Init.Logic <> ::type_scope:x_'='_x not
-R14758:14786 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_cell_prefix_complete thm
-R14758:14786 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_cell_prefix_complete thm
-R14758:14786 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_cell_prefix_complete thm
+R14758:14786 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_cell_prefix_complete thm
+R14758:14786 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_cell_prefix_complete thm
+R14758:14786 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_cell_prefix_complete thm
 prf 15088:15130 <> proof_of_poly_mul_return_wit_1_split_goal_1
 R15134:15167 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_mul_return_wit_1_split_goal_1 def
-R15220:15244 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_Z_spec_R_correct thm
-R15220:15244 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_Z_spec_R_correct thm
+R15220:15244 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_Z_spec_R_correct thm
+R15220:15244 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_Z_spec_R_correct thm
 prf 15264:15306 <> proof_of_poly_mul_return_wit_1_split_goal_2
 R15310:15343 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_mul_return_wit_1_split_goal_2 def
 R15404:15406 Coq.Init.Logic <> ::type_scope:x_'='_x not
 R15404:15406 Coq.Init.Logic <> ::type_scope:x_'='_x not
-R15442:15451 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_Z def
+R15442:15451 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_Z def
 prf 15498:15527 <> proof_of_poly_mul_return_wit_1
 R15531:15551 SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_goal <> poly_mul_return_wit_1 def
 R15624:15626 Coq.Init.Logic <> ::type_scope:x_'='_x not
 R15624:15626 Coq.Init.Logic <> ::type_scope:x_'='_x not
-R15666:15675 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_Z def
+R15666:15675 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_Z def
 R15709:15721 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full def
 R15709:15721 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full def
 R15752:15764 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full def
 R15752:15764 SimpleC.SL.SeparationLogic naive_C_Rules.IntArray full def
-R15827:15851 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_Z_spec_R_correct thm
-R15827:15851 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib <> poly_mul_Z_spec_R_correct thm
+R15827:15851 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_Z_spec_R_correct thm
+R15827:15851 SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_pure <> poly_mul_Z_spec_R_correct thm
