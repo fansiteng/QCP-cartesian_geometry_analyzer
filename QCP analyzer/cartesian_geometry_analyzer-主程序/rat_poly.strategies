@@ -1,0 +1,232 @@
+#include "rat_poly_def.h"
+
+id : 330000
+priority : core(2)
+left : rat_poly_store_undef_Z(?p) at 0
+right : (poly_store_undef_Z(field_addr(p, rat_poly, num)) ||
+         poly_store_undef_Z(field_addr(p, rat_poly, den))) at 1
+action : left_erase(0);
+         left_add(poly_store_undef_Z(field_addr(p, rat_poly, num)));
+         left_add(poly_store_undef_Z(field_addr(p, rat_poly, den)));
+
+id : 3300001
+priority : core(2)
+right : rat_poly_store_undef_Z(?p) at 0
+left : (poly_store_undef_Z(field_addr(p, rat_poly, num)) ||
+        poly_store_undef_Z(field_addr(p, rat_poly, den))) at 1
+action : right_erase(0);
+         right_add(poly_store_undef_Z(field_addr(p, rat_poly, num)));
+         right_add(poly_store_undef_Z(field_addr(p, rat_poly, den)));
+
+id : 330001
+priority : core(2)
+left : rat_poly_store_Z(?p, ?v) at 0
+right : (poly_store_Z(field_addr(p, rat_poly, num), ?x) ||
+         poly_store_Z(field_addr(p, rat_poly, den), ?y)) at 1
+action : left_erase(0);
+         left_add(poly_store_Z(field_addr(p, rat_poly, num), rpv_num(v)));
+         left_add(poly_store_Z(field_addr(p, rat_poly, den), rpv_den(v)));
+
+id : 330002
+priority : core(2)
+right : rat_poly_store_Z(?p, ?v) at 0
+left : (poly_store_Z(field_addr(p, rat_poly, num), ?x) ||
+        poly_store_Z(field_addr(p, rat_poly, den), ?y)) at 1
+action : right_erase(0);
+         right_add(poly_store_Z(field_addr(p, rat_poly, num), rpv_num(v)));
+         right_add(poly_store_Z(field_addr(p, rat_poly, den), rpv_den(v)));
+
+id : 330003
+priority : core(2)
+left : rat_poly_store_undef_Z(?p) at 0
+right : (poly_store_Z(field_addr(p, rat_poly, num), ?x) ||
+         poly_store_Z(field_addr(p, rat_poly, den), ?y)) at 1
+action : left_erase(0);
+         left_add(poly_store_undef_Z(field_addr(p, rat_poly, num)));
+         left_add(poly_store_undef_Z(field_addr(p, rat_poly, den)));
+
+id : 330009
+priority : core(2)
+left : rat_poly_workspace_undef_Z(?ws) at 0
+right : (poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp1)) ||
+         poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp2)) ||
+         poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp3))) at 1
+action : left_erase(0);
+         left_add(poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp1)));
+         left_add(poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp2)));
+         left_add(poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp3)));
+
+id : 3300091
+priority : core(2)
+right : rat_poly_workspace_undef_Z(?ws) at 0
+left : (poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp1)) ||
+        poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp2)) ||
+        poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp3))) at 1
+action : right_erase(0);
+         right_add(poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp1)));
+         right_add(poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp2)));
+         right_add(poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp3)));
+
+id : 330010
+priority : core(2)
+left : rat_poly_workspace_store_Z(?ws, ?v) at 0
+right : (poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp1), ?x) ||
+         poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp2), ?y) ||
+         poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp3))) at 1
+action : left_erase(0);
+         left_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp1), rpw_tmp1(v)));
+         left_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp2), rpw_tmp2(v)));
+         left_add(poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp3)));
+
+id : 330013
+priority : core(2)
+right : rat_poly_workspace_store_Z(?ws, ?v) at 0
+left : (poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp1), ?x) ||
+        poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp2), ?y) ||
+        poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp3))) at 1
+action : right_erase(0);
+         right_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp1), rpw_tmp1(v)));
+         right_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp2), rpw_tmp2(v)));
+         right_add(poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp3)));
+
+id : 330014
+priority : core(2)
+right : rat_poly_workspace_undef_Z(?ws) at 0
+left : rat_poly_workspace_store_Z(?ws, ?v) at 0
+action : right_erase(0);
+         right_exist_add(v);
+         right_add(rat_poly_workspace_store_Z(ws, v));
+
+id : 330015
+priority : core(2)
+left : rat_poly_add_workspace_result_Z(?ws, ?a, ?b) at 0
+right : rat_poly_workspace_store_Z(?ws, ?v) at 0
+action : left_erase(0);
+         left_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp1), poly_mul_val_Z(rpv_num(a), rpv_den(b))));
+         left_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp2), poly_mul_val_Z(rpv_num(b), rpv_den(a))));
+         left_add(poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp3)));
+
+id : 330016
+priority : core(2)
+right : rat_poly_add_workspace_result_Z(?ws, ?a, ?b) at 0
+left : rat_poly_workspace_store_Z(?ws, ?v) at 0
+action : right_erase(0);
+         right_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp1), poly_mul_val_Z(rpv_num(a), rpv_den(b))));
+         right_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp2), poly_mul_val_Z(rpv_num(b), rpv_den(a))));
+         right_add(poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp3)));
+
+id : 330017
+priority : core(2)
+left : rat_poly_sub_workspace_result_Z(?ws, ?a, ?b) at 0
+right : rat_poly_workspace_store_Z(?ws, ?v) at 0
+action : left_erase(0);
+         left_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp1), poly_mul_val_Z(rpv_num(a), rpv_den(b))));
+         left_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp2), poly_mul_val_Z(rpv_num(b), rpv_den(a))));
+         left_add(poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp3)));
+
+id : 330018
+priority : core(2)
+right : rat_poly_sub_workspace_result_Z(?ws, ?a, ?b) at 0
+left : rat_poly_workspace_store_Z(?ws, ?v) at 0
+action : right_erase(0);
+         right_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp1), poly_mul_val_Z(rpv_num(a), rpv_den(b))));
+         right_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp2), poly_mul_val_Z(rpv_num(b), rpv_den(a))));
+         right_add(poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp3)));
+
+id : 330019
+priority : core(2)
+left : rat_poly_eq_workspace_result_Z(?ws, ?a, ?b) at 0
+right : rat_poly_workspace_store_Z(?ws, ?v) at 0
+action : left_erase(0);
+         left_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp1), poly_mul_val_Z(rpv_num(a), rpv_den(b))));
+         left_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp2), poly_mul_val_Z(rpv_num(b), rpv_den(a))));
+         left_add(poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp3)));
+
+id : 3300191
+priority : core(2)
+right : rat_poly_eq_workspace_result_Z(?ws, ?a, ?b) at 0
+left : rat_poly_workspace_store_Z(?ws, ?v) at 0
+action : right_erase(0);
+         right_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp1), poly_mul_val_Z(rpv_num(a), rpv_den(b))));
+         right_add(poly_store_Z(field_addr(ws, rat_poly_binary_workspace, tmp2), poly_mul_val_Z(rpv_num(b), rpv_den(a))));
+         right_add(poly_store_undef_Z(field_addr(ws, rat_poly_binary_workspace, tmp3)));
+
+id : 330020
+priority : core(3)
+left : rat_poly_add_guard_Z(?a, ?b) at 0
+right : (poly_mul_guard_Z(rpv_num(a), rpv_den(b)) ||
+         poly_mul_guard_Z(rpv_num(b), rpv_den(a)) ||
+         poly_add_guard_Z(poly_mul_val_Z(rpv_num(a), rpv_den(b)), poly_mul_val_Z(rpv_num(b), rpv_den(a))) ||
+         poly_mul_guard_Z(rpv_den(a), rpv_den(b))) at 1
+action : left_erase(0);
+         left_add(poly_mul_guard_Z(rpv_num(a), rpv_den(b)));
+         left_add(poly_mul_guard_Z(rpv_num(b), rpv_den(a)));
+         left_add(poly_add_guard_Z(poly_mul_val_Z(rpv_num(a), rpv_den(b)), poly_mul_val_Z(rpv_num(b), rpv_den(a))));
+         left_add(poly_mul_guard_Z(rpv_den(a), rpv_den(b)));
+
+id : 330021
+priority : core(3)
+left : rat_poly_sub_guard_Z(?a, ?b) at 0
+right : (poly_mul_guard_Z(rpv_num(a), rpv_den(b)) ||
+         poly_mul_guard_Z(rpv_num(b), rpv_den(a)) ||
+         poly_sub_guard_Z(poly_mul_val_Z(rpv_num(a), rpv_den(b)), poly_mul_val_Z(rpv_num(b), rpv_den(a))) ||
+         poly_mul_guard_Z(rpv_den(a), rpv_den(b))) at 1
+action : left_erase(0);
+         left_add(poly_mul_guard_Z(rpv_num(a), rpv_den(b)));
+         left_add(poly_mul_guard_Z(rpv_num(b), rpv_den(a)));
+         left_add(poly_sub_guard_Z(poly_mul_val_Z(rpv_num(a), rpv_den(b)), poly_mul_val_Z(rpv_num(b), rpv_den(a))));
+         left_add(poly_mul_guard_Z(rpv_den(a), rpv_den(b)));
+
+id : 330022
+priority : core(3)
+left : rat_poly_mul_guard_Z(?a, ?b) at 0
+right : (poly_mul_guard_Z(rpv_num(a), rpv_num(b)) ||
+         poly_mul_guard_Z(rpv_den(a), rpv_den(b))) at 1
+action : left_erase(0);
+         left_add(poly_mul_guard_Z(rpv_num(a), rpv_num(b)));
+         left_add(poly_mul_guard_Z(rpv_den(a), rpv_den(b)));
+
+id : 330023
+priority : core(3)
+left : rat_poly_div_guard_Z(?a, ?b) at 0
+right : (poly_mul_guard_Z(rpv_num(a), rpv_den(b)) ||
+         poly_mul_guard_Z(rpv_den(a), rpv_num(b))) at 1
+action : left_erase(0);
+         left_add(poly_mul_guard_Z(rpv_num(a), rpv_den(b)));
+         left_add(poly_mul_guard_Z(rpv_den(a), rpv_num(b)));
+
+id : 330024
+priority : core(3)
+left : rat_poly_square_guard_Z(?a) at 0
+right : (poly_square_guard_Z(rpv_num(a)) ||
+         poly_square_guard_Z(rpv_den(a))) at 1
+action : left_erase(0);
+         left_add(poly_square_guard_Z(rpv_num(a)));
+         left_add(poly_square_guard_Z(rpv_den(a)));
+
+id : 330025
+priority : core(3)
+left : rat_poly_neg_guard_Z(?a) at 0
+right : poly_neg_guard_Z(rpv_num(a)) at 1
+action : left_erase(0);
+         left_add(poly_neg_guard_Z(rpv_num(a)));
+
+id : 330026
+priority : core(3)
+left : rat_poly_eq_guard_Z(?a, ?b) at 0
+right : (poly_mul_guard_Z(rpv_num(a), rpv_den(b)) ||
+         poly_mul_guard_Z(rpv_num(b), rpv_den(a))) at 1
+action : left_erase(0);
+         left_add(poly_mul_guard_Z(rpv_num(a), rpv_den(b)));
+         left_add(poly_mul_guard_Z(rpv_num(b), rpv_den(a)));
+
+id : 330027
+priority : core(3)
+left : rat_poly_from_arrays_guard_Z(?num, ?den) at 0
+right : (poly_from_array_guard_Z(num) ||
+         poly_from_array_guard_Z(den) ||
+         poly_nonzero_Z(den)) at 1
+action : left_erase(0);
+         left_add(poly_from_array_guard_Z(num));
+         left_add(poly_from_array_guard_Z(den));
+         left_add(poly_nonzero_Z(den));

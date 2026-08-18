@@ -17,177 +17,137 @@ Local Open Scope sets.
 Local Open Scope string_scope.
 Local Open Scope list.
 Import naive_C_Rules.
-Require Import SimpleC.EE.QCP_demos_LLM.simple_arith.poly_arith_lib.
+Require Import SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_arith_pure.
+Require Import SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.poly_core_abs_lib.
+Require Import SimpleC.EE.QCP_demos_LLM.cartesian_geometry_analyzer.rat_poly_abs_lib.
 Local Open Scope sac.
 
-Lemma proof_of_poly_is_zero_safety_wit_1 : poly_is_zero_safety_wit_1.
+Lemma proof_of_rat_poly_copy_partial_solve_wit_1 : rat_poly_copy_partial_solve_wit_1.
 Proof. Admitted. 
 
-Lemma proof_of_poly_is_zero_safety_wit_2 : poly_is_zero_safety_wit_2.
+Lemma proof_of_rat_poly_copy_partial_solve_wit_2 : rat_poly_copy_partial_solve_wit_2.
 Proof. Admitted. 
 
-Lemma proof_of_poly_is_zero_safety_wit_3 : poly_is_zero_safety_wit_3.
+Lemma proof_of_rat_poly_from_arrays_partial_solve_wit_1_pure : rat_poly_from_arrays_partial_solve_wit_1_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_is_zero_safety_wit_4 : poly_is_zero_safety_wit_4.
+Lemma proof_of_rat_poly_from_arrays_partial_solve_wit_1 : rat_poly_from_arrays_partial_solve_wit_1.
 Proof. Admitted. 
 
-Lemma proof_of_poly_is_zero_safety_wit_5 : poly_is_zero_safety_wit_5.
+Lemma proof_of_rat_poly_from_arrays_partial_solve_wit_2_pure : rat_poly_from_arrays_partial_solve_wit_2_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_is_zero_safety_wit_6 : poly_is_zero_safety_wit_6.
+Lemma proof_of_rat_poly_from_arrays_partial_solve_wit_2 : rat_poly_from_arrays_partial_solve_wit_2.
 Proof. Admitted. 
 
-Lemma proof_of_poly_is_zero_entail_wit_2_2 : poly_is_zero_entail_wit_2_2.
+Lemma proof_of_rat_poly_add_partial_solve_wit_1_pure : rat_poly_add_partial_solve_wit_1_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_is_zero_partial_solve_wit_1 : poly_is_zero_partial_solve_wit_1.
+Lemma proof_of_rat_poly_add_partial_solve_wit_1 : rat_poly_add_partial_solve_wit_1.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_add_safety_wit_1 : poly_frac_add_safety_wit_1.
+Lemma proof_of_rat_poly_add_partial_solve_wit_2_pure : rat_poly_add_partial_solve_wit_2_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_add_safety_wit_2 : poly_frac_add_safety_wit_2.
+Lemma proof_of_rat_poly_add_partial_solve_wit_2 : rat_poly_add_partial_solve_wit_2.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_add_safety_wit_3 : poly_frac_add_safety_wit_3.
+Lemma proof_of_rat_poly_add_partial_solve_wit_3_pure : rat_poly_add_partial_solve_wit_3_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_add_safety_wit_4 : poly_frac_add_safety_wit_4.
+Lemma proof_of_rat_poly_add_partial_solve_wit_3 : rat_poly_add_partial_solve_wit_3.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_add_safety_wit_5 : poly_frac_add_safety_wit_5.
+Lemma proof_of_rat_poly_add_partial_solve_wit_4_pure : rat_poly_add_partial_solve_wit_4_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_add_safety_wit_6 : poly_frac_add_safety_wit_6.
+Lemma proof_of_rat_poly_add_partial_solve_wit_4 : rat_poly_add_partial_solve_wit_4.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_add_safety_wit_7 : poly_frac_add_safety_wit_7.
+Lemma proof_of_rat_poly_sub_partial_solve_wit_1_pure : rat_poly_sub_partial_solve_wit_1_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_add_safety_wit_8 : poly_frac_add_safety_wit_8.
+Lemma proof_of_rat_poly_sub_partial_solve_wit_1 : rat_poly_sub_partial_solve_wit_1.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_add_safety_wit_9 : poly_frac_add_safety_wit_9.
+Lemma proof_of_rat_poly_sub_partial_solve_wit_2_pure : rat_poly_sub_partial_solve_wit_2_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_add_partial_solve_wit_1 : poly_frac_add_partial_solve_wit_1.
+Lemma proof_of_rat_poly_sub_partial_solve_wit_2 : rat_poly_sub_partial_solve_wit_2.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_add_partial_solve_wit_2 : poly_frac_add_partial_solve_wit_2.
+Lemma proof_of_rat_poly_sub_partial_solve_wit_3_pure : rat_poly_sub_partial_solve_wit_3_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_add_partial_solve_wit_3 : poly_frac_add_partial_solve_wit_3.
+Lemma proof_of_rat_poly_sub_partial_solve_wit_3 : rat_poly_sub_partial_solve_wit_3.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_add_partial_solve_wit_4 : poly_frac_add_partial_solve_wit_4.
+Lemma proof_of_rat_poly_sub_partial_solve_wit_4_pure : rat_poly_sub_partial_solve_wit_4_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_sub_safety_wit_1 : poly_frac_sub_safety_wit_1.
+Lemma proof_of_rat_poly_sub_partial_solve_wit_4 : rat_poly_sub_partial_solve_wit_4.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_sub_safety_wit_2 : poly_frac_sub_safety_wit_2.
+Lemma proof_of_rat_poly_mul_partial_solve_wit_1_pure : rat_poly_mul_partial_solve_wit_1_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_sub_safety_wit_3 : poly_frac_sub_safety_wit_3.
+Lemma proof_of_rat_poly_mul_partial_solve_wit_1 : rat_poly_mul_partial_solve_wit_1.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_sub_safety_wit_4 : poly_frac_sub_safety_wit_4.
+Lemma proof_of_rat_poly_mul_partial_solve_wit_2_pure : rat_poly_mul_partial_solve_wit_2_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_sub_safety_wit_5 : poly_frac_sub_safety_wit_5.
+Lemma proof_of_rat_poly_mul_partial_solve_wit_2 : rat_poly_mul_partial_solve_wit_2.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_sub_safety_wit_6 : poly_frac_sub_safety_wit_6.
+Lemma proof_of_rat_poly_div_partial_solve_wit_1_pure : rat_poly_div_partial_solve_wit_1_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_sub_safety_wit_7 : poly_frac_sub_safety_wit_7.
+Lemma proof_of_rat_poly_div_partial_solve_wit_1 : rat_poly_div_partial_solve_wit_1.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_sub_safety_wit_8 : poly_frac_sub_safety_wit_8.
+Lemma proof_of_rat_poly_div_partial_solve_wit_2_pure : rat_poly_div_partial_solve_wit_2_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_sub_safety_wit_9 : poly_frac_sub_safety_wit_9.
+Lemma proof_of_rat_poly_div_partial_solve_wit_2 : rat_poly_div_partial_solve_wit_2.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_sub_partial_solve_wit_1 : poly_frac_sub_partial_solve_wit_1.
+Lemma proof_of_rat_poly_square_partial_solve_wit_1_pure : rat_poly_square_partial_solve_wit_1_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_sub_partial_solve_wit_2 : poly_frac_sub_partial_solve_wit_2.
+Lemma proof_of_rat_poly_square_partial_solve_wit_1 : rat_poly_square_partial_solve_wit_1.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_sub_partial_solve_wit_3 : poly_frac_sub_partial_solve_wit_3.
+Lemma proof_of_rat_poly_square_partial_solve_wit_2_pure : rat_poly_square_partial_solve_wit_2_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_sub_partial_solve_wit_4 : poly_frac_sub_partial_solve_wit_4.
+Lemma proof_of_rat_poly_square_partial_solve_wit_2 : rat_poly_square_partial_solve_wit_2.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_mul_safety_wit_1 : poly_frac_mul_safety_wit_1.
+Lemma proof_of_rat_poly_neg_partial_solve_wit_1_pure : rat_poly_neg_partial_solve_wit_1_pure.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_mul_safety_wit_2 : poly_frac_mul_safety_wit_2.
+Lemma proof_of_rat_poly_neg_partial_solve_wit_1 : rat_poly_neg_partial_solve_wit_1.
 Proof. Admitted. 
 
-Lemma proof_of_poly_frac_mul_safety_wit_3 : poly_frac_mul_safety_wit_3.
-Proof. Admitted. 
-
-Lemma proof_of_poly_frac_mul_safety_wit_4 : poly_frac_mul_safety_wit_4.
-Proof. Admitted. 
-
-Lemma proof_of_poly_frac_mul_safety_wit_5 : poly_frac_mul_safety_wit_5.
-Proof. Admitted. 
-
-Lemma proof_of_poly_frac_mul_safety_wit_6 : poly_frac_mul_safety_wit_6.
-Proof. Admitted. 
-
-Lemma proof_of_poly_frac_mul_partial_solve_wit_1 : poly_frac_mul_partial_solve_wit_1.
-Proof. Admitted. 
-
-Lemma proof_of_poly_frac_mul_partial_solve_wit_2 : poly_frac_mul_partial_solve_wit_2.
-Proof. Admitted. 
-
-Lemma proof_of_poly_frac_div_safety_wit_1 : poly_frac_div_safety_wit_1.
-Proof. Admitted. 
-
-Lemma proof_of_poly_frac_div_safety_wit_2 : poly_frac_div_safety_wit_2.
-Proof. Admitted. 
-
-Lemma proof_of_poly_frac_div_safety_wit_3 : poly_frac_div_safety_wit_3.
-Proof. Admitted. 
-
-Lemma proof_of_poly_frac_div_safety_wit_4 : poly_frac_div_safety_wit_4.
-Proof. Admitted. 
-
-Lemma proof_of_poly_frac_div_safety_wit_5 : poly_frac_div_safety_wit_5.
-Proof. Admitted. 
-
-Lemma proof_of_poly_frac_div_safety_wit_6 : poly_frac_div_safety_wit_6.
-Proof. Admitted. 
-
-Lemma proof_of_poly_frac_div_partial_solve_wit_1 : poly_frac_div_partial_solve_wit_1.
-Proof. Admitted. 
-
-Lemma proof_of_poly_frac_div_partial_solve_wit_2 : poly_frac_div_partial_solve_wit_2.
-Proof. Admitted. 
-
-Lemma proof_of_rat_poly_is_zero_return_wit_1 : rat_poly_is_zero_return_wit_1.
-Proof. Admitted. 
-
-Lemma proof_of_rat_poly_is_zero_return_wit_2 : rat_poly_is_zero_return_wit_2.
-Proof. Admitted. 
-
-Lemma proof_of_rat_poly_is_zero_partial_solve_wit_1_pure : rat_poly_is_zero_partial_solve_wit_1_pure.
+Lemma proof_of_rat_poly_neg_partial_solve_wit_2 : rat_poly_neg_partial_solve_wit_2.
 Proof. Admitted. 
 
 Lemma proof_of_rat_poly_is_zero_partial_solve_wit_1 : rat_poly_is_zero_partial_solve_wit_1.
 Proof. Admitted. 
 
-Lemma proof_of_rat_poly_equal_return_wit_1 : rat_poly_equal_return_wit_1.
+Lemma proof_of_rat_poly_eq_partial_solve_wit_1_pure : rat_poly_eq_partial_solve_wit_1_pure.
 Proof. Admitted. 
 
-Lemma proof_of_rat_poly_equal_partial_solve_wit_1 : rat_poly_equal_partial_solve_wit_1.
+Lemma proof_of_rat_poly_eq_partial_solve_wit_1 : rat_poly_eq_partial_solve_wit_1.
 Proof. Admitted. 
 
-Lemma proof_of_rat_poly_equal_partial_solve_wit_2 : rat_poly_equal_partial_solve_wit_2.
+Lemma proof_of_rat_poly_eq_partial_solve_wit_2_pure : rat_poly_eq_partial_solve_wit_2_pure.
+Proof. Admitted. 
+
+Lemma proof_of_rat_poly_eq_partial_solve_wit_2 : rat_poly_eq_partial_solve_wit_2.
+Proof. Admitted. 
+
+Lemma proof_of_rat_poly_eq_partial_solve_wit_3 : rat_poly_eq_partial_solve_wit_3.
 Proof. Admitted. 
 

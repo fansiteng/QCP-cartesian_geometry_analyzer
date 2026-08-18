@@ -1,0 +1,264 @@
+#include "rat_conic_secant_def.h"
+
+id : 352000
+priority : core(2)
+left : rat_point_store_Z(?p, ?v) at 0
+right : (rat_poly_store_Z(field_addr(p, rat_point, x), ?x) ||
+         rat_poly_store_Z(field_addr(p, rat_point, y), ?x)) at 1
+action : left_erase(0);
+         left_add(rat_poly_store_Z(field_addr(p, rat_point, x), rpt_x(v)));
+         left_add(rat_poly_store_Z(field_addr(p, rat_point, y), rpt_y(v)));
+
+id : 352001
+priority : core(2)
+right : rat_point_store_Z(?p, ?v) at 0
+left : (rat_poly_store_Z(field_addr(p, rat_point, x), ?x) ||
+        rat_poly_store_Z(field_addr(p, rat_point, y), ?x)) at 1
+action : right_erase(0);
+         right_add(rat_poly_store_Z(field_addr(p, rat_point, x), rpt_x(v)));
+         right_add(rat_poly_store_Z(field_addr(p, rat_point, y), rpt_y(v)));
+
+id : 352002
+priority : core(2)
+left : rat_point_store_undef_Z(?p) at 0
+right : (rat_poly_store_undef_Z(field_addr(p, rat_point, x)) ||
+         rat_poly_store_undef_Z(field_addr(p, rat_point, y))) at 1
+action : left_erase(0);
+         left_add(rat_poly_store_undef_Z(field_addr(p, rat_point, x)));
+         left_add(rat_poly_store_undef_Z(field_addr(p, rat_point, y)));
+
+id : 352003
+priority : core(2)
+right : rat_point_store_undef_Z(?p) at 0
+left : (rat_poly_store_undef_Z(field_addr(p, rat_point, x)) ||
+        rat_poly_store_undef_Z(field_addr(p, rat_point, y))) at 1
+action : right_erase(0);
+         right_add(rat_poly_store_undef_Z(field_addr(p, rat_point, x)));
+         right_add(rat_poly_store_undef_Z(field_addr(p, rat_point, y)));
+
+id : 352020
+priority : core(2)
+left : rat_conic_store_Z(?p, ?v) at 0
+right : (rat_poly_store_Z(field_addr(p, rat_conic, A), ?x) ||
+         rat_poly_store_Z(field_addr(p, rat_conic, B), ?x) ||
+         rat_poly_store_Z(field_addr(p, rat_conic, C), ?x) ||
+         rat_poly_store_Z(field_addr(p, rat_conic, D), ?x) ||
+         rat_poly_store_Z(field_addr(p, rat_conic, E), ?x) ||
+         rat_poly_store_Z(field_addr(p, rat_conic, F), ?x)) at 1
+action : left_erase(0);
+         left_add(rat_poly_store_Z(field_addr(p, rat_conic, A), recv_A(v)));
+         left_add(rat_poly_store_Z(field_addr(p, rat_conic, B), recv_B(v)));
+         left_add(rat_poly_store_Z(field_addr(p, rat_conic, C), recv_C(v)));
+         left_add(rat_poly_store_Z(field_addr(p, rat_conic, D), recv_D(v)));
+         left_add(rat_poly_store_Z(field_addr(p, rat_conic, E), recv_E(v)));
+         left_add(rat_poly_store_Z(field_addr(p, rat_conic, F), recv_F(v)));
+
+id : 352021
+priority : core(2)
+right : rat_conic_store_Z(?p, ?v) at 0
+left : (rat_poly_store_Z(field_addr(p, rat_conic, A), ?x) ||
+        rat_poly_store_Z(field_addr(p, rat_conic, B), ?x) ||
+        rat_poly_store_Z(field_addr(p, rat_conic, C), ?x) ||
+        rat_poly_store_Z(field_addr(p, rat_conic, D), ?x) ||
+        rat_poly_store_Z(field_addr(p, rat_conic, E), ?x) ||
+        rat_poly_store_Z(field_addr(p, rat_conic, F), ?x)) at 1
+action : right_erase(0);
+         right_add(rat_poly_store_Z(field_addr(p, rat_conic, F), recv_F(v)));
+         right_add(rat_poly_store_Z(field_addr(p, rat_conic, E), recv_E(v)));
+         right_add(rat_poly_store_Z(field_addr(p, rat_conic, D), recv_D(v)));
+         right_add(rat_poly_store_Z(field_addr(p, rat_conic, C), recv_C(v)));
+         right_add(rat_poly_store_Z(field_addr(p, rat_conic, B), recv_B(v)));
+         right_add(rat_poly_store_Z(field_addr(p, rat_conic, A), recv_A(v)));
+
+id : 352040
+priority : core(2)
+left : rat_parabola_store_Z(?p, ?v) at 0
+right : (rat_poly_store_Z(field_addr(field_addr(p, rat_parabola, vertex), rat_point, x), ?x) ||
+         rat_poly_store_Z(field_addr(field_addr(p, rat_parabola, vertex), rat_point, y), ?y) ||
+         rat_poly_store_Z(field_addr(p, rat_parabola, axial_scale), ?a) ||
+         rat_poly_store_Z(field_addr(p, rat_parabola, lateral_scale), ?b) ||
+         rat_poly_store_Z(field_addr(p, rat_parabola, dir_x), ?dx) ||
+         rat_poly_store_Z(field_addr(p, rat_parabola, dir_y), ?dy)) at 1
+action : left_erase(0);
+         left_add(rat_poly_store_Z(field_addr(p, rat_parabola, dir_y), rpv_dir_y(v)));
+         left_add(rat_poly_store_Z(field_addr(p, rat_parabola, dir_x), rpv_dir_x(v)));
+         left_add(rat_poly_store_Z(field_addr(p, rat_parabola, lateral_scale), rpv_lateral_scale(v)));
+         left_add(rat_poly_store_Z(field_addr(p, rat_parabola, axial_scale), rpv_axial_scale(v)));
+         left_add(rat_poly_store_Z(field_addr(field_addr(p, rat_parabola, vertex), rat_point, y), rpt_y(rpv_vertex(v))));
+         left_add(rat_poly_store_Z(field_addr(field_addr(p, rat_parabola, vertex), rat_point, x), rpt_x(rpv_vertex(v))));
+
+id : 352100
+priority : core(2)
+left : rat_conic_secant_workspace_undef_Z(?ws) at 0
+right : (rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, dx)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, dy)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, dx2)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, dy2)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, dxdy)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, quad_A)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, quad_B)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, quad_C)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, quad_sum)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, quad)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, x0_dx)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, y0_dy)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, x0_dy)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, y0_dx)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, xy_cross)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_A_raw)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_A)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_B)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_C_raw)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_C)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_D)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_E)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_sum1)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_sum2)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_sum3)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, neg_linear)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, scale)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, scale_dx)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, scale_dy)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_dx)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_dy)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_quad_sum)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_quad)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_xy_cross)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_linear_sum1)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_linear_sum2)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_linear_sum3)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_linear)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_out_x)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_out_y))) at 1
+action : left_erase(0);
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_out_y)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_out_x)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_linear)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_linear_sum3)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_linear_sum2)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_linear_sum1)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_xy_cross)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_quad)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_quad_sum)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_dy)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_conic_secant_workspace, op_dx)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, scale_dy)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, scale_dx)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, scale)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, neg_linear)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_sum3)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_sum2)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_sum1)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_E)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_D)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_C)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_C_raw)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_B)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_A)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, linear_A_raw)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, xy_cross)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, y0_dx)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, x0_dy)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, y0_dy)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, x0_dx)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, quad)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, quad_sum)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, quad_C)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, quad_B)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, quad_A)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, dxdy)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, dy2)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, dx2)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, dy)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_conic_secant_workspace, dx)));
+
+id : 352200
+priority : core(2)
+left : rat_parabola_secant_workspace_undef_Z(?ws) at 0
+right : (rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, line_dx)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, line_dy)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, rel_x)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, rel_y)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, dir_x2)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, dir_y2)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, dir_norm)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, dir_norm2)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, axial_dir_norm)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, lateral2)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, lateral_norm2)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l20_left)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l20_right)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l20)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l1d_left)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l1d_right)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l1d)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l2d_left)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l2d_right)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l2d)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l2d2)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, quad)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, linear_axial_pre)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, linear_axial_raw)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, linear_axial)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, linear_lateral)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, linear)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, neg_linear)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, scale)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, scale_dx)) ||
+         rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, scale_dy)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_line_dx)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_line_dy)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_rel_x)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_rel_y)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_dir_norm)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_l20)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_l1d)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_l2d)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_linear)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_out_x)) ||
+         rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_out_y))) at 1
+action : left_erase(0);
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_out_y)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_out_x)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_linear)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_l2d)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_l1d)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_l20)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_dir_norm)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_rel_y)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_rel_x)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_line_dy)));
+         left_add(rat_poly_workspace_undef_Z(field_addr(ws, rat_parabola_secant_workspace, op_line_dx)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, scale_dy)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, scale_dx)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, scale)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, neg_linear)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, linear)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, linear_lateral)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, linear_axial)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, linear_axial_raw)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, linear_axial_pre)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, quad)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l2d2)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l2d)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l2d_right)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l2d_left)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l1d)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l1d_right)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l1d_left)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l20)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l20_right)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, l20_left)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, lateral_norm2)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, lateral2)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, axial_dir_norm)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, dir_norm2)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, dir_norm)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, dir_y2)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, dir_x2)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, rel_y)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, rel_x)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, line_dy)));
+         left_add(rat_poly_store_undef_Z(field_addr(ws, rat_parabola_secant_workspace, line_dx)));

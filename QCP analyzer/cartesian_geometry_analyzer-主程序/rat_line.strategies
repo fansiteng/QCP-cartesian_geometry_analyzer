@@ -1,0 +1,81 @@
+#include "rat_line_def.h"
+
+id : 340000
+priority : core(2)
+left : rat_point_store_Z(?p, ?v) at 0
+right : (rat_poly_store_Z(field_addr(p, rat_point, x), ?x) ||
+         rat_poly_store_Z(field_addr(p, rat_point, y), ?x)) at 1
+action : left_erase(0);
+         left_add(rat_poly_store_Z(field_addr(p, rat_point, x), rpt_x(v)));
+         left_add(rat_poly_store_Z(field_addr(p, rat_point, y), rpt_y(v)));
+
+id : 340001
+priority : core(2)
+right : rat_point_store_Z(?p, ?v) at 0
+left : (rat_poly_store_Z(field_addr(p, rat_point, x), ?x) ||
+        rat_poly_store_Z(field_addr(p, rat_point, y), ?x)) at 1
+action : right_erase(0);
+         right_add(rat_poly_store_Z(field_addr(p, rat_point, x), rpt_x(v)));
+         right_add(rat_poly_store_Z(field_addr(p, rat_point, y), rpt_y(v)));
+
+id : 340002
+priority : core(2)
+left : rat_line_store_Z(?p, ?v) at 0
+right : (rat_poly_store_Z(field_addr(p, rat_line, A), ?x) ||
+         rat_poly_store_Z(field_addr(p, rat_line, B), ?x) ||
+         rat_poly_store_Z(field_addr(p, rat_line, C), ?x)) at 1
+action : left_erase(0);
+         left_add(rat_poly_store_Z(field_addr(p, rat_line, A), rlv_A(v)));
+         left_add(rat_poly_store_Z(field_addr(p, rat_line, B), rlv_B(v)));
+         left_add(rat_poly_store_Z(field_addr(p, rat_line, C), rlv_C(v)));
+
+id : 340003
+priority : core(2)
+right : rat_line_store_Z(?p, ?v) at 0
+left : (rat_poly_store_Z(field_addr(p, rat_line, A), ?x) ||
+        rat_poly_store_Z(field_addr(p, rat_line, B), ?x) ||
+        rat_poly_store_Z(field_addr(p, rat_line, C), ?x)) at 1
+action : right_erase(0);
+         right_add(rat_poly_store_Z(field_addr(p, rat_line, A), rlv_A(v)));
+         right_add(rat_poly_store_Z(field_addr(p, rat_line, B), rlv_B(v)));
+         right_add(rat_poly_store_Z(field_addr(p, rat_line, C), rlv_C(v)));
+
+id : 3400031
+priority : core(2)
+left : rat_point_store_undef_Z(?p) at 0
+right : (rat_poly_store_undef_Z(field_addr(p, rat_point, x)) ||
+         rat_poly_store_undef_Z(field_addr(p, rat_point, y))) at 1
+action : left_erase(0);
+         left_add(rat_poly_store_undef_Z(field_addr(p, rat_point, x)));
+         left_add(rat_poly_store_undef_Z(field_addr(p, rat_point, y)));
+
+id : 3400032
+priority : core(2)
+right : rat_point_store_undef_Z(?p) at 0
+left : (rat_poly_store_undef_Z(field_addr(p, rat_point, x)) ||
+        rat_poly_store_undef_Z(field_addr(p, rat_point, y))) at 1
+action : right_erase(0);
+         right_add(rat_poly_store_undef_Z(field_addr(p, rat_point, x)));
+         right_add(rat_poly_store_undef_Z(field_addr(p, rat_point, y)));
+
+id : 3400033
+priority : core(2)
+left : rat_line_store_undef_Z(?p) at 0
+right : (rat_poly_store_undef_Z(field_addr(p, rat_line, A)) ||
+         rat_poly_store_undef_Z(field_addr(p, rat_line, B)) ||
+         rat_poly_store_undef_Z(field_addr(p, rat_line, C))) at 1
+action : left_erase(0);
+         left_add(rat_poly_store_undef_Z(field_addr(p, rat_line, A)));
+         left_add(rat_poly_store_undef_Z(field_addr(p, rat_line, B)));
+         left_add(rat_poly_store_undef_Z(field_addr(p, rat_line, C)));
+
+id : 3400034
+priority : core(2)
+right : rat_line_store_undef_Z(?p) at 0
+left : (rat_poly_store_undef_Z(field_addr(p, rat_line, A)) ||
+        rat_poly_store_undef_Z(field_addr(p, rat_line, B)) ||
+        rat_poly_store_undef_Z(field_addr(p, rat_line, C))) at 1
+action : right_erase(0);
+         right_add(rat_poly_store_undef_Z(field_addr(p, rat_line, A)));
+         right_add(rat_poly_store_undef_Z(field_addr(p, rat_line, B)));
+         right_add(rat_poly_store_undef_Z(field_addr(p, rat_line, C)));

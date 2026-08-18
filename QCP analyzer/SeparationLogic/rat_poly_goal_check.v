@@ -5,6 +5,7 @@ Module VC_Correctness : VC_Correct.
   Include uint_array_strategy_proof.
   Include undef_uint_array_strategy_proof.
   Include array_shape_strategy_proof.
+  Include rat_poly_strategy_proof.
   Include rat_poly_proof_auto.
   Include rat_poly_proof_manual.
 End VC_Correctness.
